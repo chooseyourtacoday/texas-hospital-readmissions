@@ -38,7 +38,7 @@ The Provider Data Catalog HRRP file is labeled FY 2026 and uses the same perform
 
 National CSVs are larger than the Texas extracts. This repository commits the Texas-filtered files (about 15 MB for HCAHPS, well under 50 MB). `scripts/download_cms.py` regenerates those extracts from CMS.
 
-In the build environment, direct CSV downloads from `data.cms.gov` returned HTTP 403. The committed extracts were pulled from the same catalog's public datastore API, filtered to `State = TX`. The FY 2026 zip downloaded from CMS.gov without that block. No source listed above failed completely.
+The committed Texas extracts were first pulled from the Provider Data Catalog datastore API after direct CSV requests from this build environment returned HTTP 403. A later run of `scripts/download_cms.py` successfully downloaded the official CSVs and filtered them to Texas. Cleaning accepts both the CSV headers and the API field names. The FY 2026 zip downloaded from CMS.gov. No source listed above failed completely.
 
 ## Method
 

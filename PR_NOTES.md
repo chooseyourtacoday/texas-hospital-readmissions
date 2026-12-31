@@ -30,7 +30,7 @@ Interview line: "I did not type the numbers in by hand. The script pulls the cur
 
 If asked why the repo has Texas extracts instead of the full national CSVs: the HCAHPS national file is large, and the business question is Texas and DFW. The committed Texas files are under 50 MB.
 
-If asked why the first download in the build environment used the API: direct CSV links on `data.cms.gov` returned HTTP 403 there. The API is still CMS Provider Data Catalog data. The FY 2026 zip came from CMS.gov.
+If asked why the committed extracts use API field names such as `facility_id`: the first successful pull in the build environment came from the datastore API after CSV links returned HTTP 403. A later run of the download script got the official CSVs. Cleaning accepts both header styles. The FY 2026 zip came from CMS.gov.
 
 Datasets:
 

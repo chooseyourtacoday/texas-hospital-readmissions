@@ -121,11 +121,33 @@ def ownership_group(value: object) -> str | None:
     return OWNERSHIP_GROUP.get(text, "Other")
 
 
+def normalize_columns(frame: pd.DataFrame) -> pd.DataFrame:
+    """Accept either CMS CSV headers or datastore API field names."""
+    renamed = {}
+    for col in frame.columns:
+        key = (
+            str(col)
+            .strip()
+            .lower()
+            .replace("/", "_")
+            .replace("-", "_")
+            .replace(" ", "_")
+        )
+        renamed[col] = key
+    out = frame.rename(columns=renamed)
+    # CMS CSV uses city/town and county/parish; the API uses citytown and countyparish.
+    aliases = {
+        "city_town": "citytown",
+        "county_parish": "countyparish",
+    }
+    return out.rename(columns=aliases)
+
+
 def load_footnotes() -> dict[str, str]:
     path = RAW / "cms_footnote_crosswalk.csv"
     if not path.exists():
         return {}
-    frame = pd.read_csv(path, dtype=str)
+    frame = normalize_columns(pd.read_csv(path, dtype=str))
     mapping = {}
     for _, row in frame.iterrows():
         mapping[str(row["footnote"]).strip()] = str(row["footnote_text"]).strip()
@@ -141,7 +163,7 @@ def footnote_text(value: object, lookup: dict[str, str]) -> str | None:
 
 
 def clean_hospitals(log: dict) -> pd.DataFrame:
-    raw = pd.read_csv(RAW / "texas_hospital_general_information.csv", dtype=str)
+    raw = normalize_columns(pd.read_csv(RAW / "texas_hospital_general_information.csv", dtype=str))
     log["hospital_general_information"] = {"raw_rows": int(len(raw))}
     raw["facility_id"] = raw["facility_id"].map(pad_ccn)
     missing_id = raw["facility_id"].isna()
@@ -184,7 +206,7 @@ def clean_hospitals(log: dict) -> pd.DataFrame:
 
 
 def clean_hrrp(footnotes: dict[str, str], log: dict) -> pd.DataFrame:
-    raw = pd.read_csv(RAW / "texas_hrrp.csv", dtype=str)
+    raw = normalize_columns(pd.read_csv(RAW / "texas_hrrp.csv", dtype=str))
     log["hrrp"] = {"raw_rows": int(len(raw))}
     raw["facility_id"] = raw["facility_id"].map(pad_ccn)
     missing_id = raw["facility_id"].isna()
@@ -266,7 +288,7 @@ def clean_hrrp(footnotes: dict[str, str], log: dict) -> pd.DataFrame:
 
 
 def clean_hcahps(footnotes: dict[str, str], log: dict) -> tuple[pd.DataFrame, pd.DataFrame]:
-    raw = pd.read_csv(RAW / "texas_hcahps.csv", dtype=str)
+    raw = normalize_columns(pd.read_csv(RAW / "texas_hcahps.csv", dtype=str))
     log["hcahps"] = {"raw_rows": int(len(raw))}
     raw["facility_id"] = raw["facility_id"].map(pad_ccn)
     missing_id = raw["facility_id"].isna()
