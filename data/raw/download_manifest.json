@@ -1,0 +1,61 @@
+{
+  "project": "texas-hospital-readmissions",
+  "retrieved_at_utc": "2026-12-31T00:41:00Z",
+  "geography_filter": "Texas (State = TX) for Provider Data Catalog extracts",
+  "notes": [
+    "Committed Texas extracts were retrieved from the CMS Provider Data Catalog datastore API on 2026-12-31.",
+    "Direct CSV downloads from data.cms.gov returned HTTP 403 in the build environment, so the datastore API was used.",
+    "The download script tries the metastore CSV URL first, then the datastore API, then keeps these committed extracts if both live paths fail.",
+    "FY 2026 HRRP supplemental file was downloaded from CMS.gov."
+  ],
+  "sources": {
+    "hrrp": {
+      "dataset_id": "9n3s-kdb3",
+      "title": "Hospital Readmissions Reduction Program",
+      "landing_page": "https://data.cms.gov/provider-data/dataset/9n3s-kdb3",
+      "method": "datastore_api_texas_filter",
+      "source_url": "https://data.cms.gov/provider-data/api/1/datastore/query/9n3s-kdb3/0",
+      "csv_url_from_metastore": "https://data.cms.gov/provider-data/sites/default/files/resources/a171bc36c488d3e0dc33ec63abb469a6_1770163617/FY_2026_Hospital_Readmissions_Reduction_Program_Hospital.csv",
+      "texas_rows": 1704,
+      "performance_period": "2021-07-01 to 2024-06-30",
+      "texas_file": "data/raw/texas_hrrp.csv"
+    },
+    "hospital_general_information": {
+      "dataset_id": "xubh-q36u",
+      "title": "Hospital General Information",
+      "landing_page": "https://data.cms.gov/provider-data/dataset/xubh-q36u",
+      "method": "datastore_api_texas_filter",
+      "source_url": "https://data.cms.gov/provider-data/api/1/datastore/query/xubh-q36u/0",
+      "csv_url_from_metastore": "https://data.cms.gov/provider-data/sites/default/files/resources/d3bf87c5505155f549d603688414f3c6_1793059553/Hospital_General_Information_2.csv",
+      "texas_rows": 470,
+      "texas_file": "data/raw/texas_hospital_general_information.csv"
+    },
+    "hcahps": {
+      "dataset_id": "dgck-syfz",
+      "title": "Patient survey (HCAHPS) - Hospital",
+      "landing_page": "https://data.cms.gov/provider-data/dataset/dgck-syfz",
+      "method": "datastore_api_texas_filter",
+      "source_url": "https://data.cms.gov/provider-data/api/1/datastore/query/dgck-syfz/0",
+      "csv_url_from_metastore": "https://data.cms.gov/provider-data/sites/default/files/resources/78a50346fbe828ea0ce2837847af6a7c_1792599592/HCAHPS-Hospital.csv",
+      "texas_rows": 43656,
+      "survey_period": "2025-01-01 to 2025-12-31",
+      "texas_file": "data/raw/texas_hcahps.csv"
+    },
+    "footnotes": {
+      "dataset_id": "y9us-9xdf",
+      "title": "CMS footnote crosswalk",
+      "method": "datastore_api",
+      "source_url": "https://data.cms.gov/provider-data/api/1/datastore/query/y9us-9xdf/0",
+      "file": "data/raw/cms_footnote_crosswalk.csv"
+    },
+    "fy2026_hrrp_supplemental": {
+      "title": "FY 2026 IPPS HRRP Supplemental Data File",
+      "landing_page": "https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps/fy-2026-ipps-final-rule-home-page",
+      "method": "cms_zip",
+      "source_url": "https://www.cms.gov/files/zip/fy2026-hospital-readmissions-reduction-program-supplemental-data-file.zip",
+      "performance_period": "2021-07-01 to 2024-06-30",
+      "payment_year": "FY 2026 (discharges on or after 2025-10-01)",
+      "file": "data/raw/fy2026_hrrp_supplemental/FR FY 2026.txt"
+    }
+  }
+}

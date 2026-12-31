@@ -1,0 +1,6 @@
+hcahps_star_rating,hospitals,mean_of_hospital_mean_err,mean_measures_err_gt_1,hospitals_penalized,mean_payment_reduction_pct
+1.0,3,1.0389,3.67,3,0.65
+2.0,56,1.0083,2.32,51,0.408
+3.0,90,1.0076,2.26,81,0.389
+4.0,53,0.9765,1.36,34,0.272
+5.0,5,0.9743,0.4,3,0.424

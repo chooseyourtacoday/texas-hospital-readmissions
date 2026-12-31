@@ -1,0 +1,10 @@
+ownership_group,hospital_ownership,hospitals_with_err,measure_rows_with_err,mean_err,rows_err_gt_1,pct_rows_err_gt_1
+Government,Government - Local,1,5,1.1233,4,80.0
+Government,Government - State,3,14,1.0368,8,57.1
+Unknown / unmatched,Unknown / unmatched,3,6,1.0261,3,50.0
+For-profit,Proprietary,88,316,1.0137,180,57.0
+For-profit,Physician,18,43,0.9984,20,46.5
+Non-profit,Voluntary non-profit - Private,91,395,0.9982,183,46.3
+Government,Government - Hospital District or Authority,31,84,0.9934,30,35.7
+Non-profit,Voluntary non-profit - Church,3,13,0.9911,7,53.8
+Non-profit,Voluntary non-profit - Other,6,22,0.9873,10,45.5

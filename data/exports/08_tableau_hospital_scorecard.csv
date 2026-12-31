@@ -1,0 +1,475 @@
+facility_id,facility_name,city,county,dfw_core,hospital_type,hospital_ownership,ownership_group,hospital_overall_rating,in_hrrp_file,n_measures_with_err,n_measures_err_gt_1,mean_err,err_ami,err_hf,err_pn,err_copd,err_cabg,err_hip_knee,payment_adjustment_factor,payment_reduction_pct,penalized,peer_group,dual_proportion,hcahps_star_rating,hcahps_completed_surveys,hcahps_response_rate_percent
+450890,BAYLOR REGIONAL MEDICAL CENTER AT PLANO,PLANO,COLLIN,1,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,5,3,1.0473,1.017,0.9849,0.9818,1.0342,,1.2185,0.9981,0.19,1.0,1.0,0.0687,4.0,835.0,24.0
+450885,BAYLOR SCOTT &  WHITE MEDICAL CENTER - CENTENNIAL,FRISCO,COLLIN,1,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,5.0,1,4,2,0.9993,0.9628,1.0065,0.9969,1.0309,,,0.9989,0.11,1.0,1.0,0.1208,4.0,483.0,15.0
+670025,BAYLOR SCOTT & WHITE THE HEART HOSPITAL PLANO,PLANO,COLLIN,1,Acute Care Hospitals,Physician,For-profit,4.0,1,4,0,0.9213,0.9238,0.9595,0.954,,0.8479,,1.0,0.0,0.0,1.0,0.0396,4.0,2163.0,34.0
+670082,BAYLOR SCOTT AND WHITE  MEDICAL CENTER  MCKINNEY,MC KINNEY,COLLIN,1,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,5,5,1.0454,1.0525,1.0101,1.0104,1.0684,,1.0854,0.9969,0.31,1.0,1.0,0.1012,3.0,1367.0,17.0
+453316,CHILDRENS MEDICAL CENTER PLANO,PLANO,COLLIN,1,Childrens,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+453317,COOK CHILDRENS MEDICAL CENTER PROSPER,PROSPER,COLLIN,1,Childrens,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+670322,LEGENT SURGICAL HOSPITAL PLANO,PLANO,COLLIN,1,Acute Care Hospitals,Proprietary,For-profit,,1,0,0,,,,,,,,1.0,0.0,0.0,1.0,0.0,,39.0,22.0
+450403,MEDICAL CENTER OF MCKINNEY,MCKINNEY,COLLIN,1,Acute Care Hospitals,Proprietary,For-profit,3.0,1,5,3,1.0412,0.9659,1.0624,1.0716,0.9679,,1.1382,0.988,1.2,1.0,1.0,0.1409,2.0,750.0,16.0
+450651,MEDICAL CITY PLANO,PLANO,COLLIN,1,Acute Care Hospitals,Proprietary,For-profit,3.0,1,6,2,0.9986,0.9489,0.9975,0.9848,1.0187,0.9846,1.0569,0.9991,0.09,1.0,1.0,0.1126,2.0,1501.0,19.0
+670340,METHODIST CELINA MEDICAL CENTER,CELINA,COLLIN,1,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,,1,0,0,,,,,,,,,,,,,,,
+670069,METHODIST MCKINNEY HOSPITAL,MCKINNEY,COLLIN,1,Acute Care Hospitals,Physician,For-profit,,1,1,1,1.2551,,,,,,1.2551,0.97,3.0,1.0,1.0,0.0322,,96.0,31.0
+450537,METHODIST RICHARDSON MEDICAL CENTER,RICHARDSON,COLLIN,1,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,5,0,0.9686,0.9737,0.9671,0.9792,0.9888,0.9343,,1.0,0.0,0.0,2.0,0.1529,3.0,1204.0,21.0
+450891,TEXAS HEALTH CENTER FOR DIAGNOSTICS & SURGERY PLAN,PLANO,COLLIN,1,Acute Care Hospitals,Physician,For-profit,,1,0,0,,,,,,,,1.0,0.0,0.0,1.0,0.0202,5.0,136.0,39.0
+450840,TEXAS HEALTH PRESBYTERIAN HOSPITAL ALLEN,ALLEN,COLLIN,1,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,5,1,0.9939,0.9966,0.9892,0.9834,0.9844,,1.0158,0.9997,0.03,1.0,1.0,0.0793,3.0,618.0,21.0
+450771,TEXAS HEALTH PRESBYTERIAN HOSPITAL PLANO,PLANO,COLLIN,1,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,6,3,0.9758,1.1189,1.0176,1.0558,0.9991,0.9062,0.7574,0.9946,0.54,1.0,1.0,0.0855,3.0,1557.0,19.0
+670321,ADVANCED DALLAS HOSPITALS AND CLINICS,DALLAS,DALLAS,1,Acute Care Hospitals,Proprietary,For-profit,,1,0,0,,,,,,,,1.0,0.0,0.0,5.0,0.3333,,,
+450851,BAYLOR SCOTT & WHITE HEART & VASCULAR HOSPITAL - DALLAS,DALLAS,DALLAS,1,Acute Care Hospitals,Proprietary,For-profit,5.0,1,2,1,1.0479,1.1572,0.9387,,,,,0.9944,0.56,1.0,1.0,0.0763,4.0,673.0,25.0
+450079,BAYLOR SCOTT & WHITE MEDICAL CENTER AT IRVING,IRVING,DALLAS,1,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,5.0,1,4,3,1.0529,0.9935,1.0876,1.1032,1.0272,,,0.992,0.8,1.0,2.0,0.1573,4.0,850.0,12.0
+450742,BAYLOR SCOTT AND WHITE MEDICAL CENTER LAKE POINTE,ROWLETT,DALLAS,1,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,5,3,1.0233,0.9947,1.1098,1.1036,1.0382,,0.8701,0.9906,0.94,1.0,1.0,0.1218,3.0,844.0,16.0
+670060,BAYLOR SCOTT AND WHITE MEDICAL CENTER SUNNYVALE,SUNNYVALE,DALLAS,1,Acute Care Hospitals,Proprietary,For-profit,2.0,1,4,2,1.0131,0.9878,1.0075,1.0806,0.9764,,,0.9948,0.52,1.0,3.0,0.1925,1.0,381.0,12.0
+450422,BAYLOR SCOTT AND WHITE MEDICAL CENTER UPTOWN,DALLAS,DALLAS,1,Acute Care Hospitals,Proprietary,For-profit,,1,1,1,1.009,,,,,,1.009,0.999,0.1,1.0,1.0,0.0395,,87.0,27.0
+450874,BAYLOR SURGICAL HOSPITAL AT LAS COLINAS,IRVING,DALLAS,1,Acute Care Hospitals,Proprietary,For-profit,,1,1,1,1.2893,,,,,,1.2893,0.9773,2.27,1.0,1.0,0.0135,3.0,187.0,31.0
+450021,BAYLOR UNIVERSITY MEDICAL CENTER,DALLAS,DALLAS,1,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,6,2,0.9873,0.9713,0.8731,0.9328,0.9516,1.0401,1.1551,0.9986,0.14,1.0,2.0,0.1692,3.0,2741.0,15.0
+453302,CHILDRENS MEDICAL CTR OF DALLAS,DALLAS,DALLAS,1,Childrens,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+670348,CORALVITA RICHARDSON,RICHARDSON,DALLAS,1,Acute Care Hospitals,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+670090,CRESCENT MEDICAL CENTER LANCASTER,LANCASTER,DALLAS,1,Acute Care Hospitals,Proprietary,For-profit,2.0,1,0,0,,,,,,,,1.0,0.0,0.0,4.0,0.2947,,42.0,8.0
+454126,DALLAS BEHAVIORAL HEALTHCARE HOSPITAL LLC,DE SOTO,DALLAS,1,Psychiatric,Voluntary non-profit - Other,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+450379,DALLAS MEDICAL CENTER,DALLAS,DALLAS,1,Acute Care Hospitals,Proprietary,For-profit,3.0,1,2,2,1.0389,,1.0574,1.0205,,,,0.9977,0.23,1.0,4.0,0.267,2.0,208.0,24.0
+450688,DALLAS REGIONAL MEDICAL CENTER,MESQUITE,DALLAS,1,Acute Care Hospitals,Proprietary,For-profit,3.0,1,4,2,0.9876,0.9258,0.9277,1.0145,1.0824,,,0.9973,0.27,1.0,4.0,0.263,3.0,450.0,23.0
+45066F,DALLAS VA MEDICAL CENTER (VA NORTH TEXAS HEALTHCARE SYSTEM),DALLAS,DALLAS,1,Acute Care - Veterans Administration,Veterans Health Administration,Federal / VA / DoD,3.0,0,0,0,,,,,,,,,,,,,3.0,532.0,25.0
+454065,HICKORY TRAIL HOSPITAL,DESOTO,DALLAS,1,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+450647,MEDICAL CITY DALLAS HOSPITAL,DALLAS,DALLAS,1,Acute Care Hospitals,Proprietary,For-profit,3.0,1,6,5,1.037,1.0449,1.005,1.0026,1.043,0.9559,1.1704,0.998,0.2,1.0,1.0,0.136,2.0,1343.0,18.0
+454094,MEDICAL CITY GREEN OAKS HOSPITAL,DALLAS,DALLAS,1,Psychiatric,Voluntary non-profit - Other,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+450822,MEDICAL CITY LAS COLINAS,IRVING,DALLAS,1,Acute Care Hospitals,Proprietary,For-profit,4.0,1,3,2,1.0149,,1.0008,1.0496,0.9944,,,0.995,0.5,1.0,2.0,0.1817,2.0,562.0,13.0
+450723,METHODIST CHARLTON MEDICAL CENTER,DALLAS,DALLAS,1,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,3.0,1,5,3,0.9949,0.9425,1.0478,1.0053,1.0006,0.9781,,0.9981,0.19,1.0,4.0,0.2523,4.0,920.0,13.0
+450051,METHODIST DALLAS MEDICAL CENTER,DALLAS,DALLAS,1,Acute Care Hospitals,Voluntary non-profit - Other,Non-profit,3.0,1,4,1,0.9787,0.9419,0.9783,0.9601,1.0346,,,0.9998,0.02,1.0,3.0,0.2016,3.0,1179.0,14.0
+670073,METHODIST HOSPITAL FOR SURGERY,ADDISON,DALLAS,1,Acute Care Hospitals,Proprietary,For-profit,4.0,1,1,1,1.0493,,,,,,1.0493,0.9968,0.32,1.0,1.0,0.0113,4.0,420.0,29.0
+453318,NEXUS CHILDRENS HOSPITAL DALLAS,DALLAS,DALLAS,1,Childrens,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+670049,NORTH CENTRAL SURGICAL CENTER LLP,DALLAS,DALLAS,1,Acute Care Hospitals,Proprietary,For-profit,,1,1,0,0.8489,,,,,,0.8489,1.0,0.0,0.0,1.0,0.005,3.0,350.0,39.0
+450015,PARKLAND HEALTH & HOSPITAL SYSTEM,DALLAS,DALLAS,1,Acute Care Hospitals,Government - Hospital District or Authority,Government,3.0,1,4,2,1.0297,1.0832,0.9565,0.9982,1.0811,,,0.9989,0.11,1.0,4.0,0.2814,3.0,2145.0,7.0
+454149,PERIMETER BEHAVIORAL HOSPITAL OF DALLAS,GARLAND,DALLAS,1,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+450462,TEXAS HEALTH PRESBYTERIAN HOSPITAL  DALLAS,DALLAS,DALLAS,1,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,6,0,0.8813,0.9032,0.8613,0.9822,0.9544,0.9426,0.6443,1.0,0.0,0.0,1.0,0.0983,3.0,1984.0,17.0
+450889,TEXAS INSTITUTE FOR SURGERY AT PRESBYTERIAN HOSPIT,DALLAS,DALLAS,1,Acute Care Hospitals,Physician,For-profit,,1,1,0,0.9556,,,,,,0.9556,1.0,0.0,0.0,1.0,0.0109,5.0,117.0,45.0
+453314,TEXAS SCOTTISH RITE HOSPITAL FOR CHILDREN,DALLAS,DALLAS,1,Childrens,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+450044,UT OF TEXAS  SOUTHWESTERN UNIVERSITY HOSPITAL - WILLIAM P. CLEMENTS JR.,DALLAS,DALLAS,1,Acute Care Hospitals,Government - State,Government,4.0,1,6,4,1.0397,1.1005,0.9909,1.0535,1.0604,1.0959,0.9371,0.9976,0.24,1.0,1.0,0.1097,4.0,3513.0,16.0
+450678,WHITE ROCK MEDICAL CENTER,DALLAS,DALLAS,1,Acute Care Hospitals,Proprietary,For-profit,2.0,1,3,3,1.0512,,1.0675,1.0741,1.0121,,,0.9938,0.62,1.0,4.0,0.2617,,,
+450883,BAYLOR MEDICAL CENTER AT TROPHY CLUB,TROPHY CLUB,DENTON,1,Acute Care Hospitals,Proprietary,For-profit,,1,1,0,0.8593,,,,,,0.8593,1.0,0.0,0.0,1.0,0.0365,2.0,105.0,21.0
+670062,BAYLOR SCOTT & WHITE EMERGENCY HOSPITAL,AUBREY,DENTON,1,Acute Care Hospitals,Proprietary,For-profit,,1,1,0,0.9893,,,0.9893,,,,1.0,0.0,0.0,1.0,0.0685,,91.0,21.0
+450853,BAYLOR SCOTT & WHITE MEDICAL CENTER - FRISCO,FRISCO,DENTON,1,Acute Care Hospitals,Proprietary,For-profit,3.0,1,1,1,1.0748,,,,,,1.0748,0.9959,0.41,1.0,1.0,0.0297,4.0,231.0,9.0
+670346,BAYLOR SCOTT AND WHITE MEDICAL CENTER FRISCO AT PG,FRISCO,DENTON,1,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+670347,BAYLOR SCOTT AND WHITE THE HEART HOSPITAL CORINTH,DENTON,DENTON,1,Acute Care Hospitals,Physician,For-profit,,0,0,0,,,,,,,,,,,,,,,
+450895,BAYLOR SCOTT WHITE THE HEART HOSPITAL CORINTH,DENTON,DENTON,1,Acute Care Hospitals,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+450730,CARROLLTON REGIONAL MEDICAL CENTER,CARROLLTON,DENTON,1,Acute Care Hospitals,Proprietary,For-profit,2.0,1,4,3,1.0021,1.0472,1.0167,1.0015,,,0.9431,0.9983,0.17,1.0,2.0,0.1651,2.0,261.0,13.0
+454119,CARROLLTON SPRINGS,CARROLLTON,DENTON,1,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+670010,MAYHILL HOSPITAL,DENTON,DENTON,1,Acute Care Hospitals,Proprietary,For-profit,,1,0,0,,,,,,,,,,,,,,,
+450634,MEDICAL CITY DENTON,DENTON,DENTON,1,Acute Care Hospitals,Proprietary,For-profit,4.0,1,6,5,1.0413,1.027,1.066,1.0884,0.9791,1.0435,1.0439,0.992,0.8,1.0,2.0,0.1558,3.0,1488.0,19.0
+450669,MEDICAL CITY LEWISVILLE,LEWISVILLE,DENTON,1,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,3.0,1,4,3,1.0188,1.0292,0.9823,1.0382,1.0255,,,0.996,0.4,1.0,1.0,0.1229,3.0,609.0,15.0
+454161,MEDICAL CITY MENTAL HEALTH AND WELLNESS CENTER,FRISCO,DENTON,1,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+670260,TEXAS HEALTH HOSPITAL FRISCO,FRISCO,DENTON,1,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,4,3,1.0041,1.0237,1.0088,0.9356,1.0483,,,0.9985,0.15,1.0,1.0,0.0858,3.0,822.0,18.0
+450743,TEXAS HEALTH PRESBYTERIAN HOSPITAL DENTON,DENTON,DENTON,1,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,5.0,1,5,2,0.965,0.9158,0.8921,1.0335,0.9793,1.0043,,0.997,0.3,1.0,1.0,0.0976,3.0,1124.0,19.0
+670068,TEXAS HEALTH PRESBYTERIAN HOSPITAL FLOWER MOUND,FLOWER MOUND,DENTON,1,Acute Care Hospitals,Proprietary,For-profit,5.0,1,3,0,0.9635,,0.9623,0.9703,0.9579,,,1.0,0.0,0.0,1.0,0.0526,4.0,1064.0,26.0
+450893,THE HEART HOSPITAL BAYLOR DENTON,DENTON,DENTON,1,Acute Care Hospitals,Government - Hospital District or Authority,Government,5.0,1,3,2,0.9739,1.0222,1.0406,,,0.859,,0.9963,0.37,1.0,1.0,0.0214,4.0,374.0,40.0
+454104,UNIVERSITY BEHAVIORAL HEALTH OF DENTON,DENTON,DENTON,1,Psychiatric,Government - State,Government,,0,0,0,,,,,,,,,,,,,,,
+450563,BAYLOR SCOTT & WHITE MEDICAL CENTER  GRAPEVINE,GRAPEVINE,TARRANT,1,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,5,3,1.0181,1.0314,0.9421,0.9939,1.0184,,1.1048,0.9987,0.13,1.0,1.0,0.0613,3.0,1539.0,19.0
+450137,BAYLOR SCOTT AND WHITE ALL SAINTS MEDICAL CENTER,FORT WORTH,TARRANT,1,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,5,4,1.0339,1.0095,1.0846,1.0407,1.0507,0.984,,0.9968,0.32,1.0,1.0,0.1233,3.0,1141.0,14.0
+670067,BAYLOR SCOTT AND WHITE ORTHOPEDIC AND SPINE HOSPI,ARLINGTON,TARRANT,1,Acute Care Hospitals,Proprietary,For-profit,,1,1,0,0.9216,,,,,,0.9216,1.0,0.0,0.0,1.0,0.0094,4.0,343.0,36.0
+450880,BAYLOR SCOTT AND WHITE SURGICAL HOSPITAL FORTWORTH,FORT WORTH,TARRANT,1,Acute Care Hospitals,Physician,For-profit,,1,1,0,0.9898,,,,,,0.9898,1.0,0.0,0.0,1.0,0.0332,3.0,289.0,33.0
+453300,COOK CHILDRENS MEDICAL CENTER,FORT WORTH,TARRANT,1,Childrens,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+450039,JPS HEALTH NETWORK,FORT WORTH,TARRANT,1,Acute Care Hospitals,Government - Hospital District or Authority,Government,4.0,1,3,0,0.9775,,0.9661,0.9948,0.9716,,,1.0,0.0,0.0,4.0,0.288,3.0,2148.0,17.0
+670265,LEGENT ORTHOPEDIC HOSPITAL,GRAPEVINE,TARRANT,1,Acute Care Hospitals,Proprietary,For-profit,,1,0,0,,,,,,,,1.0,0.0,0.0,1.0,0.0274,3.0,116.0,25.0
+670103,MEDICAL CITY ALLIANCE,FORT WORTH,TARRANT,1,Acute Care Hospitals,Proprietary,For-profit,3.0,1,4,3,1.0062,1.0249,1.0003,0.9946,1.0051,,,0.9991,0.09,1.0,1.0,0.1322,3.0,707.0,14.0
+450675,MEDICAL CITY ARLINGTON,ARLINGTON,TARRANT,1,Acute Care Hospitals,Proprietary,For-profit,2.0,1,5,4,1.0577,1.097,1.041,1.0996,0.9793,1.0718,,0.9907,0.93,1.0,2.0,0.1614,2.0,842.0,13.0
+450672,MEDICAL CITY FORT WORTH,FORT WORTH,TARRANT,1,Acute Care Hospitals,Proprietary,For-profit,2.0,1,6,5,1.0692,1.2367,1.0387,1.0425,1.0305,0.9816,1.0853,0.9917,0.83,1.0,2.0,0.1598,2.0,739.0,20.0
+454079,MEDICAL CITY MENTAL HEALTH AND WELLNESS CENTER,FORT WORTH,TARRANT,1,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+450087,MEDICAL CITY NORTH HILLS,NORTH RICHLAND HILLS,TARRANT,1,Acute Care Hospitals,Proprietary,For-profit,2.0,1,5,4,1.0248,1.0351,1.0547,1.0523,1.0143,0.9678,,0.9939,0.61,1.0,2.0,0.1637,3.0,615.0,18.0
+454124,MESA SPRINGS,FORT WORTH,TARRANT,1,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+670023,METHODIST MANSFIELD MEDICAL CENTER,MANSFIELD,TARRANT,1,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,6,3,1.0043,1.0082,0.9648,0.9899,1.0237,1.0465,0.9924,0.9986,0.14,1.0,1.0,0.1209,4.0,1295.0,20.0
+670132,METHODIST SOUTHLAKE MEDICAL CENTER,SOUTHLAKE,TARRANT,1,Acute Care Hospitals,Proprietary,For-profit,,1,0,0,,,,,,,,1.0,0.0,0.0,1.0,0.0557,5.0,129.0,31.0
+454012,MILLWOOD HOSPITAL,ARLINGTON,TARRANT,1,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+454148,PERIMETER BEHAVIORAL HOSPITAL OF ARLINGTON,ARLINGTON,TARRANT,1,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+670121,SAINT CAMILLUS MEDICAL CENTER,HURST,TARRANT,1,Acute Care Hospitals,Proprietary,For-profit,,1,0,0,,,,,,,,1.0,0.0,0.0,1.0,0.1,,,
+450064,TEXAS HEALTH ARLINGTON MEMORIAL HOSPITAL,ARLINGTON,TARRANT,1,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,3,2,1.0169,,0.9798,1.0215,1.0494,,,0.9978,0.22,1.0,1.0,0.1434,3.0,933.0,17.0
+450135,TEXAS HEALTH HARRIS METHODIST FORT WORTH,FORT WORTH,TARRANT,1,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,5,1,0.9576,0.9994,0.8953,0.9939,1.0216,0.8778,,0.9997,0.03,1.0,1.0,0.1378,3.0,4030.0,18.0
+670085,TEXAS HEALTH HARRIS METHODIST HOSPITAL ALLIANCE,FORT WORTH,TARRANT,1,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,5.0,1,4,1,0.9749,1.0132,0.9865,0.9252,0.9748,,,0.9997,0.03,1.0,1.0,0.0993,3.0,727.0,18.0
+450419,TEXAS HEALTH HARRIS METHODIST HOSPITAL AZLE,AZLE,TARRANT,1,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,3,0,0.9403,,0.9505,0.8929,0.9774,,,1.0,0.0,0.0,1.0,0.1286,4.0,196.0,19.0
+450888,TEXAS HEALTH HARRIS METHODIST HOSPITAL SOUTHLAKE,SOUTHLAKE,TARRANT,1,Acute Care Hospitals,Proprietary,For-profit,,1,1,1,1.175,,,,,,1.175,0.97,3.0,1.0,1.0,0.0154,4.0,156.0,44.0
+450779,TEXAS HEALTH HARRIS METHODIST HOSPITAL SOUTHWEST F,FORT WORTH,TARRANT,1,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,5.0,1,5,1,0.9884,1.0422,0.9982,0.944,0.9791,,0.9783,0.999,0.1,1.0,1.0,0.0931,4.0,1650.0,20.0
+450639,TEXAS HEALTH HARRIS METHODIST HURST-EULESS-BEDFORD,BEDFORD,TARRANT,1,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,5,4,1.0541,1.0535,1.0596,1.1385,1.0427,0.9764,,0.9873,1.27,1.0,1.0,0.0896,3.0,1062.0,19.0
+670071,TEXAS HEALTH HEART & VASCULAR HOSPITAL ARLINGTON,ARLINGTON,TARRANT,1,Acute Care Hospitals,Physician,For-profit,4.0,1,3,0,0.979,0.9852,0.9835,,,0.9684,,1.0,0.0,0.0,1.0,0.0626,4.0,305.0,33.0
+670309,TEXAS HEALTH HOSPITAL MANSFIELD,MANSFIELD,TARRANT,1,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,5.0,1,2,1,0.9819,,0.9557,1.008,,,,0.9993,0.07,1.0,1.0,0.0905,4.0,208.0,11.0
+450677,TEXAS HEALTH HUGULEY HOSPITAL FORT WORTH SOUTH,FORT WORTH,TARRANT,1,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,3.0,1,4,2,1.0406,1.0848,0.9892,0.9926,1.0959,,,0.9965,0.35,1.0,1.0,0.1424,3.0,1530.0,13.0
+450872,USMD HOSPITAL AT ARLINGTON L P,ARLINGTON,TARRANT,1,Acute Care Hospitals,Physician,For-profit,,1,0,0,,,,,,,,1.0,0.0,0.0,1.0,0.0146,2.0,124.0,26.0
+454128,WELLBRIDGE HEALTHCARE FORT WORTH,FORT WORTH,TARRANT,1,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+450143,ASCENSION SETON SMITHVILLE,,,0,,,,,1,0,0,,,,,,,,1.0,0.0,0.0,1.0,0.1099,,,
+450411,EASTLAND MEMORIAL HOSPITAL,,,0,,,,,1,1,0,0.9771,,,0.9771,,,,1.0,0.0,0.0,4.0,0.3013,,,
+450827,KELL WEST REGIONAL HOSPITAL,,,0,,,,,1,1,0,0.9501,,,0.9501,,,,1.0,0.0,0.0,1.0,0.0585,,,
+450271,MEDICAL CITY DECATUR,,,0,,,,,1,4,3,1.0573,1.1288,1.1327,0.9221,1.0456,,,0.9902,0.98,1.0,2.0,0.1495,,,
+450747,PALESTINE REGIONAL MEDICAL CENTER,PALESTINE,ANDERSON,0,Acute Care Hospitals,Proprietary,For-profit,1.0,1,3,3,1.0378,,1.0064,1.0197,1.0873,,,0.9959,0.41,1.0,3.0,0.2285,3.0,226.0,12.0
+450144,PERMIAN REGIONAL MEDICAL CENTER ANDREWS COUNTY HO,ANDREWS,ANDREWS,0,Acute Care Hospitals,Government - Hospital District or Authority,Government,,1,1,0,0.9843,,,0.9843,,,,1.0,0.0,0.0,1.0,0.1226,,82.0,20.0
+450211,CHI ST LUKES HEALTH MEMORIAL LUFKIN,LUFKIN,ANGELINA,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,2.0,1,4,3,1.036,1.0871,1.0666,1.0032,0.9872,,,0.9948,0.52,1.0,2.0,0.1804,3.0,516.0,17.0
+454123,OCEANS BEHAVIORAL HOSPITAL OF LUFKIN LLC,LUFKIN,ANGELINA,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+450484,WOODLAND HEIGHTS MEDICAL CENTER,LUFKIN,ANGELINA,0,Acute Care Hospitals,Proprietary,For-profit,3.0,1,6,3,1.002,1.0253,0.9353,1.0118,0.9621,1.1237,0.9536,0.9958,0.42,1.0,3.0,0.2066,2.0,403.0,13.0
+450165,METHODIST HOSPITAL ATASCOSA,JOURDANTON,ATASCOSA,0,Acute Care Hospitals,Proprietary,For-profit,3.0,1,2,1,0.9904,,1.0219,0.9589,,,,0.9989,0.11,1.0,3.0,0.2189,3.0,131.0,14.0
+450253,BELLVILLE MEDICAL CENTER,BELLVILLE,AUSTIN,0,Acute Care Hospitals,Government - Hospital District or Authority,Government,,1,0,0,,,,,,,,1.0,0.0,0.0,1.0,0.1339,,,
+451372,MULESHOE AREA MEDICAL CENTER,MULESHOE,BAILEY,0,Critical Access Hospitals,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+671304,ASCENSION SETON SMITHVILLE,SMITHVILLE,BASTROP,0,Critical Access Hospitals,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+451399,SEYMOUR HOSPITAL,SEYMOUR,BAYLOR,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,26.0,18.0
+450082,CHRISTUS SPOHN HOSPITAL BEEVILLE,BEEVILLE,BEE,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,2.0,1,2,1,1.0291,,0.9972,1.0609,,,,0.9957,0.43,1.0,4.0,0.2808,3.0,144.0,15.0
+450152,ADVENTHEALTH CENTRAL TEXAS,KILLEEN,BELL,0,Acute Care Hospitals,Voluntary non-profit - Church,Non-profit,3.0,1,4,4,1.0418,1.0226,1.0156,1.0858,1.0431,,,0.9911,0.89,1.0,2.0,0.1758,4.0,527.0,11.0
+450054,BAYLOR SCOTT & WHITE MEDICAL CENTER - TEMPLE,TEMPLE,BELL,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,5.0,1,6,4,0.9943,0.9981,1.0043,0.8612,1.0141,1.0058,1.0822,0.9988,0.12,1.0,1.0,0.1371,3.0,2096.0,17.0
+454152,CANYON CREEK BEHAVIORAL HEALTH,TEMPLE,BELL,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+454114,CEDAR CREST HOSPITAL & RTC,BELTON,BELL,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+45070F,Darnall AMC (FT Cavazos),Fort Cavazos,BELL,0,Acute Care - Department of Defense,Department of Defense,Federal / VA / DoD,,0,0,0,,,,,,,,,,,,,4.0,854.0,32.0
+670080,SETON MEDICAL CENTER HARKER HEIGHTS,HARKER HEIGHTS,BELL,0,Acute Care Hospitals,Proprietary,For-profit,4.0,1,4,3,1.0405,0.9752,1.0275,1.0883,1.071,,,0.9918,0.82,1.0,2.0,0.1703,3.0,474.0,18.0
+45086F,TEMPLE VA MEDICAL CENTER (VA CENTRAL TEXAS HEALTHCARE SYSTEM),TEMPLE,BELL,0,Acute Care - Veterans Administration,Veterans Health Administration,Federal / VA / DoD,4.0,0,0,0,,,,,,,,,,,,,4.0,522.0,30.0
+670336,BANDERA FAMILY HOSPITAL,SAN ANTONIO,BEXAR,0,Acute Care Hospitals,Proprietary,For-profit,,1,0,0,,,,,,,,,,,,,,,
+450058,BAPTIST MEDICAL CENTER,SAN ANTONIO,BEXAR,0,Acute Care Hospitals,Proprietary,For-profit,3.0,1,6,1,0.9639,0.9646,0.9353,0.9315,0.9057,0.9484,1.098,0.9993,0.07,1.0,2.0,0.1839,2.0,3760.0,13.0
+670078,BAPTIST NEIGHBORHOOD HOSPITAL THOUSAND OAKS,SAN ANTONIO,BEXAR,0,Acute Care Hospitals,Proprietary,For-profit,5.0,1,2,0,0.9689,,,0.9835,0.9543,,,1.0,0.0,0.0,1.0,0.0792,4.0,272.0,18.0
+45069F,Brooke Army Medical Center (FT Sam Houston),Fort Sam Houston,BEXAR,0,Acute Care - Department of Defense,Department of Defense,Federal / VA / DoD,,0,0,0,,,,,,,,,,,,,5.0,3779.0,39.0
+454159,CEDAR HILLS BEHAVIORAL,SAN ANTONIO,BEXAR,0,Psychiatric,Voluntary non-profit - Other,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+453315,CHILDREN'S HOSPITAL OF SAN ANTONIO,SAN ANTONIO,BEXAR,0,Childrens,Voluntary non-profit - Church,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+450237,CHRISTUS SANTA ROSA MEDICAL CENTER,SAN ANTONIO,BEXAR,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,3.0,1,6,3,1.0146,1.0572,1.0181,0.9607,0.9997,1.0654,0.9868,0.9948,0.52,1.0,2.0,0.1535,3.0,522.0,16.0
+670054,FOUNDATION SURGICAL HOSPITAL OF SAN ANTONIO,SAN ANTONIO,BEXAR,0,Acute Care Hospitals,Proprietary,For-profit,,1,1,1,1.0579,,,,,,1.0579,0.9957,0.43,1.0,1.0,0.036,,67.0,25.0
+454060,LAUREL RIDGE TREATMENT CENTER,SAN ANTONIO,BEXAR,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+450388,METHODIST HOSPITAL,SAN ANTONIO,BEXAR,0,Acute Care Hospitals,Proprietary,For-profit,4.0,1,6,4,1.0093,1.0698,1.0109,1.0155,1.0608,0.9377,0.9614,0.9968,0.32,1.0,2.0,0.1494,2.0,4480.0,19.0
+670055,METHODIST HOSPITAL  STONE OAK,SAN ANTONIO,BEXAR,0,Acute Care Hospitals,Proprietary,For-profit,4.0,1,6,2,0.9683,0.9085,0.9545,1.0454,0.9856,1.0989,0.817,0.9972,0.28,1.0,1.0,0.082,2.0,722.0,25.0
+454132,SAN ANTONIO BEHAVIORAL HEALTHCARE HOSPITAL,SAN ANTONIO,BEXAR,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+454011,SAN ANTONIO STATE HOSP  STATE SCHOOL,SAN ANTONIO,BEXAR,0,Psychiatric,Government - State,Government,,0,0,0,,,,,,,,,,,,,,,
+45090F,SAN ANTONIO VA MEDICAL CENTER (VA SOUTH TEXAS HEALTHCARE SYSTEM),SAN ANTONIO,BEXAR,0,Acute Care - Veterans Administration,Veterans Health Administration,Federal / VA / DoD,5.0,0,0,0,,,,,,,,,,,,,4.0,599.0,29.0
+670112,SOUTH TEXAS SPECIALTY HOSPITAL,SAN ANTONIO,BEXAR,0,Acute Care Hospitals,Proprietary,For-profit,,1,1,0,0.7973,,,,,,0.7973,1.0,0.0,0.0,1.0,0.0138,5.0,104.0,30.0
+450856,SOUTH TEXAS SPINE AND SURGICAL HOSPITAL,SAN ANTONIO,BEXAR,0,Acute Care Hospitals,Physician,For-profit,,1,1,0,0.8173,,,,,,0.8173,1.0,0.0,0.0,1.0,0.0276,4.0,260.0,45.0
+670125,TEXAS CENTER FOR INFECTIOUS DISEASE,SAN ANTONIO,BEXAR,0,Acute Care Hospitals,Government - State,Government,,1,0,0,,,,,,,,,,,,,,,
+450213,UNIVERSITY HEALTH SYSTEM,SAN ANTONIO,BEXAR,0,Acute Care Hospitals,Government - Hospital District or Authority,Government,3.0,1,5,2,0.9923,0.9608,1.0345,0.9853,0.965,1.0159,,0.9995,0.05,1.0,2.0,0.1877,3.0,2238.0,20.0
+670335,UT HEALTH SAN ANTONIO MULTISPECIALTY & RESEARCH HO,SAN ANTONIO,BEXAR,0,Acute Care Hospitals,Government - State,Government,,1,0,0,,,,,,,,,,,,,,,
+670333,WESTOVER HILLS BAPTIST HOSPITAL,SAN ANTONIO,BEXAR,0,Acute Care Hospitals,Proprietary,For-profit,,1,0,0,,,,,,,,,,,,,3.0,343.0,13.0
+451385,GOODALL WITCHER HOSPITAL,CLIFTON,BOSQUE,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,,
+450801,CHRISTUS ST MICHAEL HEALTH SYSTEM,TEXARKANA,BOWIE,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,3.0,1,6,3,0.9936,1.1119,0.9764,1.0194,0.9831,1.0069,0.8637,0.9953,0.47,1.0,2.0,0.1874,3.0,636.0,19.0
+450200,WADLEY REGIONAL MEDICAL CENTER,TEXARKANA,BOWIE,0,Acute Care Hospitals,Physician,For-profit,,1,4,3,1.0133,0.949,1.0291,1.0743,1.001,,,0.9961,0.39,1.0,4.0,0.2457,,,
+450072,CHI ST LUKE'S HEALTH BRAZOSPORT,LAKE JACKSON,BRAZORIA,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,4,3,1.0139,0.9251,1.0725,1.0207,1.0372,,,0.9928,0.72,1.0,1.0,0.129,3.0,497.0,14.0
+670106,HCA HOUSTON HEALTHCARE PEARLAND,PEARLAND,BRAZORIA,0,Acute Care Hospitals,Proprietary,For-profit,3.0,1,2,2,1.0339,,1.0298,1.0381,,,,0.9972,0.28,1.0,3.0,0.2115,2.0,353.0,10.0
+451311,SWEENY COMMUNITY HOSPITAL,SWEENY,BRAZORIA,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,59.0,22.0
+670088,BAYLOR SCOTT & WHITE MEDICAL CENTER- COLLEGE STATI,COLLEGE STATION,BRAZOS,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,6,4,1.034,0.9589,1.03,0.9811,1.0733,1.0104,1.1504,0.9961,0.39,1.0,1.0,0.1022,4.0,1248.0,20.0
+450011,CHI ST JOSEPH HEALTH REGIONAL HOSPITAL,BRYAN,BRAZOS,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,2.0,1,6,3,0.9804,0.9348,1.0296,0.9973,1.0319,1.0488,0.8402,0.9967,0.33,1.0,2.0,0.1488,3.0,1195.0,14.0
+450834,"PHYSICIANS CENTRE,THE",BRYAN,BRAZOS,0,Acute Care Hospitals,Proprietary,For-profit,,1,1,0,0.9264,,,,,,0.9264,1.0,0.0,0.0,1.0,0.008,4.0,172.0,40.0
+451378,BIG BEND REGIONAL MEDICAL CENTER,ALPINE,BREWSTER,0,Critical Access Hospitals,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,88.0,21.0
+450587,HENDRICK MEDICAL CENTER BROWNWOOD,BROWNWOOD,BROWN,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,1.0,1,5,1,1.0534,0.9285,0.9673,0.9808,0.9568,,1.4337,0.9851,1.49,1.0,3.0,0.1969,2.0,396.0,16.0
+451305,BURLESON ST JOSEPH HEALTH CENTER,CALDWELL,BURLESON,0,Critical Access Hospitals,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+451365,ASCENSION SETON HIGHLAND LAKES,BURNET,BURNET,0,Critical Access Hospitals,Voluntary non-profit - Private,Non-profit,5.0,0,0,0,,,,,,,,,,,,,,,
+670108,BAYLOR SCOTT & WHITE MEDICAL CENTER - MARBLE FALLS,MARBLE FALLS,BURNET,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,4,1,0.9818,,0.981,0.9254,0.9395,,1.0812,0.9981,0.19,1.0,1.0,0.08,4.0,511.0,24.0
+451371,ASCENSION SETON EDGAR B DAVIS,LULING,CALDWELL,0,Critical Access Hospitals,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+451356,MEMORIAL MEDICAL CENTER,PORT LAVACA,CALHOUN,0,Critical Access Hospitals,Government - Local,Government,4.0,0,0,0,,,,,,,,,,,,,,68.0,20.0
+450855,HARLINGEN MEDICAL CENTER,HARLINGEN,CAMERON,0,Acute Care Hospitals,Proprietary,For-profit,4.0,1,6,2,0.9813,1.044,0.9835,0.933,0.9613,1.013,0.9528,0.9988,0.12,1.0,4.0,0.2572,3.0,402.0,41.0
+454141,PALMS BEHAVIORAL HEALTH,HARLINGEN,CAMERON,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+454088,RIO GRANDE STATE CENTER,HARLINGEN,CAMERON,0,Psychiatric,Government - State,Government,,0,0,0,,,,,,,,,,,,,,,
+450028,VALLEY BAPTIST MEDICAL CENTER- BROWNSVILLE,BROWNSVILLE,CAMERON,0,Acute Care Hospitals,Proprietary,For-profit,3.0,1,4,2,1.0013,0.9898,1.0058,1.0099,0.9999,,,1.0,0.0,0.0,5.0,0.3956,2.0,430.0,8.0
+450662,VALLEY REGIONAL MEDICAL CENTER,BROWNSVILLE,CAMERON,0,Acute Care Hospitals,Proprietary,For-profit,2.0,1,4,3,1.0425,1.0522,1.0524,0.9952,,1.0701,,0.9958,0.42,1.0,5.0,0.3408,2.0,879.0,13.0
+450033,VHS HARLINGEN HOSPITAL COMPANY LLC,HARLINGEN,CAMERON,0,Acute Care Hospitals,Proprietary,For-profit,2.0,1,5,2,1.0193,1.1217,0.9021,1.1422,0.9808,,0.9498,0.9917,0.83,1.0,4.0,0.3047,2.0,748.0,11.0
+451367,UT HEALTH EAST TEXAS PITTSBURG HOSPITAL,PITTSBURG,CAMP,0,Critical Access Hospitals,Proprietary,For-profit,3.0,0,0,0,,,,,,,,,,,,,5.0,155.0,24.0
+451350,PLAINS MEMORIAL HOSPITAL,DIMMITT,CASTRO,0,Critical Access Hospitals,Government - Local,Government,,0,0,0,,,,,,,,,,,,,,26.0,15.0
+451320,BAYSIDE COMMUNITY HOSPITAL,ANAHUAC,CHAMBERS,0,Critical Access Hospitals,Voluntary non-profit - Other,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+451328,RICELAND MEDICAL CENTER,WINNIE,CHAMBERS,0,Critical Access Hospitals,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+451319,CHRISTUS MOTHER FRANCES HOSPITAL- JACKSONVILLE,JACKSONVILLE,CHEROKEE,0,Critical Access Hospitals,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,5.0,128.0,24.0
+454009,RUSK STATE HOSP,RUSK,CHEROKEE,0,Psychiatric,Government - State,Government,,0,0,0,,,,,,,,,,,,,,,
+450194,UT HEALTH EAST TEXAS JACKSONVILLE HOSPITAL,JACKSONVILLE,CHEROKEE,0,Acute Care Hospitals,Proprietary,For-profit,,1,2,2,1.0101,,1.0033,1.0169,,,,0.998,0.2,1.0,2.0,0.1808,4.0,166.0,15.0
+450369,CHILDRESS REGIONAL MEDICAL CENTER,CHILDRESS,CHILDRESS,0,Acute Care Hospitals,Government - Hospital District or Authority,Government,,1,3,0,0.9427,,,0.923,0.9847,,0.9205,1.0,0.0,0.0,3.0,0.195,,71.0,19.0
+451362,CLAY COUNTY MEMORIAL HOSPITAL,HENRIETTA,CLAY,0,Critical Access Hospitals,Government - Local,Government,,0,0,0,,,,,,,,,,,,,,,
+451366,COCHRAN MEMORIAL HOSPITAL,MORTON,COCHRAN,0,Critical Access Hospitals,Government - Local,Government,,0,0,0,,,,,,,,,,,,,,,
+451347,COLEMAN COUNTY MEDICAL CENTER COMPANY,COLEMAN,COLEMAN,0,Critical Access Hospitals,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,45.0,23.0
+451355,COLLINGSWORTH GENERAL HOSPITAL,WELLINGTON,COLLINGSWORTH,0,Critical Access Hospitals,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+450370,COLUMBUS COMMUNITY HOSPITAL,COLUMBUS,COLORADO,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,2.0,1,2,1,0.9748,,1.0167,0.9329,,,,0.9984,0.16,1.0,2.0,0.1899,3.0,125.0,24.0
+451312,RICE MEDICAL CENTER,EAGLE LAKE,COLORADO,0,Critical Access Hospitals,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+670098,RESOLUTE HEALTH HOSPITAL,NEW BRAUNFELS,COMAL,0,Acute Care Hospitals,Proprietary,For-profit,4.0,1,5,3,0.9985,1.0117,1.069,1.054,0.9607,,0.8969,0.9924,0.76,1.0,1.0,0.0883,3.0,806.0,15.0
+451382,COMANCHE COUNTY MEDICAL CENTER,COMANCHE,COMANCHE,0,Critical Access Hospitals,Voluntary non-profit - Private,Non-profit,3.0,0,0,0,,,,,,,,,,,,,,55.0,23.0
+451325,CONCHO COUNTY HOSPITAL,EDEN,CONCHO,0,Critical Access Hospitals,Government - Local,Government,,0,0,0,,,,,,,,,,,,,,,
+451335,MUENSTER MEMORIAL HOSPITAL,MUENSTER,COOKE,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,,
+450090,NORTH TEXAS MEDICAL CENTER,GAINESVILLE,COOKE,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,4,0,0.9765,,0.9774,0.9493,0.9907,,0.9884,1.0,0.0,0.0,2.0,0.175,4.0,286.0,26.0
+451379,CORYELL MEMORIAL HOSPITAL,GATESVILLE,CORYELL,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,5.0,134.0,28.0
+451353,CRANE COUNTY HOSPITAL DISTRICT,CRANE,CRANE,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,,
+670779,CROSBYTON CLINIC HOSPITAL,CROSBYTON,CROSBY,0,Rural Emergency Hospital,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+451338,CULBERSON HOSPITAL,VAN HORN,CULBERSON,0,Critical Access Hospitals,Voluntary non-profit - Other,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+451331,COON MEMORIAL HOSPITAL,DALHART,DALLAM,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,59.0,39.0
+450489,MEDICAL ARTS HOSPITAL,LAMESA,DAWSON,0,Acute Care Hospitals,Government - Hospital District or Authority,Government,,1,0,0,,,,,,,,1.0,0.0,0.0,2.0,0.1598,,,
+450597,CUERO REGIONAL HOSPITAL,CUERO,DE WITT,0,Acute Care Hospitals,Government - Hospital District or Authority,Government,4.0,1,2,0,0.9424,,0.9623,0.9224,,,,1.0,0.0,0.0,3.0,0.2053,,32.0,11.0
+450155,HEREFORD REGIONAL MEDICAL CENTER,HEREFORD,DEAF SMITH,0,Acute Care Hospitals,Government - Hospital District or Authority,Government,,1,1,0,0.9888,,,0.9888,,,,1.0,0.0,0.0,2.0,0.1475,,37.0,20.0
+451390,DIMMIT REGIONAL HOSPITAL,CARRIZO SPRINGS,DIMMIT,0,Critical Access Hospitals,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+671303,EASTLAND MEMORIAL HOSPITAL,EASTLAND,EASTLAND,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,,
+450132,MEDICAL CENTER HOSPITAL,ODESSA,ECTOR,0,Acute Care Hospitals,Government - Hospital District or Authority,Government,3.0,1,5,0,0.9401,0.9225,0.8982,0.9688,0.9542,0.9569,,1.0,0.0,0.0,3.0,0.1981,3.0,2033.0,21.0
+450661,ODESSA REGIONAL MEDICAL CENTER,ODESSA,ECTOR,0,Acute Care Hospitals,Proprietary,For-profit,3.0,1,4,0,0.9522,0.9201,0.9689,0.9416,0.9781,,,1.0,0.0,0.0,2.0,0.1761,2.0,317.0,8.0
+454109,EL PASO BEHAVIORAL HEALTH SYSTEM,EL PASO,EL PASO,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+453313,EL PASO CHILDREN'S HOSPITAL,EL PASO,EL PASO,0,Childrens,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+454100,EL PASO PSYCHIATRIC CENTER,EL PASO,EL PASO,0,Psychiatric,Government - State,Government,,0,0,0,,,,,,,,,,,,,,,
+450107,LAS PALMAS MEDICAL CENTER A CAMPUS OF LPDS HEALTHC,EL PASO,EL PASO,0,Acute Care Hospitals,Proprietary,For-profit,2.0,1,6,4,1.0273,1.0522,1.0385,1.1155,0.9956,1.0469,0.9149,0.9937,0.63,1.0,4.0,0.286,2.0,1431.0,15.0
+454146,RIO VISTA BEHAVIORAL HEALTH,EL PASO,EL PASO,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+450668,SIERRA MEDICAL CENTER,EL PASO,EL PASO,0,Acute Care Hospitals,Proprietary,For-profit,2.0,1,5,3,1.0593,0.9468,1.0278,0.9629,,1.2096,1.1493,0.9916,0.84,1.0,3.0,0.2091,2.0,1373.0,21.0
+670047,THE HOSPITALS OF PROVIDENCE - EAST CAMPUS,EL PASO,EL PASO,0,Acute Care Hospitals,Proprietary,For-profit,2.0,1,3,2,1.0196,1.0638,0.8867,1.1082,,,,0.9952,0.48,1.0,4.0,0.2452,2.0,920.0,12.0
+450002,THE HOSPITALS OF PROVIDENCE - MEMORIAL CAMPUS,EL PASO,EL PASO,0,Acute Care Hospitals,Proprietary,For-profit,2.0,1,3,1,1.0036,0.9984,0.9869,1.0254,,,,0.999,0.1,1.0,4.0,0.2497,2.0,564.0,10.0
+670124,THE HOSPITALS OF PROVIDENCE HORIZON CITY CAMPUS,HORIZON CITY,EL PASO,0,Acute Care Hospitals,Proprietary,For-profit,,1,1,0,0.9681,,,0.9681,,,,1.0,0.0,0.0,1.0,0.1081,,98.0,17.0
+670120,THE HOSPITALS OF PROVIDENCE TRANSMOUNTAIN CAMPUS,EL PASO,EL PASO,0,Acute Care Hospitals,Proprietary,For-profit,2.0,1,3,3,1.0592,1.0286,1.0277,1.1214,,,,0.992,0.8,1.0,3.0,0.229,2.0,750.0,15.0
+450024,UNIVERSITY MEDICAL CENTER OF EL PASO,EL PASO,EL PASO,0,Acute Care Hospitals,Physician,For-profit,3.0,1,4,2,1.0149,1.0637,0.9809,1.031,0.984,,,0.9989,0.11,1.0,4.0,0.2573,3.0,2528.0,23.0
+45068F,William Beaumont AMG (FT Bliss),El Paso,EL PASO,0,Acute Care - Department of Defense,Department of Defense,Federal / VA / DoD,,0,0,0,,,,,,,,,,,,,5.0,796.0,36.0
+450372,BAYLOR SCOTT & WHITE MEDICAL CENTER- WAXAHACHIE,WAXAHACHIE,ELLIS,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,4,3,1.051,1.1342,1.0851,1.0258,0.9589,,,0.9942,0.58,1.0,1.0,0.1299,3.0,637.0,17.0
+450833,ENNIS REGIONAL MEDICAL CENTER,ENNIS,ELLIS,0,Acute Care Hospitals,Proprietary,For-profit,,1,1,1,1.0316,,,1.0316,,,,0.9966,0.34,1.0,3.0,0.2199,,40.0,15.0
+670300,METHODIST MIDLOTHIAN MEDICAL CENTER,MIDLOTHIAN,ELLIS,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,3,0,0.9862,,0.9782,0.9886,0.9917,,,1.0,0.0,0.0,1.0,0.1037,4.0,393.0,21.0
+450351,TEXAS HEALTH HARRIS METHODIST HOSPITAL STEPHENVILL,STEPHENVILLE,ERATH,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,2,1,1.0143,,1.048,0.9805,,,,0.9981,0.19,1.0,2.0,0.1748,4.0,196.0,21.0
+670780,FALLS COMMUNITY HOSPITAL AND CLINIC,MARLIN,FALLS,0,Rural Emergency Hospital,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+451370,TMC- BONHAM HOSPITAL,BONHAM,FANNIN,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,61.0,20.0
+451313,FISHER COUNTY HOSPITAL DISTRICT,ROTAN,FISHER,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,,
+451337,W J MANGOLD MEMORIAL HOSPITAL,LOCKNEY,FLOYD,0,Critical Access Hospitals,Physician,For-profit,,0,0,0,,,,,,,,,,,,,,,
+452114,ATRIUM MEDICAL CENTER,STAFFORD,FORT BEND,0,Long-term,Physician,For-profit,,0,0,0,,,,,,,,,,,,,,,
+450820,HOUSTON METHODIST SUGARLAND HOSPITAL,SUGAR LAND,FORT BEND,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,5.0,1,6,3,1.0548,1.0876,1.0519,0.9941,0.9984,0.9776,1.2191,0.9952,0.48,1.0,1.0,0.127,3.0,3340.0,21.0
+450847,MEMORIAL HERMANN KATY HOSPITAL,KATY,FORT BEND,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,3.0,1,4,1,0.9623,1.0235,0.9956,0.8793,0.9508,,,0.9996,0.04,1.0,2.0,0.1569,3.0,928.0,17.0
+450848,MEMORIAL HERMANN SUGAR LAND HOSPITAL,SUGAR LAND,FORT BEND,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,4,2,1.0133,0.9651,1.0448,1.0434,0.9999,,,0.9948,0.52,1.0,2.0,0.1752,2.0,960.0,17.0
+450330,OAKBEND MEDICAL CENTER,RICHMOND,FORT BEND,0,Acute Care Hospitals,Government - Hospital District or Authority,Government,3.0,1,3,1,1.0071,,0.993,1.0402,0.9881,,,0.9981,0.19,1.0,4.0,0.3149,2.0,170.0,13.0
+670053,ST LUKE'S SUGAR LAND HOSPITAL,SUGAR LAND,FORT BEND,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,3.0,1,2,2,1.0102,,1.0035,1.0169,,,,0.999,0.1,1.0,4.0,0.2451,2.0,322.0,9.0
+670314,ST MICHAELS MEDICAL HOSPITAL LLC,SUGAR LAND,FORT BEND,0,Acute Care Hospitals,Proprietary,For-profit,,1,0,0,,,,,,,,1.0,0.0,0.0,1.0,0.0,,,
+450860,SUGAR LAND SURGICAL HOSPITAL LLP,SUGAR LAND,FORT BEND,0,Acute Care Hospitals,Physician,For-profit,,1,1,0,0.9659,,,,,,0.9659,1.0,0.0,0.0,1.0,0.0536,,33.0,20.0
+454156,VOYAGES BEHAVIORAL HEALTH OF SUGAR LAND,SUGAR LAND,FORT BEND,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+454131,WESTPARK SPRINGS LLC,RICHMOND,FORT BEND,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+450658,FREESTONE MEDICAL CENTER,FAIRFIELD,FREESTONE,0,Acute Care Hospitals,Government - Hospital District or Authority,Government,,1,1,0,0.9856,,,0.9856,,,,1.0,0.0,0.0,2.0,0.1657,,,
+451391,FRIO REGIONAL HOSPITAL,PEARSALL,FRIO,0,Critical Access Hospitals,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,39.0,12.0
+451358,MEMORIAL HOSPITAL,SEMINOLE,GAINES,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,,
+453311,SHRINERS HOSPITALS FOR CHILDREN,GALVESTON,GALVESTON,0,Childrens,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+450018,UNIVERSITY OF TEXAS MEDICAL BRANCH GALVESTON,GALVESTON,GALVESTON,0,Acute Care Hospitals,Government - State,Government,3.0,1,5,4,1.0701,1.1487,1.0958,0.9895,1.0219,1.0946,,0.9908,0.92,1.0,1.0,0.1405,3.0,1708.0,14.0
+450604,METHODIST HOSPITAL HILL COUNTRY,FREDERICKSBURG,GILLESPIE,0,Acute Care Hospitals,Proprietary,For-profit,4.0,1,4,1,0.9511,,1.0082,0.9453,0.9757,,0.8753,0.9995,0.05,1.0,1.0,0.0631,4.0,437.0,28.0
+450235,MEMORIAL HOSPITAL,GONZALES,GONZALES,0,Acute Care Hospitals,Government - Hospital District or Authority,Government,,1,1,0,0.9818,,,0.9818,,,,1.0,0.0,0.0,2.0,0.189,,37.0,12.0
+451398,PAMPA REGIONAL MEDICAL CENTER,PAMPA,GRAY,0,Critical Access Hospitals,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+670076,BAYLOR SCOTT AND WHITE SURGICAL HOSPITAL AT SHERMA,SHERMAN,GRAYSON,0,Acute Care Hospitals,Physician,For-profit,3.0,1,1,1,1.1813,,,,,,1.1813,0.97,3.0,1.0,1.0,0.0667,,97.0,32.0
+454153,CARRUS BEHAVIORAL HOSPITAL,SHERMAN,GRAYSON,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+450324,TEXOMA MEDICAL CENTER,DENISON,GRAYSON,0,Acute Care Hospitals,Proprietary,For-profit,4.0,1,6,2,1.0091,0.9266,1.0884,1.1744,0.9828,0.9891,0.8935,0.9867,1.33,1.0,2.0,0.1581,3.0,650.0,17.0
+450469,WILSON N JONES REGIONAL MEDICAL CENTER,SHERMAN,GRAYSON,0,Acute Care Hospitals,Proprietary,For-profit,2.0,1,4,1,0.9878,0.9825,1.0525,0.9419,0.9744,,,0.9967,0.33,1.0,2.0,0.188,2.0,194.0,14.0
+450032,CHRISTUS GOOD SHEPHERD MEDICAL CENTER,LONGVIEW,GREGG,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,5,4,1.0379,1.061,1.0597,1.0762,1.0147,0.9778,,0.9908,0.92,1.0,3.0,0.193,3.0,530.0,16.0
+450702,LONGVIEW REGIONAL MEDICAL CENTER,LONGVIEW,GREGG,0,Acute Care Hospitals,Proprietary,For-profit,3.0,1,6,3,1.0331,1.1642,0.9784,1.0351,0.9592,1.0895,0.972,0.9931,0.69,1.0,1.0,0.1275,3.0,716.0,16.0
+454117,OCEANS BEHAVIORAL HOSPITAL OF LONGVIEW,LONGVIEW,GREGG,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+451322,GRIMES ST JOSEPH HEALTH CENTER,NAVASOTA,GRIMES,0,Critical Access Hospitals,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+450104,GUADALUPE REGIONAL MEDICAL CENTER,SEGUIN,GUADALUPE,0,Acute Care Hospitals,Government - Local,Government,2.0,1,5,4,1.1233,1.0107,1.0421,1.0868,0.9985,,1.4782,0.9845,1.55,1.0,2.0,0.1468,4.0,318.0,16.0
+454101,ALLEGIANCE BEHAVIORAL HEALTH CENTER OF PLAINVIEW,PLAINVIEW,HALE,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+450539,COVENANT HOSPITAL PLAINVIEW,PLAINVIEW,HALE,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,2,1,0.9859,,1.0222,0.9497,,,,0.9991,0.09,1.0,2.0,0.1772,4.0,159.0,17.0
+451392,HAMILTON GENERAL HOSPITAL,HAMILTON,HAMILTON,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,5.0,106.0,38.0
+451344,HANSFORD COUNTY HOSPITAL,SPEARMAN,HANSFORD,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,,
+451352,HARDEMAN COUNTY MEMORIAL HOSPITAL,QUANAH,HARDEMAN,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,,
+670134,ALTUS LUMBERTON HOSPITAL,LUMBERTON,HARDIN,0,Acute Care Hospitals,Proprietary,For-profit,,1,1,1,1.0048,,,,1.0048,,,0.9984,0.16,1.0,1.0,0.0405,,56.0,26.0
+670102,"AD HOSPITAL EAST, LLC",HOUSTON,HARRIS,0,Acute Care Hospitals,Proprietary,For-profit,,1,0,0,,,,,,,,1.0,0.0,0.0,2.0,0.1816,,90.0,6.0
+670135,"ALTUS HOUSTON HOSPITAL, LP",HOUSTON,HARRIS,0,Acute Care Hospitals,Proprietary,For-profit,,1,0,0,,,,,,,,1.0,0.0,0.0,1.0,0.0625,,,
+670109,BAYTOWN MEDICAL CENTER LP,BAYTOWN,HARRIS,0,Acute Care Hospitals,Proprietary,For-profit,,1,0,0,,,,,,,,1.0,0.0,0.0,1.0,0.0781,,,
+454107,BEHAVIORAL HOSPITAL OF BELLAIRE,HOUSTON,HARRIS,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+450193,Baylor St Lukes Medical Center,HOUSTON,HARRIS,0,Acute Care Hospitals,Voluntary non-profit - Church,Non-profit,4.0,1,5,0,0.9372,0.9199,0.9688,0.9669,0.9709,0.8594,,1.0,0.0,0.0,1.0,0.1238,2.0,553.0,15.0
+670115,CLEVELAND EMERGENCY HOSPITAL,HUMBLE,HARRIS,0,Acute Care Hospitals,Proprietary,For-profit,,1,0,0,,,,,,,,1.0,0.0,0.0,3.0,0.2347,,,
+454108,CYPRESS CREEK HOSPITAL,HOUSTON,HARRIS,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+670320,EAST HOUSTON MEDICAL CENTER,HOUSTON,HARRIS,0,Acute Care Hospitals,Proprietary,For-profit,,1,0,0,,,,,,,,1.0,0.0,0.0,1.0,0.0526,,,
+670285,ELITE HOSPITAL KINGWOOD,KINGWOOD,HARRIS,0,Acute Care Hospitals,Proprietary,For-profit,,1,0,0,,,,,,,,1.0,0.0,0.0,1.0,0.0674,,,
+454076,HARRIS COUNTY PSYCHIATRIC CENTER,HOUSTON,HARRIS,0,Psychiatric,Government - State,Government,,0,0,0,,,,,,,,,,,,,,,
+450289,HARRIS HEALTH,HOUSTON,HARRIS,0,Acute Care Hospitals,Government - Hospital District or Authority,Government,3.0,1,1,1,1.0334,,1.0334,,,,,0.9995,0.05,1.0,4.0,0.2906,3.0,582.0,6.0
+450617,HCA HOUSTON HEALTHCARE CLEAR LAKE,WEBSTER,HARRIS,0,Acute Care Hospitals,Proprietary,For-profit,4.0,1,6,2,0.9789,0.9397,1.0617,1.1114,0.957,0.8899,0.9137,0.9938,0.62,1.0,2.0,0.1495,2.0,1104.0,13.0
+450775,HCA HOUSTON HEALTHCARE KINGWOOD,KINGWOOD,HARRIS,0,Acute Care Hospitals,Proprietary,For-profit,3.0,1,6,4,1.0418,1.1238,0.9997,1.0191,0.934,1.1299,1.0446,0.9951,0.49,1.0,2.0,0.1616,1.0,1269.0,14.0
+450659,HCA HOUSTON HEALTHCARE MEDICAL CENTER,HOUSTON,HARRIS,0,Acute Care Hospitals,Proprietary,For-profit,4.0,1,3,2,1.0321,1.0297,0.9933,1.0733,,,,0.997,0.3,1.0,2.0,0.1811,2.0,812.0,18.0
+450638,HCA HOUSTON HEALTHCARE NORTHWEST,HOUSTON,HARRIS,0,Acute Care Hospitals,Proprietary,For-profit,2.0,1,3,3,1.0508,1.0644,1.0621,1.0259,,,,0.9972,0.28,1.0,4.0,0.2534,2.0,876.0,10.0
+450097,HCA HOUSTON HEALTHCARE SOUTHEAST,PASADENA,HARRIS,0,Acute Care Hospitals,Proprietary,For-profit,3.0,1,5,2,1.0032,1.0395,1.0281,0.9707,0.9961,,0.9817,0.9982,0.18,1.0,3.0,0.2318,2.0,742.0,11.0
+450670,HCA HOUSTON HEALTHCARE TOMBALL,TOMBALL,HARRIS,0,Acute Care Hospitals,Proprietary,For-profit,3.0,1,6,5,1.0432,1.1333,1.0782,1.021,1.0218,1.0495,0.9553,0.9891,1.09,1.0,1.0,0.1379,2.0,679.0,17.0
+450644,HCA HOUSTON HEALTHCARE WEST,HOUSTON,HARRIS,0,Acute Care Hospitals,Proprietary,For-profit,1.0,1,4,3,1.0032,1.0142,1.0225,0.9713,1.0049,,,0.9996,0.04,1.0,5.0,0.325,2.0,777.0,12.0
+453309,HEALTHBRIDGE CHILDRENS'S HOSPITAL OF HOUSTON,HOUSTON,HARRIS,0,Childrens,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+454135,HOUSTON BEHAVIORAL HEALTHCARE HOSPITAL LLC,HOUSTON,HARRIS,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+450424,HOUSTON METHODIST BAYTOWN HOSPITAL,BAYTOWN,HARRIS,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,5.0,1,5,1,0.948,0.9895,0.8876,0.899,1.0248,0.9392,,0.9998,0.02,1.0,2.0,0.1484,4.0,1706.0,16.0
+450709,HOUSTON METHODIST CLEAR LAKE HOSPITAL,NASSAU BAY,HARRIS,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,5.0,1,4,2,1.0162,1.1061,0.9789,1.0295,0.9502,,,0.9957,0.43,1.0,1.0,0.0735,4.0,1201.0,24.0
+670342,HOUSTON METHODIST CYPRESS HOSPITAL,CYPRESS,HARRIS,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,,1,0,0,,,,,,,,,,,,,,,
+450358,HOUSTON METHODIST HOSPITAL,HOUSTON,HARRIS,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,5.0,1,6,0,0.9544,0.9275,0.9138,0.9681,0.9692,0.9895,0.9582,1.0,0.0,0.0,1.0,0.0965,4.0,7588.0,24.0
+670077,HOUSTON METHODIST WEST HOSPITAL,HOUSTON,HARRIS,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,5.0,1,6,2,1.0187,0.9379,1.0285,0.9615,0.9891,0.9505,1.2448,0.9974,0.26,1.0,1.0,0.1151,3.0,2356.0,20.0
+450844,HOUSTON METHODIST WILLOWBROOK HOSPITAL,HOUSTON,HARRIS,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,5.0,1,5,5,1.0485,1.0373,1.0795,1.0824,1.0128,1.0304,,0.9915,0.85,1.0,1.0,0.1422,4.0,3025.0,19.0
+45074F,HOUSTON VA MEDICAL CENTER,HOUSTON,HARRIS,0,Acute Care - Veterans Administration,Veterans Health Administration,Federal / VA / DoD,5.0,0,0,0,,,,,,,,,,,,,4.0,573.0,26.0
+454103,KINGWOOD PINES HOSPITAL,KINGWOOD,HARRIS,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+670345,LEGENT NORTH HOUSTON SURGICAL HOSPITAL,BELLAIRE,HARRIS,0,Acute Care Hospitals,Physician,For-profit,,0,0,0,,,,,,,,,,,,,,,
+454118,LONE STAR BEHAVIORAL HEALTH CYPRESS,CYPRESS,HARRIS,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+454151,"MEDICAL BEHAVIORAL HOSPITAL OF CLEAR LAKE, LLC",CLEAR LAKE CITY,HARRIS,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+450068,MEMORIAL HERMANN - TEXAS MEDICAL CENTER,HOUSTON,HARRIS,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,5,2,0.9742,0.8871,0.9419,1.0374,0.9815,1.023,,0.9991,0.09,1.0,2.0,0.1479,3.0,2858.0,17.0
+450184,MEMORIAL HERMANN HOSPITAL SYSTEM,HOUSTON,HARRIS,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,3.0,1,6,5,1.0574,1.0661,1.014,1.0357,0.979,1.0779,1.1718,0.9951,0.49,1.0,2.0,0.1779,3.0,2445.0,16.0
+670008,MEMORIAL HERMANN HOUSTON PHYSICIANS HOSPITAL,WEBSTER,HARRIS,0,Acute Care Hospitals,Physician,For-profit,,1,1,0,0.6946,,,,,,0.6946,1.0,0.0,0.0,1.0,0.0103,4.0,208.0,38.0
+450610,MEMORIAL HERMANN MEMORIAL CITY HOSPITAL,HOUSTON,HARRIS,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,5,1,0.9321,1.0112,0.869,0.9462,0.9246,0.9094,,0.9997,0.03,1.0,1.0,0.1187,3.0,967.0,20.0
+450684,MEMORIAL HERMANN NORTHEAST HOSPITAL,HUMBLE,HARRIS,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,3.0,1,4,2,0.997,0.9692,1.0059,1.0459,0.967,,,0.9962,0.38,1.0,2.0,0.1633,3.0,653.0,14.0
+670005,MEMORIAL HERMANN SURGICAL HOSPITAL KINGWOOD,KINGWOOD,HARRIS,0,Acute Care Hospitals,Proprietary,For-profit,,1,1,0,0.868,,,,,,0.868,1.0,0.0,0.0,1.0,0.0536,,35.0,24.0
+454136,OCEANS BEHAVIORAL HOSPITAL OF KATY,KATY,HARRIS,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+454147,OCEANS BEHAVIORAL HOSPITAL OF PASADENA,PASADENA,HARRIS,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+450035,ST JOSEPH MEDICAL CENTER,HOUSTON,HARRIS,0,Acute Care Hospitals,Physician,For-profit,3.0,1,1,0,0.9817,,0.9817,,,,,1.0,0.0,0.0,4.0,0.2936,2.0,267.0,5.0
+670075,ST LUKE'S HOSPITAL AT THE VINTAGE,HOUSTON,HARRIS,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,4,2,0.9911,0.9551,1.0132,0.9882,1.0081,,,0.9991,0.09,1.0,1.0,0.1243,3.0,456.0,13.0
+670031,ST LUKE'S PATIENTS MEDICAL CENTER,PASADENA,HARRIS,0,Acute Care Hospitals,Proprietary,For-profit,3.0,1,3,2,1.0082,,0.9945,1.0248,1.0053,,,0.9984,0.16,1.0,1.0,0.122,2.0,387.0,17.0
+454139,SUN BEHAVIORAL HOUSTON,HOUSTON,HARRIS,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+450831,SURGERY SPECIALTY HOSPITALS OF AMERICA SE HOUSTON,PASADENA,HARRIS,0,Acute Care Hospitals,Proprietary,For-profit,,1,0,0,,,,,,,,1.0,0.0,0.0,5.0,0.3226,,,
+453304,TEXAS CHILDRENS HOSPITAL,HOUSTON,HARRIS,0,Childrens,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+450804,TEXAS ORTHOPEDIC HOSPITAL,HOUSTON,HARRIS,0,Acute Care Hospitals,Voluntary non-profit - Other,Non-profit,,1,1,0,0.5709,,,,,,0.5709,1.0,0.0,0.0,1.0,0.0352,4.0,489.0,40.0
+450774,TOPS SURGICAL SPECIALTY HOSPITAL,HOUSTON,HARRIS,0,Acute Care Hospitals,Physician,For-profit,,1,1,1,1.0101,,,,,,1.0101,0.9948,0.52,1.0,1.0,0.0228,4.0,120.0,30.0
+670266,TOWNSEN MEMORIAL HOSPITAL,HUMBLE,HARRIS,0,Acute Care Hospitals,Proprietary,For-profit,,1,0,0,,,,,,,,1.0,0.0,0.0,1.0,0.029,,52.0,11.0
+450076,"UNIVERSITY OF TEXAS M D ANDERSON CANCER CENTER,THE",HOUSTON,HARRIS,0,Dedicated Cancer Care,Government - State,Government,,0,0,0,,,,,,,,,,,,,,,
+454026,WEST OAKS HOSPITAL,HOUSTON,HARRIS,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+450674,"WOMANS HOSPITAL OF TEXAS,THE",HOUSTON,HARRIS,0,Acute Care Hospitals,Proprietary,For-profit,4.0,1,0,0,,,,,,,,,,,,,2.0,1072.0,14.0
+451341,HASKELL MEMORIAL HOSPITAL,HASKELL,HASKELL,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,,
+670056,ASCENSION  SETON HAYS,KYLE,HAYS,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,3.0,1,5,2,0.987,1.0904,0.9195,0.9881,1.0122,0.9249,,0.9977,0.23,1.0,1.0,0.1316,3.0,531.0,16.0
+450865,ASCENSION SETON  SOUTHWEST,AUSTIN,HAYS,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,,1,1,0,0.9834,,,0.9834,,,,1.0,0.0,0.0,1.0,0.0667,,75.0,24.0
+670131,BAYLOR SCOTT & WHITE MEDICAL CENTER - BUDA,BUDA,HAYS,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,,1,0,0,,,,,,,,1.0,0.0,0.0,1.0,0.1145,,70.0,20.0
+450272,CHRISTUS SANTA ROSA HOSPITAL-SAN MARCOS,SAN MARCOS,HAYS,0,Acute Care Hospitals,Voluntary non-profit - Church,Non-profit,4.0,1,4,3,1.0078,1.0285,0.937,1.0524,1.0133,,,0.996,0.4,1.0,1.0,0.1371,3.0,1139.0,21.0
+671301,HEMPHILL COUNTY HOSPITAL,CANADIAN,HEMPHILL,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,,
+450389,UT HEALTH EAST TEXAS ATHENS HOSPITAL,ATHENS,HENDERSON,0,Acute Care Hospitals,Proprietary,For-profit,2.0,1,4,4,1.0415,1.0117,1.0036,1.0765,1.0743,,,0.9907,0.93,1.0,2.0,0.1642,4.0,332.0,17.0
+450825,CORNERSTONE REGIONAL HOSPITAL,EDINBURG,HIDALGO,0,Acute Care Hospitals,Proprietary,For-profit,,1,0,0,,,,,,,,1.0,0.0,0.0,4.0,0.2895,,,
+450869,DOCTORS HOSPITAL AT RENAISSANCE,EDINBURG,HIDALGO,0,Acute Care Hospitals,Physician,For-profit,3.0,1,6,2,1.0111,1.0257,0.9902,0.9309,0.9759,0.9984,1.1454,0.9982,0.18,1.0,5.0,0.3448,3.0,3186.0,20.0
+453321,DRISCOLL CHILDREN'S HOSPITAL RIO GRANDE VALLEY,EDINBURG,HIDALGO,0,Childrens,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+450128,KNAPP MEDICAL CENTER,WESLACO,HIDALGO,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,5.0,1,2,1,1.0034,,0.9872,1.0197,,,,0.9996,0.04,1.0,5.0,0.4175,2.0,399.0,34.0
+450176,MISSION REGIONAL MEDICAL CENTER,MISSION,HIDALGO,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,4,4,1.0406,1.0193,1.0695,1.0478,1.0257,,,0.9958,0.42,1.0,5.0,0.4372,3.0,521.0,39.0
+450711,RIO GRANDE REGIONAL HOSPITAL,MCALLEN,HIDALGO,0,Acute Care Hospitals,Proprietary,For-profit,4.0,1,3,1,1.0059,0.997,0.999,1.0217,,,,0.9996,0.04,1.0,5.0,0.3912,3.0,556.0,11.0
+450119,SOUTH TEXAS HEALTH SYSTEM,EDINBURG,HIDALGO,0,Acute Care Hospitals,Proprietary,For-profit,4.0,1,5,3,1.0281,1.0274,1.0433,1.1132,0.9746,0.9822,,0.9956,0.44,1.0,5.0,0.3732,2.0,1559.0,10.0
+451395,HILL REGIONAL HOSPITAL,HILLSBORO,HILL,0,Critical Access Hospitals,Voluntary non-profit - Private,Non-profit,1.0,0,0,0,,,,,,,,,,,,,3.0,100.0,16.0
+450755,COVENANT HOSPITAL LEVELLAND,LEVELLAND,HOCKLEY,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,,1,1,0,0.9522,,,0.9522,,,,1.0,0.0,0.0,1.0,0.1457,,50.0,14.0
+450596,LAKE GRANBURY MEDICAL CENTER,GRANBURY,HOOD,0,Acute Care Hospitals,Proprietary,For-profit,3.0,1,4,1,0.986,0.9841,1.0519,0.9448,0.9634,,,0.9978,0.22,1.0,1.0,0.1079,2.0,448.0,19.0
+450236,CHRISTUS MOTHER FRANCES HOSPITAL SULPHUR SPRINGS,SULPHUR SPRINGS,HOPKINS,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,4,0,0.9565,0.9275,0.9418,0.972,0.9847,,,1.0,0.0,0.0,2.0,0.1697,4.0,398.0,20.0
+451393,CROCKETT MEDICAL CENTER,CROCKETT,HOUSTON,0,Critical Access Hospitals,Physician,For-profit,,0,0,0,,,,,,,,,,,,,,,
+454000,BIG SPRING STATE HOSPITAL,BIG SPRING,HOWARD,0,Psychiatric,Government - State,Government,,0,0,0,,,,,,,,,,,,,,,
+450653,SHANNON MEDICAL CENTER,BIG SPRING,HOWARD,0,Acute Care Hospitals,Proprietary,For-profit,,1,2,1,1.0114,,0.9662,1.0566,,,,0.9955,0.45,1.0,3.0,0.2078,,44.0,10.0
+454050,GLEN OAKS HOSPITAL,GREENVILLE,HUNT,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+450352,HUNT REGIONAL MEDICAL CENTER,GREENVILLE,HUNT,0,Acute Care Hospitals,Government - Hospital District or Authority,Government,2.0,1,5,3,1.0113,1.0654,1.0167,1.0645,0.9789,,0.9309,0.9932,0.68,1.0,2.0,0.1543,3.0,561.0,14.0
+451369,GOLDEN PLAINS COMMUNITY HOSPITAL,BORGER,HUTCHINSON,0,Critical Access Hospitals,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,34.0,14.0
+450241,FAITH COMMUNITY HOSPITAL,JACKSBORO,JACK,0,Acute Care Hospitals,Government - Hospital District or Authority,Government,,1,1,1,1.0049,,,1.0049,,,,0.9991,0.09,1.0,1.0,0.1402,,42.0,14.0
+451363,JACKSON HEALTHCARE CENTER,EDNA,JACKSON,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,,
+450573,CHRISTUS JASPER MEMORIAL HOSPITAL,JASPER,JASPER,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,3,1,0.9947,,1.0073,0.9937,0.9832,,,0.9993,0.07,1.0,3.0,0.2139,,52.0,15.0
+450346,BAPTIST BEAUMONT HOSPITAL,BEAUMONT,JEFFERSON,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,3.0,1,5,2,0.9981,0.972,1.0112,1.0473,0.9999,0.9602,,0.9957,0.43,1.0,2.0,0.1767,2.0,1017.0,12.0
+450034,CHRISTUS SOUTHEAST TEXAS- ST ELIZABETH,BEAUMONT,JEFFERSON,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,5,2,1.0213,1.1667,0.9608,1.0557,0.9237,0.9994,,0.9934,0.66,1.0,2.0,0.167,3.0,495.0,15.0
+450518,THE MEDICAL CENTER OF SOUTHEAST TEXAS,PORT ARTHUR,JEFFERSON,0,Acute Care Hospitals,Physician,For-profit,3.0,1,5,4,1.0313,1.056,1.0083,0.9788,1.0281,1.0851,,0.9943,0.57,1.0,2.0,0.1897,2.0,296.0,11.0
+450828,CHRISTUS SPOHN HOSPITAL ALICE,ALICE,JIM WELLS,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,3.0,1,3,1,0.9762,0.9838,0.9359,1.009,,,,1.0,0.0,0.0,5.0,0.3433,4.0,198.0,13.0
+670107,BAYLOR SCOTT AND WHITE EMERGENCY HOSPITAL,BURLESON,JOHNSON,0,Acute Care Hospitals,Proprietary,For-profit,,1,0,0,,,,,,,,1.0,0.0,0.0,1.0,0.0616,,45.0,13.0
+450148,TEXAS HEALTH HARRIS METHODIST HOSPITAL CLEBURNE,CLEBURNE,JOHNSON,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,5.0,1,3,1,0.9731,,0.9091,0.9774,1.0328,,,0.9993,0.07,1.0,2.0,0.1511,4.0,336.0,18.0
+670781,ANSON GENERAL HOSPITAL,ANSON,JONES,0,Rural Emergency Hospital,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,,
+451364,OTTO KAISER MEMORIAL HOSPITAL,KENEDY,KARNES,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,,
+454006,TERRELL STATE HOSPITAL,TERRELL,KAUFMAN,0,Psychiatric,Government - State,Government,,0,0,0,,,,,,,,,,,,,,,
+450292,TEXAS HEALTH PRESBYTERIAN HOSPITAL KAUFMAN,KAUFMAN,KAUFMAN,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,,1,2,0,0.988,,0.9767,0.9993,,,,0.9993,0.07,1.0,1.0,0.1386,5.0,142.0,17.0
+450007,PETERSON REGIONAL MEDICAL CENTER,KERRVILLE,KERR,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,4,1,0.9699,1.0126,0.9965,0.8825,0.9882,,,0.9994,0.06,1.0,1.0,0.1012,4.0,754.0,23.0
+451306,KIMBLE HOSPITAL,JUNCTION,KIMBLE,0,Critical Access Hospitals,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+450163,CHRISTUS SPOHN HOSPITAL KLEBERG,KINGSVILLE,KLEBERG,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,2.0,1,2,1,1.0027,,1.0294,0.9759,,,,0.9988,0.12,1.0,4.0,0.2946,3.0,200.0,16.0
+451394,KNOX COUNTY HOSPITAL,KNOX CITY,KNOX,0,Critical Access Hospitals,Government - Local,Government,,0,0,0,,,,,,,,,,,,,,,
+450196,PARIS REGIONAL MEDICAL CENTER,PARIS,LAMAR,0,Acute Care Hospitals,Proprietary,For-profit,1.0,1,5,2,0.9891,0.9365,1.0236,0.9411,1.1348,,0.9095,0.9962,0.38,1.0,3.0,0.2345,2.0,1132.0,17.0
+450698,LAMB HEALTHCARE CENTER,LITTLEFIELD,LAMB,0,Acute Care Hospitals,Government - Local,Government,,1,0,0,,,,,,,,1.0,0.0,0.0,4.0,0.3145,,42.0,18.0
+451323,ADVENTHEALTH ROLLINS BROOK,LAMPASAS,LAMPASAS,0,Critical Access Hospitals,Voluntary non-profit - Church,Non-profit,4.0,0,0,0,,,,,,,,,,,,,,48.0,25.0
+451376,LAVACA MEDICAL CENTER,HALLETTSVILLE,LAVACA,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,4.0,0,0,0,,,,,,,,,,,,,,,
+451346,YOAKUM COMMUNITY HOSPITAL,YOAKUM,LAVACA,0,Critical Access Hospitals,Voluntary non-profit - Private,Non-profit,3.0,0,0,0,,,,,,,,,,,,,,70.0,26.0
+451375,LIBERTY DAYTON REGIONAL MEDICAL CENTER,LIBERTY,LIBERTY,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,,
+451303,LIMESTONE MEDICAL CENTER,GROESBECK,LIMESTONE,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,,
+450400,PARKVIEW REGIONAL HOSPITAL,MEXIA,LIMESTONE,0,Acute Care Hospitals,Proprietary,For-profit,,1,1,1,1.0329,,,1.0329,,,,0.9946,0.54,1.0,3.0,0.2038,,71.0,22.0
+451396,MID COAST MEDICAL CENTER - CENTRAL,LLANO,LLANO,0,Critical Access Hospitals,Physician,For-profit,,0,0,0,,,,,,,,,,,,,,,
+453306,COVENANT CHILDRENS HOSPITAL,LUBBOCK,LUBBOCK,0,Childrens,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+450040,COVENANT MEDICAL CENTER,LUBBOCK,LUBBOCK,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,3.0,1,5,1,0.9329,0.911,0.8982,0.8744,1.0055,0.9754,,0.9999,0.01,1.0,2.0,0.1605,3.0,950.0,19.0
+670327,EXCEPTIONAL COMMUNITY HOSPITAL LUBBOCK,LUBBOCK,LUBBOCK,0,Acute Care Hospitals,Proprietary,For-profit,,1,0,0,,,,,,,,,,,,,,,
+450162,GRACE SURGICAL HOSPITAL,LUBBOCK,LUBBOCK,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,,1,0,0,,,,,,,,1.0,0.0,0.0,1.0,0.0518,,75.0,48.0
+450876,LUBBOCK HEART HOSPITAL LP,LUBBOCK,LUBBOCK,0,Acute Care Hospitals,Government - Hospital District or Authority,Government,2.0,1,5,2,1.0045,1.0143,0.9539,0.9603,0.9662,1.128,,0.9849,1.51,1.0,1.0,0.0608,3.0,300.0,32.0
+454157,OCEANS BEHAVIORAL HOSPITAL OF LUBBOCK,LUBBOCK,LUBBOCK,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+454093,STARCARE SPECIALTY HEALTH /SUNRISE CANYON HOSPITAL,LUBBOCK,LUBBOCK,0,Psychiatric,Voluntary non-profit - Other,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+450686,UNIVERSITY MEDICAL CENTER,LUBBOCK,LUBBOCK,0,Acute Care Hospitals,Government - Hospital District or Authority,Government,2.0,1,5,3,1.0192,0.9498,1.053,0.9784,1.0512,1.0637,,0.9961,0.39,1.0,3.0,0.2025,3.0,346.0,16.0
+451351,LYNN COUNTY HOSPITAL DISTRICT,TAHOKA,LYNN,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,64.0,26.0
+451316,MADISON ST JOSEPH HEALTH CENTER,MADISONVILLE,MADISON,0,Critical Access Hospitals,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+451333,MARTIN COUNTY HOSPITAL DISTRICT,STANTON,MARTIN,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,32.0,26.0
+450465,MATAGORDA REGIONAL MEDICAL CENTER,BAY CITY,MATAGORDA,0,Acute Care Hospitals,Government - Hospital District or Authority,Government,5.0,1,3,0,0.9485,,0.9643,0.932,0.9492,,,1.0,0.0,0.0,3.0,0.2283,4.0,151.0,12.0
+451332,PALACIOS COMMUNITY MEDICAL CENTER,PALACIOS,MATAGORDA,0,Critical Access Hospitals,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+450092,FORT DUNCAN MEDICAL CENTER,EAGLE PASS,MAVERICK,0,Acute Care Hospitals,Proprietary,For-profit,3.0,1,2,1,1.0129,,1.0503,0.9755,,,,0.9992,0.08,1.0,5.0,0.4376,3.0,147.0,5.0
+451348,HEART OF TEXAS MEMORIAL HOSPITAL,BRADY,MC CULLOCH,0,Critical Access Hospitals,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+450042,ASCENSION PROVIDENCE,WACO,MC LENNAN,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,2.0,1,6,2,0.9729,0.997,1.0401,0.9113,1.0419,0.8889,0.9583,0.9974,0.26,1.0,2.0,0.1583,2.0,432.0,18.0
+450101,BAYLOR SCOTT & WHITE MEDICAL CENTER HILLCREST,WACO,MC LENNAN,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,5,2,0.9718,0.9449,1.0059,0.9629,1.0317,,0.9137,0.9993,0.07,1.0,2.0,0.1585,4.0,1598.0,16.0
+454150,OCEANS BEHAVIORAL HOSPITAL OF WACO,WACO,MC LENNAN,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+451330,MEDINA REGIONAL HOSPITAL,HONDO,MEDINA,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,63.0,15.0
+450133,MIDLAND MEMORIAL HOSPITAL,MIDLAND,MIDLAND,0,Acute Care Hospitals,Government - Hospital District or Authority,Government,1.0,1,5,3,1.0172,0.9535,0.9558,1.0177,1.0904,1.0684,,0.9961,0.39,1.0,2.0,0.1688,3.0,686.0,21.0
+454110,OCEANS BEHAVIORAL  HOSPITAL OF PERMIAN BASIN,MIDLAND,MIDLAND,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+451342,MITCHELL COUNTY HOSPITAL DISTRICT,COLORADO CITY,MITCHELL,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,47.0,38.0
+450641,NOCONA GENERAL HOSPITAL,NOCONA,MONTAGUE,0,Acute Care Hospitals,Government - Hospital District or Authority,Government,1.0,1,2,1,1.0157,,1.0323,0.9992,,,,0.9979,0.21,1.0,1.0,0.1438,,51.0,19.0
+670093,ASPIRE HOSPITAL,CONROE,MONTGOMERY,0,Acute Care Hospitals,Physician,For-profit,,1,0,0,,,,,,,,,,,,,,,
+670059,CHI ST LUKES LAKESIDE HOSPITAL,THE WOODLANDS,MONTGOMERY,0,Acute Care Hospitals,Voluntary non-profit - Other,Non-profit,,1,0,0,,,,,,,,1.0,0.0,0.0,1.0,0.0208,4.0,150.0,32.0
+450222,HCA HOUSTON HEALTHCARE CONROE,CONROE,MONTGOMERY,0,Acute Care Hospitals,Proprietary,For-profit,2.0,1,5,5,1.0617,1.1348,1.0241,1.1161,1.0159,1.0178,,0.9906,0.94,1.0,1.0,0.1427,1.0,595.0,14.0
+670122,HOUSTON METHODIST THE WOODLANDS HOSPITAL,THE WOODLANDS,MONTGOMERY,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,5.0,1,6,3,1.0044,0.9867,0.9742,0.9863,1.0193,1.0583,1.0013,0.9979,0.21,1.0,1.0,0.0733,4.0,3460.0,25.0
+450862,ST LUKE'S THE WOODLANDS HOSPITAL,THE WOODLANDS,MONTGOMERY,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,3.0,1,5,2,1.0158,1.0281,0.9914,0.9893,0.9912,1.0789,,0.9966,0.34,1.0,1.0,0.0828,3.0,421.0,13.0
+670267,THE WOODLANDS SPECIALTY HOSPITAL,SPRING,MONTGOMERY,0,Acute Care Hospitals,Proprietary,For-profit,,1,0,0,,,,,,,,1.0,0.0,0.0,1.0,0.0435,,49.0,19.0
+454158,VOYAGES BEHAVIORAL HEALTH OF CONROE,CONROE,MONTGOMERY,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+454144,WOODLAND SPRINGS,CONROE,MONTGOMERY,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+451386,MEMORIAL HOSPITAL,DUMAS,MOORE,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,62.0,12.0
+450656,NACOGDOCHES MEDICAL CENTER,NACOGDOCHES,NACOGDOCHES,0,Acute Care Hospitals,Voluntary non-profit - Other,Non-profit,3.0,1,5,3,1.0103,1.034,1.0094,1.026,0.9912,,0.991,0.9961,0.39,1.0,2.0,0.1846,3.0,628.0,14.0
+450508,NACOGDOCHES MEMORIAL HOSPITAL,NACOGDOCHES,NACOGDOCHES,0,Acute Care Hospitals,Proprietary,For-profit,2.0,1,5,3,1.0177,1.0155,1.044,1.1042,0.9569,,0.968,0.991,0.9,1.0,3.0,0.2215,3.0,121.0,10.0
+450447,NAVARRO REGIONAL HOSPITAL,CORSICANA,NAVARRO,0,Acute Care Hospitals,Government - Hospital District or Authority,Government,2.0,1,4,3,1.0458,,0.9832,1.0974,1.0047,,1.098,0.9879,1.21,1.0,4.0,0.2535,3.0,231.0,11.0
+450055,ROLLING PLAINS MEMORIAL HOSPITAL,SWEETWATER,NOLAN,0,Acute Care Hospitals,Government - Hospital District or Authority,Government,,1,3,1,1.0035,,1.0176,0.9991,0.9938,,,0.9987,0.13,1.0,3.0,0.2149,5.0,114.0,16.0
+450046,CHRISTUS SPOHN HOSPITAL CORPUS CHRISTI,CORPUS CHRISTI,NUECES,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,3.0,1,6,3,1.0024,0.9762,1.0053,0.9693,0.918,1.1332,1.0124,0.9974,0.26,1.0,3.0,0.2139,3.0,527.0,15.0
+450788,"CORPUS CHRISTI MEDICAL CENTER,THE",CORPUS CHRISTI,NUECES,0,Acute Care Hospitals,Voluntary non-profit - Other,Non-profit,4.0,1,5,1,1.0037,0.997,0.9295,0.9099,0.9626,1.2193,,0.9936,0.64,1.0,2.0,0.1521,2.0,1511.0,16.0
+453301,DRISCOLL CHILDRENS HOSPITAL,CORPUS CHRISTI,NUECES,0,Childrens,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+454155,OCEANS BEHAVIORAL HOSPITAL OF CORPUS CHRISTI,CORPUS CHRISTI,NUECES,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+451359,OCHILTREE GENERAL HOSPITAL,PERRYTON,OCHILTREE,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,39.0,15.0
+450565,PALO PINTO GENERAL HOSPITAL,MINERAL WELLS,PALO PINTO,0,Acute Care Hospitals,Government - Hospital District or Authority,Government,3.0,1,3,0,0.9798,,0.9902,0.9594,0.9897,,,1.0,0.0,0.0,2.0,0.1745,3.0,123.0,13.0
+450210,UT HEALTH EAST TEXAS CARTHAGE HOSPITAL,CARTHAGE,PANOLA,0,Acute Care Hospitals,Proprietary,For-profit,5.0,1,2,2,1.0082,,1.0042,1.0121,,,,0.9974,0.26,1.0,3.0,0.2377,,57.0,18.0
+450203,MEDICAL CITY WEATHERFORD,WEATHERFORD,PARKER,0,Acute Care Hospitals,Proprietary,For-profit,2.0,1,5,5,1.0495,1.0693,1.0593,1.0394,1.0503,,1.0292,0.9906,0.94,1.0,1.0,0.1275,3.0,687.0,21.0
+451300,PARMER COUNTY COMMUNITY HOSPITAL,FRIONA,PARMER,0,Critical Access Hospitals,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+451307,IRAAN GENERAL HOSPITAL,IRAAN,PECOS,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,,
+451389,PECOS COUNTY MEMORIAL HOSPITAL,FORT STOCKTON,PECOS,0,Critical Access Hospitals,Government - Local,Government,,0,0,0,,,,,,,,,,,,,,,
+450395,CHI ST LUKES HEALTH MEMORIAL LIVINGSTON,LIVINGSTON,POLK,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,3,1,1.0015,,1.0507,0.9689,0.9849,,,0.9971,0.29,1.0,2.0,0.1834,4.0,145.0,14.0
+450231,BSA HOSPITAL,AMARILLO,POTTER,0,Acute Care Hospitals,Proprietary,For-profit,2.0,1,6,3,1.0553,1.0429,0.9429,0.9592,0.985,1.1491,1.2528,0.9952,0.48,1.0,1.0,0.1283,3.0,1917.0,23.0
+450209,NORTHWEST TEXAS HOSPITAL,AMARILLO,POTTER,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,3.0,1,5,1,0.9838,0.9555,0.938,0.9793,0.9553,1.0908,,0.9989,0.11,1.0,2.0,0.1763,2.0,717.0,12.0
+454154,OCEANS BEHAVIORAL HOSPITAL OF AMARILLO,AMARILLO,POTTER,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+450875,QUAIL CREEK SURGICAL HOSPITAL,AMARILLO,POTTER,0,Acute Care Hospitals,Proprietary,For-profit,,1,1,1,1.1269,,,,,,1.1269,0.9808,1.92,1.0,1.0,0.0222,5.0,273.0,48.0
+45060F,VA AMARILLO HEALTHCARE SYSTEM,AMARILLO,POTTER,0,Acute Care - Veterans Administration,Veterans Health Administration,Federal / VA / DoD,5.0,0,0,0,,,,,,,,,,,,,4.0,452.0,35.0
+451301,REAGAN MEMORIAL HOSPITAL,BIG LAKE,REAGAN,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,,
+451377,REEVES REGIONAL HEALTH,PECOS,REEVES,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,2.0,0,0,0,,,,,,,,,,,,,,78.0,15.0
+451317,REFUGIO COUNTY MEMORIAL HOSPITAL,REFUGIO,REFUGIO,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,,
+670044,TEXAS HEALTH PRESBYTERIAN HOSPITAL ROCKWALL,ROCKWALL,ROCKWALL,0,Acute Care Hospitals,Proprietary,For-profit,5.0,1,3,2,0.9758,,1.0052,0.9162,1.0059,,,0.9992,0.08,1.0,1.0,0.079,4.0,983.0,22.0
+451310,BALLINGER MEMORIAL HOSPITAL,BALLINGER,RUNNELS,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,,
+451315,NORTH RUNNELS HOSPITAL,WINTERS,RUNNELS,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,58.0,33.0
+450475,UT HEALTH EAST TEXAS HENDERSON HOSPITAL,HENDERSON,RUSK,0,Acute Care Hospitals,Proprietary,For-profit,5.0,1,2,0,0.9698,,0.9628,0.9767,,,,1.0,0.0,0.0,2.0,0.1845,4.0,124.0,14.0
+451361,SABINE COUNTY HOSPITAL,HEMPHILL,SABINE,0,Critical Access Hospitals,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,26.0,28.0
+670783,CHI ST LUKES HEALTH MEMORIAL SAN AUGUSTINE,SAN AUGUSTINE,SAN AUGUSTINE,0,Rural Emergency Hospital,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+451304,SCHLEICHER COUNTY MEDICAL CENTER,ELDORADO,SCHLEICHER,0,Critical Access Hospitals,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+451384,COGDELL MEMORIAL HOSPITAL,SNYDER,SCURRY,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,81.0,12.0
+450864,BAYLOR SCOTT & WHITE TEXAS SPINE & JOINT HOSPITAL,TYLER,SMITH,0,Acute Care Hospitals,Physician,For-profit,5.0,1,1,0,0.7587,,,,,,0.7587,1.0,0.0,0.0,1.0,0.0263,4.0,408.0,43.0
+450102,CHRISTUS MOTHER FRANCES HOSPITAL,TYLER,SMITH,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,6,1,0.9125,0.8599,0.988,0.9431,0.9244,0.7448,1.0151,1.0,0.0,0.0,1.0,0.1312,3.0,604.0,21.0
+450690,UNIVERSITY OF TEXAS HEALTH SCIENCE CENTER AT TYLER,TYLER,SMITH,0,Acute Care Hospitals,Government - State,Government,4.0,1,3,0,0.9754,,0.9704,0.9634,0.9925,,,1.0,0.0,0.0,2.0,0.1876,4.0,150.0,17.0
+450083,UT HEALTH EAST TEXAS TYLER REGIONAL HOSPITAL,TYLER,SMITH,0,Acute Care Hospitals,Physician,For-profit,2.0,1,6,5,1.0416,1.1497,1.0192,1.0612,1.046,1.1115,0.8622,0.9899,1.01,1.0,2.0,0.155,2.0,2152.0,19.0
+450451,GLEN ROSE MEDICAL CENTER,GLEN ROSE,SOMERVELL,0,Acute Care Hospitals,Government - Hospital District or Authority,Government,,1,1,1,1.0089,,,1.0089,,,,0.9978,0.22,1.0,1.0,0.1159,,39.0,20.0
+450654,STARR COUNTY MEMORIAL HOSPITAL,RIO GRANDE CITY,STARR,0,Acute Care Hospitals,Government - Hospital District or Authority,Government,2.0,1,2,1,1.0186,,,1.0419,0.9952,,,0.996,0.4,1.0,5.0,0.659,,58.0,8.0
+671302,STEPHENS MEMORIAL HOSPITAL,BRECKENRIDGE,STEPHENS,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,,
+451318,STONEWALL MEMORIAL HOSPITAL DISTRICT,ASPERMONT,STONEWALL,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,,
+451324,LILLIAN M HUDSPETH MEMORIAL HOSPITAL,SONORA,SUTTON,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,,
+451349,SWISHER MEMORIAL HOSPITAL,TULIA,SWISHER,0,Critical Access Hospitals,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+450229,HENDRICK MEDICAL CENTER,ABILENE,TAYLOR,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,3.0,1,6,2,0.9585,1.0354,0.947,0.8875,0.9377,0.942,1.0014,0.9985,0.15,1.0,2.0,0.1487,2.0,364.0,17.0
+454122,OCEANS BEHAVIORAL HOSPITAL OF ABILENE,ABILENE,TAYLOR,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+450399,BROWNFIELD REGIONAL MEDICAL CENTER,BROWNFIELD,TERRY,0,Acute Care Hospitals,Government - Hospital District or Authority,Government,,1,1,0,0.9805,,,0.9805,,,,1.0,0.0,0.0,2.0,0.1568,,30.0,10.0
+451339,THROCKMORTON COUNTY MEMORIAL HOSPITAL,THROCKMORTON,THROCKMORTON,0,Critical Access Hospitals,Government - Local,Government,,0,0,0,,,,,,,,,,,,,,,
+450080,TITUS REGIONAL MEDICAL CENTER,MOUNT PLEASANT,TITUS,0,Acute Care Hospitals,Government - Hospital District or Authority,Government,3.0,1,4,1,0.9678,0.9639,1.0086,0.9881,0.9108,,,0.9996,0.04,1.0,3.0,0.1987,3.0,472.0,17.0
+450571,SHANNON MEDICAL CENTER,SAN ANGELO,TOM GREEN,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,3.0,1,6,3,0.9992,0.9209,0.9172,0.9708,1.0266,1.0995,1.06,0.9974,0.26,1.0,2.0,0.1607,3.0,581.0,20.0
+450056,ASCENSION SETON MEDICAL CENTER AUSTIN,AUSTIN,TRAVIS,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,3.0,1,6,3,1.0119,1.0551,0.9857,1.0786,0.9542,0.9247,1.0731,0.9957,0.43,1.0,1.0,0.1066,2.0,442.0,13.0
+450867,ASCENSION SETON NORTHWEST,AUSTIN,TRAVIS,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,4,4,1.023,,1.0223,1.0116,1.0164,,1.0418,0.9965,0.35,1.0,1.0,0.1166,3.0,547.0,15.0
+454121,AUSTIN OAKS HOSPITAL,AUSTIN,TRAVIS,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+454084,AUSTIN STATE HOSPITAL,AUSTIN,TRAVIS,0,Psychiatric,Government - State,Government,,0,0,0,,,,,,,,,,,,,,,
+670128,BAYLOR SCOTT & WHITE MEDICAL CENTER PFLUGERVILLE,PFLUGERVILLE,TRAVIS,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,2,1,1.0141,,0.9975,1.0306,,,,0.9982,0.18,1.0,1.0,0.1016,4.0,181.0,16.0
+670136,BAYLOR SCOTT & WHITE MEDICAL CENTER- AUSTIN,AUSTIN,TRAVIS,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,,1,1,1,1.0056,,,1.0056,,,,0.9989,0.11,1.0,1.0,0.1086,,72.0,21.0
+454133,CROSS CREEK HOSPITAL,AUSTIN,TRAVIS,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+453310,DELL CHILDREN'S MEDICAL CENTER,AUSTIN,TRAVIS,0,Childrens,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+450124,DELL SETON  MED CENTER AT THE UNIVERSITY OF TX,AUSTIN,TRAVIS,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,1,0,0.981,,,0.981,,,,1.0,0.0,0.0,2.0,0.1836,3.0,441.0,9.0
+450809,NORTH AUSTIN MEDICAL CENTER,AUSTIN,TRAVIS,0,Acute Care Hospitals,Proprietary,For-profit,3.0,1,5,3,1.0443,1.0459,0.9873,1.108,0.9988,,1.0815,0.9923,0.77,1.0,1.0,0.1449,2.0,1079.0,16.0
+450808,NORTHWEST HILLS SURGICAL HOSPITAL,AUSTIN,TRAVIS,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,,1,0,0,,,,,,,,1.0,0.0,0.0,1.0,0.0031,,64.0,24.0
+450431,ST DAVID'S MEDICAL CENTER,AUSTIN,TRAVIS,0,Acute Care Hospitals,Proprietary,For-profit,4.0,1,6,2,0.9975,0.9551,0.9812,1.1245,1.1027,0.8894,0.9318,0.9962,0.38,1.0,1.0,0.1038,3.0,2028.0,24.0
+450713,ST DAVID'S SOUTH AUSTIN MEDICAL CENTER,AUSTIN,TRAVIS,0,Acute Care Hospitals,Proprietary,For-profit,3.0,1,6,4,0.9981,1.0547,0.8972,1.0146,1.0493,0.9395,1.0334,0.9976,0.24,1.0,1.0,0.1317,2.0,601.0,17.0
+670006,THE HOSPITAL AT WESTLAKE MEDICAL CENTER,AUSTIN,TRAVIS,0,Acute Care Hospitals,Physician,For-profit,,1,1,1,1.1124,,,,,,1.1124,0.9964,0.36,1.0,1.0,0.0025,3.0,157.0,34.0
+670331,MID COAST MEDICAL CENTER-TRINITY,TRINITY,TRINITY,0,Acute Care Hospitals,Voluntary non-profit - Other,Non-profit,,1,0,0,,,,,,,,,,,,,,,
+450460,TYLER COUNTY HOSPITAL,WOODVILLE,TYLER,0,Acute Care Hospitals,Government - Hospital District or Authority,Government,,1,1,0,0.9739,,,0.9739,,,,1.0,0.0,0.0,3.0,0.2154,,33.0,21.0
+451309,MC CAMEY HOSPITAL,MCCAMEY,UPTON,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,,
+451329,RANKIN HOSPITAL MEDICAL CLINIC,RANKIN,UPTON,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,,
+451387,UVALDE MEMORIAL HOSPITAL,UVALDE,UVALDE,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,3.0,0,0,0,,,,,,,,,,,,,4.0,148.0,12.0
+450154,VAL VERDE REGIONAL MEDICAL CENTER,DEL RIO,VAL VERDE,0,Acute Care Hospitals,Government - Hospital District or Authority,Government,3.0,1,3,2,1.0015,1.0186,1.0238,0.9622,,,,0.9981,0.19,1.0,4.0,0.3138,,91.0,7.0
+450023,CITIZENS MEDICAL CENTER,VICTORIA,VICTORIA,0,Acute Care Hospitals,Voluntary non-profit - Other,Non-profit,3.0,1,5,4,1.0373,0.9694,1.0797,1.0936,1.033,1.0108,,0.9895,1.05,1.0,1.0,0.115,3.0,1029.0,21.0
+450147,DE TAR HOSPITAL NAVARRO,VICTORIA,VICTORIA,0,Acute Care Hospitals,Proprietary,For-profit,2.0,1,4,2,1.002,1.0965,0.946,0.9509,1.0147,,,0.9969,0.31,1.0,2.0,0.1859,2.0,433.0,15.0
+450347,HUNTSVILLE MEMORIAL HOSPITAL,HUNTSVILLE,WALKER,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,2.0,1,3,3,1.0295,,1.083,1.0033,1.0021,,,0.9951,0.49,1.0,2.0,0.1749,3.0,327.0,18.0
+451373,WARD MEMORIAL HOSPITAL,MONAHANS,WARD,0,Critical Access Hospitals,Government - Local,Government,,0,0,0,,,,,,,,,,,,,,40.0,21.0
+451397,BAYLOR SCOTT & WHITE HOSPITAL BRENHAM,BRENHAM,WASHINGTON,0,Critical Access Hospitals,Voluntary non-profit - Private,Non-profit,4.0,0,0,0,,,,,,,,,,,,,,,
+670343,BAYLOR SCOTT & WHITE HOSPITAL BRENHAM,BRENHAM,WASHINGTON,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+450643,DOCTORS HOSPITAL OF LAREDO,LAREDO,WEBB,0,Acute Care Hospitals,Proprietary,For-profit,4.0,1,4,1,1.0053,0.9969,0.9661,1.0872,0.971,,,0.9955,0.45,1.0,4.0,0.3141,2.0,475.0,7.0
+450029,LAREDO MEDICAL CENTER,LAREDO,WEBB,0,Acute Care Hospitals,Proprietary,For-profit,4.0,1,4,2,0.991,1.0441,1.0136,0.9394,0.9668,,,0.9996,0.04,1.0,5.0,0.347,2.0,379.0,7.0
+450694,EL CAMPO MEMORIAL HOSPITAL,EL CAMPO,WHARTON,0,Acute Care Hospitals,Voluntary non-profit - Other,Non-profit,3.0,1,2,1,0.9889,,1.0458,0.9321,,,,0.9953,0.47,1.0,3.0,0.1928,3.0,149.0,28.0
+451334,PARKVIEW HOSPITAL,WHEELER,WHEELER,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,,
+451340,SHAMROCK GENERAL HOSPITAL,SHAMROCK,WHEELER,0,Critical Access Hospitals,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+451343,ELECTRA MEMORIAL HOSPITAL,ELECTRA,WICHITA,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,76.0,41.0
+454008,NORTH TEXAS STATE HOSPITAL,WICHITA FALLS,WICHITA,0,Psychiatric,Government - State,Government,,0,0,0,,,,,,,,,,,,,,,
+454018,RED RIVER HOSPITAL,WICHITA FALLS,WICHITA,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+450010,UNITED REGIONAL HEALTH CARE SYSTEM,WICHITA FALLS,WICHITA,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,3.0,1,6,3,1.0039,1.0556,1.0655,0.9775,0.9719,1.1265,0.8264,0.9937,0.63,1.0,2.0,0.1743,4.0,446.0,20.0
+450584,WILBARGER GENERAL HOSPITAL,VERNON,WILBARGER,0,Acute Care Hospitals,Government - Hospital District or Authority,Government,,1,1,0,0.9951,,,0.9951,,,,0.9997,0.03,1.0,2.0,0.1888,,98.0,25.0
+670043,ASCENSION SETON CEDAR PARK,CEDAR PARK,WILLIAMSON,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,3.0,1,5,5,1.0593,1.1124,1.0617,1.0925,1.0134,,1.0164,0.9862,1.38,1.0,1.0,0.0934,2.0,394.0,13.0
+670041,ASCENSION SETON WILLIAMSON,ROUND ROCK,WILLIAMSON,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,5,2,0.9638,0.9315,1.0137,0.9176,0.9527,1.0034,,0.9993,0.07,1.0,1.0,0.1059,2.0,483.0,14.0
+670034,BAYLOR SCOTT & WHITE MEDICAL CENTER - ROUND ROCK,ROUND ROCK,WILLIAMSON,0,Acute Care Hospitals,Voluntary non-profit - Private,Non-profit,4.0,1,6,3,1.0212,0.9322,1.0281,0.8972,0.9433,1.1645,1.1618,0.9953,0.47,1.0,1.0,0.0636,3.0,1885.0,22.0
+451374,BAYLOR SCOTT & WHITE MEDICAL CENTER -TAYLOR,TAYLOR,WILLIAMSON,0,Critical Access Hospitals,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,59.0,23.0
+670326,BRUSHY CREEK FAMILY HOSPITAL LLC,ROUND ROCK,WILLIAMSON,0,Acute Care Hospitals,Proprietary,For-profit,,1,0,0,,,,,,,,,,,,,,,
+454129,GEORGETOWN BEHAVIORAL HEALTH INSTITUTE,GEORGETOWN,WILLIAMSON,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+454127,ROCK SPRINGS,GEORGETOWN,WILLIAMSON,0,Psychiatric,Proprietary,For-profit,,0,0,0,,,,,,,,,,,,,,,
+450718,ROUND ROCK MEDICAL CENTER,ROUND ROCK,WILLIAMSON,0,Acute Care Hospitals,Proprietary,For-profit,3.0,1,5,1,0.978,0.9056,0.9856,0.9687,0.9784,1.0519,,0.9983,0.17,1.0,1.0,0.0799,3.0,948.0,22.0
+453319,TEXAS CHILDRENS HOSPITAL NORTH AUSTIN CAMPUS,AUSTIN,WILLIAMSON,0,Childrens,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+450108,CONNALLY MEMORIAL MEDICAL CENTER,FLORESVILLE,WILSON,0,Acute Care Hospitals,Government - Hospital District or Authority,Government,3.0,1,2,0,0.9783,,0.9771,0.9794,,,,1.0,0.0,0.0,1.0,0.1461,,62.0,28.0
+451314,WINKLER COUNTY MEMORIAL HOSPITAL,KERMIT,WINKLER,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,,
+451381,CHRISTUS MOTHER FRANCES HOSPITAL- WINNSBORO,WINNSBORO,WOOD,0,Critical Access Hospitals,Voluntary non-profit - Private,Non-profit,,0,0,0,,,,,,,,,,,,,,,
+451380,UT HEALTH EAST TEXAS QUITMAN HOSPITAL,QUITMAN,WOOD,0,Critical Access Hospitals,Voluntary non-profit - Other,Non-profit,4.0,0,0,0,,,,,,,,,,,,,5.0,151.0,26.0
+451308,YOAKUM COUNTY HOSPITAL,DENVER CITY,YOAKUM,0,Critical Access Hospitals,Voluntary non-profit - Other,Non-profit,,0,0,0,,,,,,,,,,,,,,88.0,26.0
+671300,GRAHAM REGIONAL MEDICAL CENTER,GRAHAM,YOUNG,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,37.0,28.0
+451354,HAMILTON HOSPITAL,OLNEY,YOUNG,0,Critical Access Hospitals,Government - Hospital District or Authority,Government,,0,0,0,,,,,,,,,,,,,,34.0,17.0

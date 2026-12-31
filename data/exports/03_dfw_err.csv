@@ -1,0 +1,421 @@
+facility_id,facility_name,city,county,hospital_type,hospital_ownership,measure_id,measure_label,number_of_discharges,excess_readmission_ratio,err_vs_expected,payment_reduction_pct,penalized,hcahps_star_rating
+450890,BAYLOR REGIONAL MEDICAL CENTER AT PLANO,PLANO,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,AMI,Heart attack (AMI),,1.017,ERR > 1,0.19,1.0,4.0
+450890,BAYLOR REGIONAL MEDICAL CENTER AT PLANO,PLANO,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,CABG,CABG surgery,0.0,,ERR not available,0.19,1.0,4.0
+450890,BAYLOR REGIONAL MEDICAL CENTER AT PLANO,PLANO,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,COPD,COPD,148.0,1.0342,ERR > 1,0.19,1.0,4.0
+450890,BAYLOR REGIONAL MEDICAL CENTER AT PLANO,PLANO,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,HF,Heart failure,276.0,0.9849,ERR < 1,0.19,1.0,4.0
+450890,BAYLOR REGIONAL MEDICAL CENTER AT PLANO,PLANO,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,HIP_KNEE,Hip/knee replacement,,1.2185,ERR > 1,0.19,1.0,4.0
+450890,BAYLOR REGIONAL MEDICAL CENTER AT PLANO,PLANO,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,PN,Pneumonia,406.0,0.9818,ERR < 1,0.19,1.0,4.0
+450885,BAYLOR SCOTT &  WHITE MEDICAL CENTER - CENTENNIAL,FRISCO,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,AMI,Heart attack (AMI),,0.9628,ERR < 1,0.11,1.0,4.0
+450885,BAYLOR SCOTT &  WHITE MEDICAL CENTER - CENTENNIAL,FRISCO,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,CABG,CABG surgery,,,ERR not available,0.11,1.0,4.0
+450885,BAYLOR SCOTT &  WHITE MEDICAL CENTER - CENTENNIAL,FRISCO,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,COPD,COPD,44.0,1.0309,ERR > 1,0.11,1.0,4.0
+450885,BAYLOR SCOTT &  WHITE MEDICAL CENTER - CENTENNIAL,FRISCO,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,HF,Heart failure,126.0,1.0065,ERR > 1,0.11,1.0,4.0
+450885,BAYLOR SCOTT &  WHITE MEDICAL CENTER - CENTENNIAL,FRISCO,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.11,1.0,4.0
+450885,BAYLOR SCOTT &  WHITE MEDICAL CENTER - CENTENNIAL,FRISCO,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,PN,Pneumonia,204.0,0.9969,ERR < 1,0.11,1.0,4.0
+670025,BAYLOR SCOTT & WHITE THE HEART HOSPITAL PLANO,PLANO,COLLIN,Acute Care Hospitals,Physician,AMI,Heart attack (AMI),433.0,0.9238,ERR < 1,0.0,0.0,4.0
+670025,BAYLOR SCOTT & WHITE THE HEART HOSPITAL PLANO,PLANO,COLLIN,Acute Care Hospitals,Physician,CABG,CABG surgery,403.0,0.8479,ERR < 1,0.0,0.0,4.0
+670025,BAYLOR SCOTT & WHITE THE HEART HOSPITAL PLANO,PLANO,COLLIN,Acute Care Hospitals,Physician,COPD,COPD,,,ERR not available,0.0,0.0,4.0
+670025,BAYLOR SCOTT & WHITE THE HEART HOSPITAL PLANO,PLANO,COLLIN,Acute Care Hospitals,Physician,HF,Heart failure,642.0,0.9595,ERR < 1,0.0,0.0,4.0
+670025,BAYLOR SCOTT & WHITE THE HEART HOSPITAL PLANO,PLANO,COLLIN,Acute Care Hospitals,Physician,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.0,0.0,4.0
+670025,BAYLOR SCOTT & WHITE THE HEART HOSPITAL PLANO,PLANO,COLLIN,Acute Care Hospitals,Physician,PN,Pneumonia,,0.954,ERR < 1,0.0,0.0,4.0
+670082,BAYLOR SCOTT AND WHITE  MEDICAL CENTER  MCKINNEY,MC KINNEY,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,AMI,Heart attack (AMI),,1.0525,ERR > 1,0.31,1.0,3.0
+670082,BAYLOR SCOTT AND WHITE  MEDICAL CENTER  MCKINNEY,MC KINNEY,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,CABG,CABG surgery,,,ERR not available,0.31,1.0,3.0
+670082,BAYLOR SCOTT AND WHITE  MEDICAL CENTER  MCKINNEY,MC KINNEY,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,COPD,COPD,179.0,1.0684,ERR > 1,0.31,1.0,3.0
+670082,BAYLOR SCOTT AND WHITE  MEDICAL CENTER  MCKINNEY,MC KINNEY,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,HF,Heart failure,380.0,1.0101,ERR > 1,0.31,1.0,3.0
+670082,BAYLOR SCOTT AND WHITE  MEDICAL CENTER  MCKINNEY,MC KINNEY,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,HIP_KNEE,Hip/knee replacement,,1.0854,ERR > 1,0.31,1.0,3.0
+670082,BAYLOR SCOTT AND WHITE  MEDICAL CENTER  MCKINNEY,MC KINNEY,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,PN,Pneumonia,410.0,1.0104,ERR > 1,0.31,1.0,3.0
+670322,LEGENT SURGICAL HOSPITAL PLANO,PLANO,COLLIN,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),,,ERR not available,0.0,0.0,
+670322,LEGENT SURGICAL HOSPITAL PLANO,PLANO,COLLIN,Acute Care Hospitals,Proprietary,CABG,CABG surgery,,,ERR not available,0.0,0.0,
+670322,LEGENT SURGICAL HOSPITAL PLANO,PLANO,COLLIN,Acute Care Hospitals,Proprietary,COPD,COPD,,,ERR not available,0.0,0.0,
+670322,LEGENT SURGICAL HOSPITAL PLANO,PLANO,COLLIN,Acute Care Hospitals,Proprietary,HF,Heart failure,,,ERR not available,0.0,0.0,
+670322,LEGENT SURGICAL HOSPITAL PLANO,PLANO,COLLIN,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.0,0.0,
+670322,LEGENT SURGICAL HOSPITAL PLANO,PLANO,COLLIN,Acute Care Hospitals,Proprietary,PN,Pneumonia,,,ERR not available,0.0,0.0,
+450403,MEDICAL CENTER OF MCKINNEY,MCKINNEY,COLLIN,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),,0.9659,ERR < 1,1.2,1.0,2.0
+450403,MEDICAL CENTER OF MCKINNEY,MCKINNEY,COLLIN,Acute Care Hospitals,Proprietary,CABG,CABG surgery,,,ERR not available,1.2,1.0,2.0
+450403,MEDICAL CENTER OF MCKINNEY,MCKINNEY,COLLIN,Acute Care Hospitals,Proprietary,COPD,COPD,107.0,0.9679,ERR < 1,1.2,1.0,2.0
+450403,MEDICAL CENTER OF MCKINNEY,MCKINNEY,COLLIN,Acute Care Hospitals,Proprietary,HF,Heart failure,283.0,1.0624,ERR > 1,1.2,1.0,2.0
+450403,MEDICAL CENTER OF MCKINNEY,MCKINNEY,COLLIN,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,337.0,1.1382,ERR > 1,1.2,1.0,2.0
+450403,MEDICAL CENTER OF MCKINNEY,MCKINNEY,COLLIN,Acute Care Hospitals,Proprietary,PN,Pneumonia,516.0,1.0716,ERR > 1,1.2,1.0,2.0
+450651,MEDICAL CITY PLANO,PLANO,COLLIN,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),175.0,0.9489,ERR < 1,0.09,1.0,2.0
+450651,MEDICAL CITY PLANO,PLANO,COLLIN,Acute Care Hospitals,Proprietary,CABG,CABG surgery,,0.9846,ERR < 1,0.09,1.0,2.0
+450651,MEDICAL CITY PLANO,PLANO,COLLIN,Acute Care Hospitals,Proprietary,COPD,COPD,84.0,1.0187,ERR > 1,0.09,1.0,2.0
+450651,MEDICAL CITY PLANO,PLANO,COLLIN,Acute Care Hospitals,Proprietary,HF,Heart failure,434.0,0.9975,ERR < 1,0.09,1.0,2.0
+450651,MEDICAL CITY PLANO,PLANO,COLLIN,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,272.0,1.0569,ERR > 1,0.09,1.0,2.0
+450651,MEDICAL CITY PLANO,PLANO,COLLIN,Acute Care Hospitals,Proprietary,PN,Pneumonia,610.0,0.9848,ERR < 1,0.09,1.0,2.0
+670340,METHODIST CELINA MEDICAL CENTER,CELINA,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,AMI,Heart attack (AMI),,,ERR not available,,,
+670340,METHODIST CELINA MEDICAL CENTER,CELINA,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,CABG,CABG surgery,,,ERR not available,,,
+670340,METHODIST CELINA MEDICAL CENTER,CELINA,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,COPD,COPD,,,ERR not available,,,
+670340,METHODIST CELINA MEDICAL CENTER,CELINA,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,HF,Heart failure,,,ERR not available,,,
+670340,METHODIST CELINA MEDICAL CENTER,CELINA,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,HIP_KNEE,Hip/knee replacement,,,ERR not available,,,
+670340,METHODIST CELINA MEDICAL CENTER,CELINA,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,PN,Pneumonia,,,ERR not available,,,
+670069,METHODIST MCKINNEY HOSPITAL,MCKINNEY,COLLIN,Acute Care Hospitals,Physician,AMI,Heart attack (AMI),,,ERR not available,3.0,1.0,
+670069,METHODIST MCKINNEY HOSPITAL,MCKINNEY,COLLIN,Acute Care Hospitals,Physician,CABG,CABG surgery,,,ERR not available,3.0,1.0,
+670069,METHODIST MCKINNEY HOSPITAL,MCKINNEY,COLLIN,Acute Care Hospitals,Physician,COPD,COPD,,,ERR not available,3.0,1.0,
+670069,METHODIST MCKINNEY HOSPITAL,MCKINNEY,COLLIN,Acute Care Hospitals,Physician,HF,Heart failure,,,ERR not available,3.0,1.0,
+670069,METHODIST MCKINNEY HOSPITAL,MCKINNEY,COLLIN,Acute Care Hospitals,Physician,HIP_KNEE,Hip/knee replacement,276.0,1.2551,ERR > 1,3.0,1.0,
+670069,METHODIST MCKINNEY HOSPITAL,MCKINNEY,COLLIN,Acute Care Hospitals,Physician,PN,Pneumonia,,,ERR not available,3.0,1.0,
+450537,METHODIST RICHARDSON MEDICAL CENTER,RICHARDSON,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,AMI,Heart attack (AMI),155.0,0.9737,ERR < 1,0.0,0.0,3.0
+450537,METHODIST RICHARDSON MEDICAL CENTER,RICHARDSON,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,CABG,CABG surgery,,0.9343,ERR < 1,0.0,0.0,3.0
+450537,METHODIST RICHARDSON MEDICAL CENTER,RICHARDSON,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,COPD,COPD,88.0,0.9888,ERR < 1,0.0,0.0,3.0
+450537,METHODIST RICHARDSON MEDICAL CENTER,RICHARDSON,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,HF,Heart failure,282.0,0.9671,ERR < 1,0.0,0.0,3.0
+450537,METHODIST RICHARDSON MEDICAL CENTER,RICHARDSON,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.0,0.0,3.0
+450537,METHODIST RICHARDSON MEDICAL CENTER,RICHARDSON,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,PN,Pneumonia,342.0,0.9792,ERR < 1,0.0,0.0,3.0
+450891,TEXAS HEALTH CENTER FOR DIAGNOSTICS & SURGERY PLAN,PLANO,COLLIN,Acute Care Hospitals,Physician,AMI,Heart attack (AMI),,,ERR not available,0.0,0.0,5.0
+450891,TEXAS HEALTH CENTER FOR DIAGNOSTICS & SURGERY PLAN,PLANO,COLLIN,Acute Care Hospitals,Physician,CABG,CABG surgery,,,ERR not available,0.0,0.0,5.0
+450891,TEXAS HEALTH CENTER FOR DIAGNOSTICS & SURGERY PLAN,PLANO,COLLIN,Acute Care Hospitals,Physician,COPD,COPD,,,ERR not available,0.0,0.0,5.0
+450891,TEXAS HEALTH CENTER FOR DIAGNOSTICS & SURGERY PLAN,PLANO,COLLIN,Acute Care Hospitals,Physician,HF,Heart failure,,,ERR not available,0.0,0.0,5.0
+450891,TEXAS HEALTH CENTER FOR DIAGNOSTICS & SURGERY PLAN,PLANO,COLLIN,Acute Care Hospitals,Physician,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.0,0.0,5.0
+450891,TEXAS HEALTH CENTER FOR DIAGNOSTICS & SURGERY PLAN,PLANO,COLLIN,Acute Care Hospitals,Physician,PN,Pneumonia,,,ERR not available,0.0,0.0,5.0
+450840,TEXAS HEALTH PRESBYTERIAN HOSPITAL ALLEN,ALLEN,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,AMI,Heart attack (AMI),,0.9966,ERR < 1,0.03,1.0,3.0
+450840,TEXAS HEALTH PRESBYTERIAN HOSPITAL ALLEN,ALLEN,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,CABG,CABG surgery,,,ERR not available,0.03,1.0,3.0
+450840,TEXAS HEALTH PRESBYTERIAN HOSPITAL ALLEN,ALLEN,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,COPD,COPD,,0.9844,ERR < 1,0.03,1.0,3.0
+450840,TEXAS HEALTH PRESBYTERIAN HOSPITAL ALLEN,ALLEN,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,HF,Heart failure,213.0,0.9892,ERR < 1,0.03,1.0,3.0
+450840,TEXAS HEALTH PRESBYTERIAN HOSPITAL ALLEN,ALLEN,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,HIP_KNEE,Hip/knee replacement,,1.0158,ERR > 1,0.03,1.0,3.0
+450840,TEXAS HEALTH PRESBYTERIAN HOSPITAL ALLEN,ALLEN,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,PN,Pneumonia,202.0,0.9834,ERR < 1,0.03,1.0,3.0
+450771,TEXAS HEALTH PRESBYTERIAN HOSPITAL PLANO,PLANO,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,AMI,Heart attack (AMI),108.0,1.1189,ERR > 1,0.54,1.0,3.0
+450771,TEXAS HEALTH PRESBYTERIAN HOSPITAL PLANO,PLANO,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,CABG,CABG surgery,,0.9062,ERR < 1,0.54,1.0,3.0
+450771,TEXAS HEALTH PRESBYTERIAN HOSPITAL PLANO,PLANO,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,COPD,COPD,104.0,0.9991,ERR < 1,0.54,1.0,3.0
+450771,TEXAS HEALTH PRESBYTERIAN HOSPITAL PLANO,PLANO,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,HF,Heart failure,374.0,1.0176,ERR > 1,0.54,1.0,3.0
+450771,TEXAS HEALTH PRESBYTERIAN HOSPITAL PLANO,PLANO,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,HIP_KNEE,Hip/knee replacement,,0.7574,ERR < 1,0.54,1.0,3.0
+450771,TEXAS HEALTH PRESBYTERIAN HOSPITAL PLANO,PLANO,COLLIN,Acute Care Hospitals,Voluntary non-profit - Private,PN,Pneumonia,562.0,1.0558,ERR > 1,0.54,1.0,3.0
+670321,ADVANCED DALLAS HOSPITALS AND CLINICS,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),,,ERR not available,0.0,0.0,
+670321,ADVANCED DALLAS HOSPITALS AND CLINICS,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,CABG,CABG surgery,,,ERR not available,0.0,0.0,
+670321,ADVANCED DALLAS HOSPITALS AND CLINICS,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,COPD,COPD,,,ERR not available,0.0,0.0,
+670321,ADVANCED DALLAS HOSPITALS AND CLINICS,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,HF,Heart failure,0.0,,ERR not available,0.0,0.0,
+670321,ADVANCED DALLAS HOSPITALS AND CLINICS,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.0,0.0,
+670321,ADVANCED DALLAS HOSPITALS AND CLINICS,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,PN,Pneumonia,,,ERR not available,0.0,0.0,
+450851,BAYLOR SCOTT & WHITE HEART & VASCULAR HOSPITAL - DALLAS,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),153.0,1.1572,ERR > 1,0.56,1.0,4.0
+450851,BAYLOR SCOTT & WHITE HEART & VASCULAR HOSPITAL - DALLAS,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,CABG,CABG surgery,,,ERR not available,0.56,1.0,4.0
+450851,BAYLOR SCOTT & WHITE HEART & VASCULAR HOSPITAL - DALLAS,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,COPD,COPD,0.0,,ERR not available,0.56,1.0,4.0
+450851,BAYLOR SCOTT & WHITE HEART & VASCULAR HOSPITAL - DALLAS,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,HF,Heart failure,183.0,0.9387,ERR < 1,0.56,1.0,4.0
+450851,BAYLOR SCOTT & WHITE HEART & VASCULAR HOSPITAL - DALLAS,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.56,1.0,4.0
+450851,BAYLOR SCOTT & WHITE HEART & VASCULAR HOSPITAL - DALLAS,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,PN,Pneumonia,,,ERR not available,0.56,1.0,4.0
+450079,BAYLOR SCOTT & WHITE MEDICAL CENTER AT IRVING,IRVING,DALLAS,Acute Care Hospitals,Voluntary non-profit - Private,AMI,Heart attack (AMI),,0.9935,ERR < 1,0.8,1.0,4.0
+450079,BAYLOR SCOTT & WHITE MEDICAL CENTER AT IRVING,IRVING,DALLAS,Acute Care Hospitals,Voluntary non-profit - Private,CABG,CABG surgery,,,ERR not available,0.8,1.0,4.0
+450079,BAYLOR SCOTT & WHITE MEDICAL CENTER AT IRVING,IRVING,DALLAS,Acute Care Hospitals,Voluntary non-profit - Private,COPD,COPD,103.0,1.0272,ERR > 1,0.8,1.0,4.0
+450079,BAYLOR SCOTT & WHITE MEDICAL CENTER AT IRVING,IRVING,DALLAS,Acute Care Hospitals,Voluntary non-profit - Private,HF,Heart failure,287.0,1.0876,ERR > 1,0.8,1.0,4.0
+450079,BAYLOR SCOTT & WHITE MEDICAL CENTER AT IRVING,IRVING,DALLAS,Acute Care Hospitals,Voluntary non-profit - Private,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.8,1.0,4.0
+450079,BAYLOR SCOTT & WHITE MEDICAL CENTER AT IRVING,IRVING,DALLAS,Acute Care Hospitals,Voluntary non-profit - Private,PN,Pneumonia,245.0,1.1032,ERR > 1,0.8,1.0,4.0
+450742,BAYLOR SCOTT AND WHITE MEDICAL CENTER LAKE POINTE,ROWLETT,DALLAS,Acute Care Hospitals,Voluntary non-profit - Private,AMI,Heart attack (AMI),87.0,0.9947,ERR < 1,0.94,1.0,3.0
+450742,BAYLOR SCOTT AND WHITE MEDICAL CENTER LAKE POINTE,ROWLETT,DALLAS,Acute Care Hospitals,Voluntary non-profit - Private,CABG,CABG surgery,,,ERR not available,0.94,1.0,3.0
+450742,BAYLOR SCOTT AND WHITE MEDICAL CENTER LAKE POINTE,ROWLETT,DALLAS,Acute Care Hospitals,Voluntary non-profit - Private,COPD,COPD,135.0,1.0382,ERR > 1,0.94,1.0,3.0
+450742,BAYLOR SCOTT AND WHITE MEDICAL CENTER LAKE POINTE,ROWLETT,DALLAS,Acute Care Hospitals,Voluntary non-profit - Private,HF,Heart failure,297.0,1.1098,ERR > 1,0.94,1.0,3.0
+450742,BAYLOR SCOTT AND WHITE MEDICAL CENTER LAKE POINTE,ROWLETT,DALLAS,Acute Care Hospitals,Voluntary non-profit - Private,HIP_KNEE,Hip/knee replacement,,0.8701,ERR < 1,0.94,1.0,3.0
+450742,BAYLOR SCOTT AND WHITE MEDICAL CENTER LAKE POINTE,ROWLETT,DALLAS,Acute Care Hospitals,Voluntary non-profit - Private,PN,Pneumonia,298.0,1.1036,ERR > 1,0.94,1.0,3.0
+670060,BAYLOR SCOTT AND WHITE MEDICAL CENTER SUNNYVALE,SUNNYVALE,DALLAS,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),,0.9878,ERR < 1,0.52,1.0,1.0
+670060,BAYLOR SCOTT AND WHITE MEDICAL CENTER SUNNYVALE,SUNNYVALE,DALLAS,Acute Care Hospitals,Proprietary,CABG,CABG surgery,,,ERR not available,0.52,1.0,1.0
+670060,BAYLOR SCOTT AND WHITE MEDICAL CENTER SUNNYVALE,SUNNYVALE,DALLAS,Acute Care Hospitals,Proprietary,COPD,COPD,,0.9764,ERR < 1,0.52,1.0,1.0
+670060,BAYLOR SCOTT AND WHITE MEDICAL CENTER SUNNYVALE,SUNNYVALE,DALLAS,Acute Care Hospitals,Proprietary,HF,Heart failure,132.0,1.0075,ERR > 1,0.52,1.0,1.0
+670060,BAYLOR SCOTT AND WHITE MEDICAL CENTER SUNNYVALE,SUNNYVALE,DALLAS,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.52,1.0,1.0
+670060,BAYLOR SCOTT AND WHITE MEDICAL CENTER SUNNYVALE,SUNNYVALE,DALLAS,Acute Care Hospitals,Proprietary,PN,Pneumonia,143.0,1.0806,ERR > 1,0.52,1.0,1.0
+450422,BAYLOR SCOTT AND WHITE MEDICAL CENTER UPTOWN,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),,,ERR not available,0.1,1.0,
+450422,BAYLOR SCOTT AND WHITE MEDICAL CENTER UPTOWN,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,CABG,CABG surgery,,,ERR not available,0.1,1.0,
+450422,BAYLOR SCOTT AND WHITE MEDICAL CENTER UPTOWN,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,COPD,COPD,,,ERR not available,0.1,1.0,
+450422,BAYLOR SCOTT AND WHITE MEDICAL CENTER UPTOWN,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,HF,Heart failure,,,ERR not available,0.1,1.0,
+450422,BAYLOR SCOTT AND WHITE MEDICAL CENTER UPTOWN,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,,1.009,ERR > 1,0.1,1.0,
+450422,BAYLOR SCOTT AND WHITE MEDICAL CENTER UPTOWN,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,PN,Pneumonia,,,ERR not available,0.1,1.0,
+450874,BAYLOR SURGICAL HOSPITAL AT LAS COLINAS,IRVING,DALLAS,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),,,ERR not available,2.27,1.0,3.0
+450874,BAYLOR SURGICAL HOSPITAL AT LAS COLINAS,IRVING,DALLAS,Acute Care Hospitals,Proprietary,CABG,CABG surgery,,,ERR not available,2.27,1.0,3.0
+450874,BAYLOR SURGICAL HOSPITAL AT LAS COLINAS,IRVING,DALLAS,Acute Care Hospitals,Proprietary,COPD,COPD,,,ERR not available,2.27,1.0,3.0
+450874,BAYLOR SURGICAL HOSPITAL AT LAS COLINAS,IRVING,DALLAS,Acute Care Hospitals,Proprietary,HF,Heart failure,,,ERR not available,2.27,1.0,3.0
+450874,BAYLOR SURGICAL HOSPITAL AT LAS COLINAS,IRVING,DALLAS,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,,1.2893,ERR > 1,2.27,1.0,3.0
+450874,BAYLOR SURGICAL HOSPITAL AT LAS COLINAS,IRVING,DALLAS,Acute Care Hospitals,Proprietary,PN,Pneumonia,,,ERR not available,2.27,1.0,3.0
+450021,BAYLOR UNIVERSITY MEDICAL CENTER,DALLAS,DALLAS,Acute Care Hospitals,Voluntary non-profit - Private,AMI,Heart attack (AMI),,0.9713,ERR < 1,0.14,1.0,3.0
+450021,BAYLOR UNIVERSITY MEDICAL CENTER,DALLAS,DALLAS,Acute Care Hospitals,Voluntary non-profit - Private,CABG,CABG surgery,222.0,1.0401,ERR > 1,0.14,1.0,3.0
+450021,BAYLOR UNIVERSITY MEDICAL CENTER,DALLAS,DALLAS,Acute Care Hospitals,Voluntary non-profit - Private,COPD,COPD,158.0,0.9516,ERR < 1,0.14,1.0,3.0
+450021,BAYLOR UNIVERSITY MEDICAL CENTER,DALLAS,DALLAS,Acute Care Hospitals,Voluntary non-profit - Private,HF,Heart failure,560.0,0.8731,ERR < 1,0.14,1.0,3.0
+450021,BAYLOR UNIVERSITY MEDICAL CENTER,DALLAS,DALLAS,Acute Care Hospitals,Voluntary non-profit - Private,HIP_KNEE,Hip/knee replacement,,1.1551,ERR > 1,0.14,1.0,3.0
+450021,BAYLOR UNIVERSITY MEDICAL CENTER,DALLAS,DALLAS,Acute Care Hospitals,Voluntary non-profit - Private,PN,Pneumonia,530.0,0.9328,ERR < 1,0.14,1.0,3.0
+670090,CRESCENT MEDICAL CENTER LANCASTER,LANCASTER,DALLAS,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),,,ERR not available,0.0,0.0,
+670090,CRESCENT MEDICAL CENTER LANCASTER,LANCASTER,DALLAS,Acute Care Hospitals,Proprietary,CABG,CABG surgery,,,ERR not available,0.0,0.0,
+670090,CRESCENT MEDICAL CENTER LANCASTER,LANCASTER,DALLAS,Acute Care Hospitals,Proprietary,COPD,COPD,,,ERR not available,0.0,0.0,
+670090,CRESCENT MEDICAL CENTER LANCASTER,LANCASTER,DALLAS,Acute Care Hospitals,Proprietary,HF,Heart failure,,,ERR not available,0.0,0.0,
+670090,CRESCENT MEDICAL CENTER LANCASTER,LANCASTER,DALLAS,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.0,0.0,
+670090,CRESCENT MEDICAL CENTER LANCASTER,LANCASTER,DALLAS,Acute Care Hospitals,Proprietary,PN,Pneumonia,,,ERR not available,0.0,0.0,
+450379,DALLAS MEDICAL CENTER,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),,,ERR not available,0.23,1.0,2.0
+450379,DALLAS MEDICAL CENTER,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,CABG,CABG surgery,,,ERR not available,0.23,1.0,2.0
+450379,DALLAS MEDICAL CENTER,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,COPD,COPD,,,ERR not available,0.23,1.0,2.0
+450379,DALLAS MEDICAL CENTER,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,HF,Heart failure,,1.0574,ERR > 1,0.23,1.0,2.0
+450379,DALLAS MEDICAL CENTER,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.23,1.0,2.0
+450379,DALLAS MEDICAL CENTER,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,PN,Pneumonia,56.0,1.0205,ERR > 1,0.23,1.0,2.0
+450688,DALLAS REGIONAL MEDICAL CENTER,MESQUITE,DALLAS,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),,0.9258,ERR < 1,0.27,1.0,3.0
+450688,DALLAS REGIONAL MEDICAL CENTER,MESQUITE,DALLAS,Acute Care Hospitals,Proprietary,CABG,CABG surgery,,,ERR not available,0.27,1.0,3.0
+450688,DALLAS REGIONAL MEDICAL CENTER,MESQUITE,DALLAS,Acute Care Hospitals,Proprietary,COPD,COPD,64.0,1.0824,ERR > 1,0.27,1.0,3.0
+450688,DALLAS REGIONAL MEDICAL CENTER,MESQUITE,DALLAS,Acute Care Hospitals,Proprietary,HF,Heart failure,101.0,0.9277,ERR < 1,0.27,1.0,3.0
+450688,DALLAS REGIONAL MEDICAL CENTER,MESQUITE,DALLAS,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.27,1.0,3.0
+450688,DALLAS REGIONAL MEDICAL CENTER,MESQUITE,DALLAS,Acute Care Hospitals,Proprietary,PN,Pneumonia,197.0,1.0145,ERR > 1,0.27,1.0,3.0
+450647,MEDICAL CITY DALLAS HOSPITAL,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),141.0,1.0449,ERR > 1,0.2,1.0,2.0
+450647,MEDICAL CITY DALLAS HOSPITAL,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,CABG,CABG surgery,,0.9559,ERR < 1,0.2,1.0,2.0
+450647,MEDICAL CITY DALLAS HOSPITAL,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,COPD,COPD,109.0,1.043,ERR > 1,0.2,1.0,2.0
+450647,MEDICAL CITY DALLAS HOSPITAL,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,HF,Heart failure,459.0,1.005,ERR > 1,0.2,1.0,2.0
+450647,MEDICAL CITY DALLAS HOSPITAL,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,,1.1704,ERR > 1,0.2,1.0,2.0
+450647,MEDICAL CITY DALLAS HOSPITAL,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,PN,Pneumonia,372.0,1.0026,ERR > 1,0.2,1.0,2.0
+450822,MEDICAL CITY LAS COLINAS,IRVING,DALLAS,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),,,ERR not available,0.5,1.0,2.0
+450822,MEDICAL CITY LAS COLINAS,IRVING,DALLAS,Acute Care Hospitals,Proprietary,CABG,CABG surgery,,,ERR not available,0.5,1.0,2.0
+450822,MEDICAL CITY LAS COLINAS,IRVING,DALLAS,Acute Care Hospitals,Proprietary,COPD,COPD,,0.9944,ERR < 1,0.5,1.0,2.0
+450822,MEDICAL CITY LAS COLINAS,IRVING,DALLAS,Acute Care Hospitals,Proprietary,HF,Heart failure,73.0,1.0008,ERR > 1,0.5,1.0,2.0
+450822,MEDICAL CITY LAS COLINAS,IRVING,DALLAS,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.5,1.0,2.0
+450822,MEDICAL CITY LAS COLINAS,IRVING,DALLAS,Acute Care Hospitals,Proprietary,PN,Pneumonia,122.0,1.0496,ERR > 1,0.5,1.0,2.0
+450723,METHODIST CHARLTON MEDICAL CENTER,DALLAS,DALLAS,Acute Care Hospitals,Voluntary non-profit - Private,AMI,Heart attack (AMI),110.0,0.9425,ERR < 1,0.19,1.0,4.0
+450723,METHODIST CHARLTON MEDICAL CENTER,DALLAS,DALLAS,Acute Care Hospitals,Voluntary non-profit - Private,CABG,CABG surgery,,0.9781,ERR < 1,0.19,1.0,4.0
+450723,METHODIST CHARLTON MEDICAL CENTER,DALLAS,DALLAS,Acute Care Hospitals,Voluntary non-profit - Private,COPD,COPD,80.0,1.0006,ERR > 1,0.19,1.0,4.0
+450723,METHODIST CHARLTON MEDICAL CENTER,DALLAS,DALLAS,Acute Care Hospitals,Voluntary non-profit - Private,HF,Heart failure,321.0,1.0478,ERR > 1,0.19,1.0,4.0
+450723,METHODIST CHARLTON MEDICAL CENTER,DALLAS,DALLAS,Acute Care Hospitals,Voluntary non-profit - Private,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.19,1.0,4.0
+450723,METHODIST CHARLTON MEDICAL CENTER,DALLAS,DALLAS,Acute Care Hospitals,Voluntary non-profit - Private,PN,Pneumonia,239.0,1.0053,ERR > 1,0.19,1.0,4.0
+450051,METHODIST DALLAS MEDICAL CENTER,DALLAS,DALLAS,Acute Care Hospitals,Voluntary non-profit - Other,AMI,Heart attack (AMI),,0.9419,ERR < 1,0.02,1.0,3.0
+450051,METHODIST DALLAS MEDICAL CENTER,DALLAS,DALLAS,Acute Care Hospitals,Voluntary non-profit - Other,CABG,CABG surgery,,,ERR not available,0.02,1.0,3.0
+450051,METHODIST DALLAS MEDICAL CENTER,DALLAS,DALLAS,Acute Care Hospitals,Voluntary non-profit - Other,COPD,COPD,64.0,1.0346,ERR > 1,0.02,1.0,3.0
+450051,METHODIST DALLAS MEDICAL CENTER,DALLAS,DALLAS,Acute Care Hospitals,Voluntary non-profit - Other,HF,Heart failure,139.0,0.9783,ERR < 1,0.02,1.0,3.0
+450051,METHODIST DALLAS MEDICAL CENTER,DALLAS,DALLAS,Acute Care Hospitals,Voluntary non-profit - Other,HIP_KNEE,Hip/knee replacement,0.0,,ERR not available,0.02,1.0,3.0
+450051,METHODIST DALLAS MEDICAL CENTER,DALLAS,DALLAS,Acute Care Hospitals,Voluntary non-profit - Other,PN,Pneumonia,102.0,0.9601,ERR < 1,0.02,1.0,3.0
+670073,METHODIST HOSPITAL FOR SURGERY,ADDISON,DALLAS,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),,,ERR not available,0.32,1.0,4.0
+670073,METHODIST HOSPITAL FOR SURGERY,ADDISON,DALLAS,Acute Care Hospitals,Proprietary,CABG,CABG surgery,,,ERR not available,0.32,1.0,4.0
+670073,METHODIST HOSPITAL FOR SURGERY,ADDISON,DALLAS,Acute Care Hospitals,Proprietary,COPD,COPD,,,ERR not available,0.32,1.0,4.0
+670073,METHODIST HOSPITAL FOR SURGERY,ADDISON,DALLAS,Acute Care Hospitals,Proprietary,HF,Heart failure,,,ERR not available,0.32,1.0,4.0
+670073,METHODIST HOSPITAL FOR SURGERY,ADDISON,DALLAS,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,,1.0493,ERR > 1,0.32,1.0,4.0
+670073,METHODIST HOSPITAL FOR SURGERY,ADDISON,DALLAS,Acute Care Hospitals,Proprietary,PN,Pneumonia,,,ERR not available,0.32,1.0,4.0
+670049,NORTH CENTRAL SURGICAL CENTER LLP,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),,,ERR not available,0.0,0.0,3.0
+670049,NORTH CENTRAL SURGICAL CENTER LLP,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,CABG,CABG surgery,,,ERR not available,0.0,0.0,3.0
+670049,NORTH CENTRAL SURGICAL CENTER LLP,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,COPD,COPD,,,ERR not available,0.0,0.0,3.0
+670049,NORTH CENTRAL SURGICAL CENTER LLP,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,HF,Heart failure,,,ERR not available,0.0,0.0,3.0
+670049,NORTH CENTRAL SURGICAL CENTER LLP,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,636.0,0.8489,ERR < 1,0.0,0.0,3.0
+670049,NORTH CENTRAL SURGICAL CENTER LLP,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,PN,Pneumonia,,,ERR not available,0.0,0.0,3.0
+450015,PARKLAND HEALTH & HOSPITAL SYSTEM,DALLAS,DALLAS,Acute Care Hospitals,Government - Hospital District or Authority,AMI,Heart attack (AMI),,1.0832,ERR > 1,0.11,1.0,3.0
+450015,PARKLAND HEALTH & HOSPITAL SYSTEM,DALLAS,DALLAS,Acute Care Hospitals,Government - Hospital District or Authority,CABG,CABG surgery,,,ERR not available,0.11,1.0,3.0
+450015,PARKLAND HEALTH & HOSPITAL SYSTEM,DALLAS,DALLAS,Acute Care Hospitals,Government - Hospital District or Authority,COPD,COPD,50.0,1.0811,ERR > 1,0.11,1.0,3.0
+450015,PARKLAND HEALTH & HOSPITAL SYSTEM,DALLAS,DALLAS,Acute Care Hospitals,Government - Hospital District or Authority,HF,Heart failure,204.0,0.9565,ERR < 1,0.11,1.0,3.0
+450015,PARKLAND HEALTH & HOSPITAL SYSTEM,DALLAS,DALLAS,Acute Care Hospitals,Government - Hospital District or Authority,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.11,1.0,3.0
+450015,PARKLAND HEALTH & HOSPITAL SYSTEM,DALLAS,DALLAS,Acute Care Hospitals,Government - Hospital District or Authority,PN,Pneumonia,106.0,0.9982,ERR < 1,0.11,1.0,3.0
+450462,TEXAS HEALTH PRESBYTERIAN HOSPITAL  DALLAS,DALLAS,DALLAS,Acute Care Hospitals,Voluntary non-profit - Private,AMI,Heart attack (AMI),244.0,0.9032,ERR < 1,0.0,0.0,3.0
+450462,TEXAS HEALTH PRESBYTERIAN HOSPITAL  DALLAS,DALLAS,DALLAS,Acute Care Hospitals,Voluntary non-profit - Private,CABG,CABG surgery,,0.9426,ERR < 1,0.0,0.0,3.0
+450462,TEXAS HEALTH PRESBYTERIAN HOSPITAL  DALLAS,DALLAS,DALLAS,Acute Care Hospitals,Voluntary non-profit - Private,COPD,COPD,123.0,0.9544,ERR < 1,0.0,0.0,3.0
+450462,TEXAS HEALTH PRESBYTERIAN HOSPITAL  DALLAS,DALLAS,DALLAS,Acute Care Hospitals,Voluntary non-profit - Private,HF,Heart failure,720.0,0.8613,ERR < 1,0.0,0.0,3.0
+450462,TEXAS HEALTH PRESBYTERIAN HOSPITAL  DALLAS,DALLAS,DALLAS,Acute Care Hospitals,Voluntary non-profit - Private,HIP_KNEE,Hip/knee replacement,,0.6443,ERR < 1,0.0,0.0,3.0
+450462,TEXAS HEALTH PRESBYTERIAN HOSPITAL  DALLAS,DALLAS,DALLAS,Acute Care Hospitals,Voluntary non-profit - Private,PN,Pneumonia,613.0,0.9822,ERR < 1,0.0,0.0,3.0
+450889,TEXAS INSTITUTE FOR SURGERY AT PRESBYTERIAN HOSPIT,DALLAS,DALLAS,Acute Care Hospitals,Physician,AMI,Heart attack (AMI),,,ERR not available,0.0,0.0,5.0
+450889,TEXAS INSTITUTE FOR SURGERY AT PRESBYTERIAN HOSPIT,DALLAS,DALLAS,Acute Care Hospitals,Physician,CABG,CABG surgery,,,ERR not available,0.0,0.0,5.0
+450889,TEXAS INSTITUTE FOR SURGERY AT PRESBYTERIAN HOSPIT,DALLAS,DALLAS,Acute Care Hospitals,Physician,COPD,COPD,,,ERR not available,0.0,0.0,5.0
+450889,TEXAS INSTITUTE FOR SURGERY AT PRESBYTERIAN HOSPIT,DALLAS,DALLAS,Acute Care Hospitals,Physician,HF,Heart failure,,,ERR not available,0.0,0.0,5.0
+450889,TEXAS INSTITUTE FOR SURGERY AT PRESBYTERIAN HOSPIT,DALLAS,DALLAS,Acute Care Hospitals,Physician,HIP_KNEE,Hip/knee replacement,,0.9556,ERR < 1,0.0,0.0,5.0
+450889,TEXAS INSTITUTE FOR SURGERY AT PRESBYTERIAN HOSPIT,DALLAS,DALLAS,Acute Care Hospitals,Physician,PN,Pneumonia,,,ERR not available,0.0,0.0,5.0
+450044,UT OF TEXAS  SOUTHWESTERN UNIVERSITY HOSPITAL - WILLIAM P. CLEMENTS JR.,DALLAS,DALLAS,Acute Care Hospitals,Government - State,AMI,Heart attack (AMI),139.0,1.1005,ERR > 1,0.24,1.0,4.0
+450044,UT OF TEXAS  SOUTHWESTERN UNIVERSITY HOSPITAL - WILLIAM P. CLEMENTS JR.,DALLAS,DALLAS,Acute Care Hospitals,Government - State,CABG,CABG surgery,,1.0959,ERR > 1,0.24,1.0,4.0
+450044,UT OF TEXAS  SOUTHWESTERN UNIVERSITY HOSPITAL - WILLIAM P. CLEMENTS JR.,DALLAS,DALLAS,Acute Care Hospitals,Government - State,COPD,COPD,136.0,1.0604,ERR > 1,0.24,1.0,4.0
+450044,UT OF TEXAS  SOUTHWESTERN UNIVERSITY HOSPITAL - WILLIAM P. CLEMENTS JR.,DALLAS,DALLAS,Acute Care Hospitals,Government - State,HF,Heart failure,663.0,0.9909,ERR < 1,0.24,1.0,4.0
+450044,UT OF TEXAS  SOUTHWESTERN UNIVERSITY HOSPITAL - WILLIAM P. CLEMENTS JR.,DALLAS,DALLAS,Acute Care Hospitals,Government - State,HIP_KNEE,Hip/knee replacement,,0.9371,ERR < 1,0.24,1.0,4.0
+450044,UT OF TEXAS  SOUTHWESTERN UNIVERSITY HOSPITAL - WILLIAM P. CLEMENTS JR.,DALLAS,DALLAS,Acute Care Hospitals,Government - State,PN,Pneumonia,567.0,1.0535,ERR > 1,0.24,1.0,4.0
+450678,WHITE ROCK MEDICAL CENTER,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),,,ERR not available,0.62,1.0,
+450678,WHITE ROCK MEDICAL CENTER,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,CABG,CABG surgery,,,ERR not available,0.62,1.0,
+450678,WHITE ROCK MEDICAL CENTER,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,COPD,COPD,,1.0121,ERR > 1,0.62,1.0,
+450678,WHITE ROCK MEDICAL CENTER,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,HF,Heart failure,95.0,1.0675,ERR > 1,0.62,1.0,
+450678,WHITE ROCK MEDICAL CENTER,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.62,1.0,
+450678,WHITE ROCK MEDICAL CENTER,DALLAS,DALLAS,Acute Care Hospitals,Proprietary,PN,Pneumonia,122.0,1.0741,ERR > 1,0.62,1.0,
+450883,BAYLOR MEDICAL CENTER AT TROPHY CLUB,TROPHY CLUB,DENTON,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),,,ERR not available,0.0,0.0,2.0
+450883,BAYLOR MEDICAL CENTER AT TROPHY CLUB,TROPHY CLUB,DENTON,Acute Care Hospitals,Proprietary,CABG,CABG surgery,,,ERR not available,0.0,0.0,2.0
+450883,BAYLOR MEDICAL CENTER AT TROPHY CLUB,TROPHY CLUB,DENTON,Acute Care Hospitals,Proprietary,COPD,COPD,,,ERR not available,0.0,0.0,2.0
+450883,BAYLOR MEDICAL CENTER AT TROPHY CLUB,TROPHY CLUB,DENTON,Acute Care Hospitals,Proprietary,HF,Heart failure,,,ERR not available,0.0,0.0,2.0
+450883,BAYLOR MEDICAL CENTER AT TROPHY CLUB,TROPHY CLUB,DENTON,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,,0.8593,ERR < 1,0.0,0.0,2.0
+450883,BAYLOR MEDICAL CENTER AT TROPHY CLUB,TROPHY CLUB,DENTON,Acute Care Hospitals,Proprietary,PN,Pneumonia,0.0,,ERR not available,0.0,0.0,2.0
+670062,BAYLOR SCOTT & WHITE EMERGENCY HOSPITAL,AUBREY,DENTON,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),0.0,,ERR not available,0.0,0.0,
+670062,BAYLOR SCOTT & WHITE EMERGENCY HOSPITAL,AUBREY,DENTON,Acute Care Hospitals,Proprietary,CABG,CABG surgery,,,ERR not available,0.0,0.0,
+670062,BAYLOR SCOTT & WHITE EMERGENCY HOSPITAL,AUBREY,DENTON,Acute Care Hospitals,Proprietary,COPD,COPD,,,ERR not available,0.0,0.0,
+670062,BAYLOR SCOTT & WHITE EMERGENCY HOSPITAL,AUBREY,DENTON,Acute Care Hospitals,Proprietary,HF,Heart failure,,,ERR not available,0.0,0.0,
+670062,BAYLOR SCOTT & WHITE EMERGENCY HOSPITAL,AUBREY,DENTON,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.0,0.0,
+670062,BAYLOR SCOTT & WHITE EMERGENCY HOSPITAL,AUBREY,DENTON,Acute Care Hospitals,Proprietary,PN,Pneumonia,,0.9893,ERR < 1,0.0,0.0,
+450853,BAYLOR SCOTT & WHITE MEDICAL CENTER - FRISCO,FRISCO,DENTON,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),,,ERR not available,0.41,1.0,4.0
+450853,BAYLOR SCOTT & WHITE MEDICAL CENTER - FRISCO,FRISCO,DENTON,Acute Care Hospitals,Proprietary,CABG,CABG surgery,,,ERR not available,0.41,1.0,4.0
+450853,BAYLOR SCOTT & WHITE MEDICAL CENTER - FRISCO,FRISCO,DENTON,Acute Care Hospitals,Proprietary,COPD,COPD,,,ERR not available,0.41,1.0,4.0
+450853,BAYLOR SCOTT & WHITE MEDICAL CENTER - FRISCO,FRISCO,DENTON,Acute Care Hospitals,Proprietary,HF,Heart failure,,,ERR not available,0.41,1.0,4.0
+450853,BAYLOR SCOTT & WHITE MEDICAL CENTER - FRISCO,FRISCO,DENTON,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,,1.0748,ERR > 1,0.41,1.0,4.0
+450853,BAYLOR SCOTT & WHITE MEDICAL CENTER - FRISCO,FRISCO,DENTON,Acute Care Hospitals,Proprietary,PN,Pneumonia,,,ERR not available,0.41,1.0,4.0
+450730,CARROLLTON REGIONAL MEDICAL CENTER,CARROLLTON,DENTON,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),,1.0472,ERR > 1,0.17,1.0,2.0
+450730,CARROLLTON REGIONAL MEDICAL CENTER,CARROLLTON,DENTON,Acute Care Hospitals,Proprietary,CABG,CABG surgery,,,ERR not available,0.17,1.0,2.0
+450730,CARROLLTON REGIONAL MEDICAL CENTER,CARROLLTON,DENTON,Acute Care Hospitals,Proprietary,COPD,COPD,,,ERR not available,0.17,1.0,2.0
+450730,CARROLLTON REGIONAL MEDICAL CENTER,CARROLLTON,DENTON,Acute Care Hospitals,Proprietary,HF,Heart failure,56.0,1.0167,ERR > 1,0.17,1.0,2.0
+450730,CARROLLTON REGIONAL MEDICAL CENTER,CARROLLTON,DENTON,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,,0.9431,ERR < 1,0.17,1.0,2.0
+450730,CARROLLTON REGIONAL MEDICAL CENTER,CARROLLTON,DENTON,Acute Care Hospitals,Proprietary,PN,Pneumonia,114.0,1.0015,ERR > 1,0.17,1.0,2.0
+670010,MAYHILL HOSPITAL,DENTON,DENTON,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),,,ERR not available,,,
+670010,MAYHILL HOSPITAL,DENTON,DENTON,Acute Care Hospitals,Proprietary,CABG,CABG surgery,,,ERR not available,,,
+670010,MAYHILL HOSPITAL,DENTON,DENTON,Acute Care Hospitals,Proprietary,COPD,COPD,,,ERR not available,,,
+670010,MAYHILL HOSPITAL,DENTON,DENTON,Acute Care Hospitals,Proprietary,HF,Heart failure,,,ERR not available,,,
+670010,MAYHILL HOSPITAL,DENTON,DENTON,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,,,ERR not available,,,
+670010,MAYHILL HOSPITAL,DENTON,DENTON,Acute Care Hospitals,Proprietary,PN,Pneumonia,,,ERR not available,,,
+450634,MEDICAL CITY DENTON,DENTON,DENTON,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),97.0,1.027,ERR > 1,0.8,1.0,3.0
+450634,MEDICAL CITY DENTON,DENTON,DENTON,Acute Care Hospitals,Proprietary,CABG,CABG surgery,,1.0435,ERR > 1,0.8,1.0,3.0
+450634,MEDICAL CITY DENTON,DENTON,DENTON,Acute Care Hospitals,Proprietary,COPD,COPD,100.0,0.9791,ERR < 1,0.8,1.0,3.0
+450634,MEDICAL CITY DENTON,DENTON,DENTON,Acute Care Hospitals,Proprietary,HF,Heart failure,283.0,1.066,ERR > 1,0.8,1.0,3.0
+450634,MEDICAL CITY DENTON,DENTON,DENTON,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,,1.0439,ERR > 1,0.8,1.0,3.0
+450634,MEDICAL CITY DENTON,DENTON,DENTON,Acute Care Hospitals,Proprietary,PN,Pneumonia,513.0,1.0884,ERR > 1,0.8,1.0,3.0
+450669,MEDICAL CITY LEWISVILLE,LEWISVILLE,DENTON,Acute Care Hospitals,Voluntary non-profit - Private,AMI,Heart attack (AMI),,1.0292,ERR > 1,0.4,1.0,3.0
+450669,MEDICAL CITY LEWISVILLE,LEWISVILLE,DENTON,Acute Care Hospitals,Voluntary non-profit - Private,CABG,CABG surgery,,,ERR not available,0.4,1.0,3.0
+450669,MEDICAL CITY LEWISVILLE,LEWISVILLE,DENTON,Acute Care Hospitals,Voluntary non-profit - Private,COPD,COPD,53.0,1.0255,ERR > 1,0.4,1.0,3.0
+450669,MEDICAL CITY LEWISVILLE,LEWISVILLE,DENTON,Acute Care Hospitals,Voluntary non-profit - Private,HF,Heart failure,183.0,0.9823,ERR < 1,0.4,1.0,3.0
+450669,MEDICAL CITY LEWISVILLE,LEWISVILLE,DENTON,Acute Care Hospitals,Voluntary non-profit - Private,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.4,1.0,3.0
+450669,MEDICAL CITY LEWISVILLE,LEWISVILLE,DENTON,Acute Care Hospitals,Voluntary non-profit - Private,PN,Pneumonia,239.0,1.0382,ERR > 1,0.4,1.0,3.0
+670260,TEXAS HEALTH HOSPITAL FRISCO,FRISCO,DENTON,Acute Care Hospitals,Voluntary non-profit - Private,AMI,Heart attack (AMI),,1.0237,ERR > 1,0.15,1.0,3.0
+670260,TEXAS HEALTH HOSPITAL FRISCO,FRISCO,DENTON,Acute Care Hospitals,Voluntary non-profit - Private,CABG,CABG surgery,,,ERR not available,0.15,1.0,3.0
+670260,TEXAS HEALTH HOSPITAL FRISCO,FRISCO,DENTON,Acute Care Hospitals,Voluntary non-profit - Private,COPD,COPD,41.0,1.0483,ERR > 1,0.15,1.0,3.0
+670260,TEXAS HEALTH HOSPITAL FRISCO,FRISCO,DENTON,Acute Care Hospitals,Voluntary non-profit - Private,HF,Heart failure,112.0,1.0088,ERR > 1,0.15,1.0,3.0
+670260,TEXAS HEALTH HOSPITAL FRISCO,FRISCO,DENTON,Acute Care Hospitals,Voluntary non-profit - Private,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.15,1.0,3.0
+670260,TEXAS HEALTH HOSPITAL FRISCO,FRISCO,DENTON,Acute Care Hospitals,Voluntary non-profit - Private,PN,Pneumonia,152.0,0.9356,ERR < 1,0.15,1.0,3.0
+450743,TEXAS HEALTH PRESBYTERIAN HOSPITAL DENTON,DENTON,DENTON,Acute Care Hospitals,Voluntary non-profit - Private,AMI,Heart attack (AMI),169.0,0.9158,ERR < 1,0.3,1.0,3.0
+450743,TEXAS HEALTH PRESBYTERIAN HOSPITAL DENTON,DENTON,DENTON,Acute Care Hospitals,Voluntary non-profit - Private,CABG,CABG surgery,,1.0043,ERR > 1,0.3,1.0,3.0
+450743,TEXAS HEALTH PRESBYTERIAN HOSPITAL DENTON,DENTON,DENTON,Acute Care Hospitals,Voluntary non-profit - Private,COPD,COPD,102.0,0.9793,ERR < 1,0.3,1.0,3.0
+450743,TEXAS HEALTH PRESBYTERIAN HOSPITAL DENTON,DENTON,DENTON,Acute Care Hospitals,Voluntary non-profit - Private,HF,Heart failure,353.0,0.8921,ERR < 1,0.3,1.0,3.0
+450743,TEXAS HEALTH PRESBYTERIAN HOSPITAL DENTON,DENTON,DENTON,Acute Care Hospitals,Voluntary non-profit - Private,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.3,1.0,3.0
+450743,TEXAS HEALTH PRESBYTERIAN HOSPITAL DENTON,DENTON,DENTON,Acute Care Hospitals,Voluntary non-profit - Private,PN,Pneumonia,517.0,1.0335,ERR > 1,0.3,1.0,3.0
+670068,TEXAS HEALTH PRESBYTERIAN HOSPITAL FLOWER MOUND,FLOWER MOUND,DENTON,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),,,ERR not available,0.0,0.0,4.0
+670068,TEXAS HEALTH PRESBYTERIAN HOSPITAL FLOWER MOUND,FLOWER MOUND,DENTON,Acute Care Hospitals,Proprietary,CABG,CABG surgery,,,ERR not available,0.0,0.0,4.0
+670068,TEXAS HEALTH PRESBYTERIAN HOSPITAL FLOWER MOUND,FLOWER MOUND,DENTON,Acute Care Hospitals,Proprietary,COPD,COPD,,0.9579,ERR < 1,0.0,0.0,4.0
+670068,TEXAS HEALTH PRESBYTERIAN HOSPITAL FLOWER MOUND,FLOWER MOUND,DENTON,Acute Care Hospitals,Proprietary,HF,Heart failure,155.0,0.9623,ERR < 1,0.0,0.0,4.0
+670068,TEXAS HEALTH PRESBYTERIAN HOSPITAL FLOWER MOUND,FLOWER MOUND,DENTON,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.0,0.0,4.0
+670068,TEXAS HEALTH PRESBYTERIAN HOSPITAL FLOWER MOUND,FLOWER MOUND,DENTON,Acute Care Hospitals,Proprietary,PN,Pneumonia,298.0,0.9703,ERR < 1,0.0,0.0,4.0
+450893,THE HEART HOSPITAL BAYLOR DENTON,DENTON,DENTON,Acute Care Hospitals,Government - Hospital District or Authority,AMI,Heart attack (AMI),120.0,1.0222,ERR > 1,0.37,1.0,4.0
+450893,THE HEART HOSPITAL BAYLOR DENTON,DENTON,DENTON,Acute Care Hospitals,Government - Hospital District or Authority,CABG,CABG surgery,299.0,0.859,ERR < 1,0.37,1.0,4.0
+450893,THE HEART HOSPITAL BAYLOR DENTON,DENTON,DENTON,Acute Care Hospitals,Government - Hospital District or Authority,COPD,COPD,,,ERR not available,0.37,1.0,4.0
+450893,THE HEART HOSPITAL BAYLOR DENTON,DENTON,DENTON,Acute Care Hospitals,Government - Hospital District or Authority,HF,Heart failure,111.0,1.0406,ERR > 1,0.37,1.0,4.0
+450893,THE HEART HOSPITAL BAYLOR DENTON,DENTON,DENTON,Acute Care Hospitals,Government - Hospital District or Authority,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.37,1.0,4.0
+450893,THE HEART HOSPITAL BAYLOR DENTON,DENTON,DENTON,Acute Care Hospitals,Government - Hospital District or Authority,PN,Pneumonia,,,ERR not available,0.37,1.0,4.0
+450563,BAYLOR SCOTT & WHITE MEDICAL CENTER  GRAPEVINE,GRAPEVINE,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,AMI,Heart attack (AMI),123.0,1.0314,ERR > 1,0.13,1.0,3.0
+450563,BAYLOR SCOTT & WHITE MEDICAL CENTER  GRAPEVINE,GRAPEVINE,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,CABG,CABG surgery,,,ERR not available,0.13,1.0,3.0
+450563,BAYLOR SCOTT & WHITE MEDICAL CENTER  GRAPEVINE,GRAPEVINE,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,COPD,COPD,179.0,1.0184,ERR > 1,0.13,1.0,3.0
+450563,BAYLOR SCOTT & WHITE MEDICAL CENTER  GRAPEVINE,GRAPEVINE,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,HF,Heart failure,418.0,0.9421,ERR < 1,0.13,1.0,3.0
+450563,BAYLOR SCOTT & WHITE MEDICAL CENTER  GRAPEVINE,GRAPEVINE,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,HIP_KNEE,Hip/knee replacement,,1.1048,ERR > 1,0.13,1.0,3.0
+450563,BAYLOR SCOTT & WHITE MEDICAL CENTER  GRAPEVINE,GRAPEVINE,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,PN,Pneumonia,466.0,0.9939,ERR < 1,0.13,1.0,3.0
+450137,BAYLOR SCOTT AND WHITE ALL SAINTS MEDICAL CENTER,FORT WORTH,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,AMI,Heart attack (AMI),78.0,1.0095,ERR > 1,0.32,1.0,3.0
+450137,BAYLOR SCOTT AND WHITE ALL SAINTS MEDICAL CENTER,FORT WORTH,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,CABG,CABG surgery,,0.984,ERR < 1,0.32,1.0,3.0
+450137,BAYLOR SCOTT AND WHITE ALL SAINTS MEDICAL CENTER,FORT WORTH,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,COPD,COPD,144.0,1.0507,ERR > 1,0.32,1.0,3.0
+450137,BAYLOR SCOTT AND WHITE ALL SAINTS MEDICAL CENTER,FORT WORTH,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,HF,Heart failure,359.0,1.0846,ERR > 1,0.32,1.0,3.0
+450137,BAYLOR SCOTT AND WHITE ALL SAINTS MEDICAL CENTER,FORT WORTH,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.32,1.0,3.0
+450137,BAYLOR SCOTT AND WHITE ALL SAINTS MEDICAL CENTER,FORT WORTH,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,PN,Pneumonia,247.0,1.0407,ERR > 1,0.32,1.0,3.0
+670067,BAYLOR SCOTT AND WHITE ORTHOPEDIC AND SPINE HOSPI,ARLINGTON,TARRANT,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),,,ERR not available,0.0,0.0,4.0
+670067,BAYLOR SCOTT AND WHITE ORTHOPEDIC AND SPINE HOSPI,ARLINGTON,TARRANT,Acute Care Hospitals,Proprietary,CABG,CABG surgery,,,ERR not available,0.0,0.0,4.0
+670067,BAYLOR SCOTT AND WHITE ORTHOPEDIC AND SPINE HOSPI,ARLINGTON,TARRANT,Acute Care Hospitals,Proprietary,COPD,COPD,,,ERR not available,0.0,0.0,4.0
+670067,BAYLOR SCOTT AND WHITE ORTHOPEDIC AND SPINE HOSPI,ARLINGTON,TARRANT,Acute Care Hospitals,Proprietary,HF,Heart failure,,,ERR not available,0.0,0.0,4.0
+670067,BAYLOR SCOTT AND WHITE ORTHOPEDIC AND SPINE HOSPI,ARLINGTON,TARRANT,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,1072.0,0.9216,ERR < 1,0.0,0.0,4.0
+670067,BAYLOR SCOTT AND WHITE ORTHOPEDIC AND SPINE HOSPI,ARLINGTON,TARRANT,Acute Care Hospitals,Proprietary,PN,Pneumonia,,,ERR not available,0.0,0.0,4.0
+450880,BAYLOR SCOTT AND WHITE SURGICAL HOSPITAL FORTWORTH,FORT WORTH,TARRANT,Acute Care Hospitals,Physician,AMI,Heart attack (AMI),,,ERR not available,0.0,0.0,3.0
+450880,BAYLOR SCOTT AND WHITE SURGICAL HOSPITAL FORTWORTH,FORT WORTH,TARRANT,Acute Care Hospitals,Physician,CABG,CABG surgery,,,ERR not available,0.0,0.0,3.0
+450880,BAYLOR SCOTT AND WHITE SURGICAL HOSPITAL FORTWORTH,FORT WORTH,TARRANT,Acute Care Hospitals,Physician,COPD,COPD,,,ERR not available,0.0,0.0,3.0
+450880,BAYLOR SCOTT AND WHITE SURGICAL HOSPITAL FORTWORTH,FORT WORTH,TARRANT,Acute Care Hospitals,Physician,HF,Heart failure,,,ERR not available,0.0,0.0,3.0
+450880,BAYLOR SCOTT AND WHITE SURGICAL HOSPITAL FORTWORTH,FORT WORTH,TARRANT,Acute Care Hospitals,Physician,HIP_KNEE,Hip/knee replacement,,0.9898,ERR < 1,0.0,0.0,3.0
+450880,BAYLOR SCOTT AND WHITE SURGICAL HOSPITAL FORTWORTH,FORT WORTH,TARRANT,Acute Care Hospitals,Physician,PN,Pneumonia,,,ERR not available,0.0,0.0,3.0
+450039,JPS HEALTH NETWORK,FORT WORTH,TARRANT,Acute Care Hospitals,Government - Hospital District or Authority,AMI,Heart attack (AMI),,,ERR not available,0.0,0.0,3.0
+450039,JPS HEALTH NETWORK,FORT WORTH,TARRANT,Acute Care Hospitals,Government - Hospital District or Authority,CABG,CABG surgery,,,ERR not available,0.0,0.0,3.0
+450039,JPS HEALTH NETWORK,FORT WORTH,TARRANT,Acute Care Hospitals,Government - Hospital District or Authority,COPD,COPD,55.0,0.9716,ERR < 1,0.0,0.0,3.0
+450039,JPS HEALTH NETWORK,FORT WORTH,TARRANT,Acute Care Hospitals,Government - Hospital District or Authority,HF,Heart failure,150.0,0.9661,ERR < 1,0.0,0.0,3.0
+450039,JPS HEALTH NETWORK,FORT WORTH,TARRANT,Acute Care Hospitals,Government - Hospital District or Authority,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.0,0.0,3.0
+450039,JPS HEALTH NETWORK,FORT WORTH,TARRANT,Acute Care Hospitals,Government - Hospital District or Authority,PN,Pneumonia,100.0,0.9948,ERR < 1,0.0,0.0,3.0
+670265,LEGENT ORTHOPEDIC HOSPITAL,GRAPEVINE,TARRANT,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),,,ERR not available,0.0,0.0,3.0
+670265,LEGENT ORTHOPEDIC HOSPITAL,GRAPEVINE,TARRANT,Acute Care Hospitals,Proprietary,CABG,CABG surgery,,,ERR not available,0.0,0.0,3.0
+670265,LEGENT ORTHOPEDIC HOSPITAL,GRAPEVINE,TARRANT,Acute Care Hospitals,Proprietary,COPD,COPD,,,ERR not available,0.0,0.0,3.0
+670265,LEGENT ORTHOPEDIC HOSPITAL,GRAPEVINE,TARRANT,Acute Care Hospitals,Proprietary,HF,Heart failure,,,ERR not available,0.0,0.0,3.0
+670265,LEGENT ORTHOPEDIC HOSPITAL,GRAPEVINE,TARRANT,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.0,0.0,3.0
+670265,LEGENT ORTHOPEDIC HOSPITAL,GRAPEVINE,TARRANT,Acute Care Hospitals,Proprietary,PN,Pneumonia,,,ERR not available,0.0,0.0,3.0
+670103,MEDICAL CITY ALLIANCE,FORT WORTH,TARRANT,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),,1.0249,ERR > 1,0.09,1.0,3.0
+670103,MEDICAL CITY ALLIANCE,FORT WORTH,TARRANT,Acute Care Hospitals,Proprietary,CABG,CABG surgery,,,ERR not available,0.09,1.0,3.0
+670103,MEDICAL CITY ALLIANCE,FORT WORTH,TARRANT,Acute Care Hospitals,Proprietary,COPD,COPD,,1.0051,ERR > 1,0.09,1.0,3.0
+670103,MEDICAL CITY ALLIANCE,FORT WORTH,TARRANT,Acute Care Hospitals,Proprietary,HF,Heart failure,109.0,1.0003,ERR > 1,0.09,1.0,3.0
+670103,MEDICAL CITY ALLIANCE,FORT WORTH,TARRANT,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.09,1.0,3.0
+670103,MEDICAL CITY ALLIANCE,FORT WORTH,TARRANT,Acute Care Hospitals,Proprietary,PN,Pneumonia,163.0,0.9946,ERR < 1,0.09,1.0,3.0
+450675,MEDICAL CITY ARLINGTON,ARLINGTON,TARRANT,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),100.0,1.097,ERR > 1,0.93,1.0,2.0
+450675,MEDICAL CITY ARLINGTON,ARLINGTON,TARRANT,Acute Care Hospitals,Proprietary,CABG,CABG surgery,,1.0718,ERR > 1,0.93,1.0,2.0
+450675,MEDICAL CITY ARLINGTON,ARLINGTON,TARRANT,Acute Care Hospitals,Proprietary,COPD,COPD,,0.9793,ERR < 1,0.93,1.0,2.0
+450675,MEDICAL CITY ARLINGTON,ARLINGTON,TARRANT,Acute Care Hospitals,Proprietary,HF,Heart failure,264.0,1.041,ERR > 1,0.93,1.0,2.0
+450675,MEDICAL CITY ARLINGTON,ARLINGTON,TARRANT,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.93,1.0,2.0
+450675,MEDICAL CITY ARLINGTON,ARLINGTON,TARRANT,Acute Care Hospitals,Proprietary,PN,Pneumonia,385.0,1.0996,ERR > 1,0.93,1.0,2.0
+450672,MEDICAL CITY FORT WORTH,FORT WORTH,TARRANT,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),142.0,1.2367,ERR > 1,0.83,1.0,2.0
+450672,MEDICAL CITY FORT WORTH,FORT WORTH,TARRANT,Acute Care Hospitals,Proprietary,CABG,CABG surgery,155.0,0.9816,ERR < 1,0.83,1.0,2.0
+450672,MEDICAL CITY FORT WORTH,FORT WORTH,TARRANT,Acute Care Hospitals,Proprietary,COPD,COPD,44.0,1.0305,ERR > 1,0.83,1.0,2.0
+450672,MEDICAL CITY FORT WORTH,FORT WORTH,TARRANT,Acute Care Hospitals,Proprietary,HF,Heart failure,263.0,1.0387,ERR > 1,0.83,1.0,2.0
+450672,MEDICAL CITY FORT WORTH,FORT WORTH,TARRANT,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,,1.0853,ERR > 1,0.83,1.0,2.0
+450672,MEDICAL CITY FORT WORTH,FORT WORTH,TARRANT,Acute Care Hospitals,Proprietary,PN,Pneumonia,242.0,1.0425,ERR > 1,0.83,1.0,2.0
+450087,MEDICAL CITY NORTH HILLS,NORTH RICHLAND HILLS,TARRANT,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),74.0,1.0351,ERR > 1,0.61,1.0,3.0
+450087,MEDICAL CITY NORTH HILLS,NORTH RICHLAND HILLS,TARRANT,Acute Care Hospitals,Proprietary,CABG,CABG surgery,,0.9678,ERR < 1,0.61,1.0,3.0
+450087,MEDICAL CITY NORTH HILLS,NORTH RICHLAND HILLS,TARRANT,Acute Care Hospitals,Proprietary,COPD,COPD,64.0,1.0143,ERR > 1,0.61,1.0,3.0
+450087,MEDICAL CITY NORTH HILLS,NORTH RICHLAND HILLS,TARRANT,Acute Care Hospitals,Proprietary,HF,Heart failure,188.0,1.0547,ERR > 1,0.61,1.0,3.0
+450087,MEDICAL CITY NORTH HILLS,NORTH RICHLAND HILLS,TARRANT,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.61,1.0,3.0
+450087,MEDICAL CITY NORTH HILLS,NORTH RICHLAND HILLS,TARRANT,Acute Care Hospitals,Proprietary,PN,Pneumonia,261.0,1.0523,ERR > 1,0.61,1.0,3.0
+670023,METHODIST MANSFIELD MEDICAL CENTER,MANSFIELD,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,AMI,Heart attack (AMI),127.0,1.0082,ERR > 1,0.14,1.0,4.0
+670023,METHODIST MANSFIELD MEDICAL CENTER,MANSFIELD,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,CABG,CABG surgery,,1.0465,ERR > 1,0.14,1.0,4.0
+670023,METHODIST MANSFIELD MEDICAL CENTER,MANSFIELD,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,COPD,COPD,85.0,1.0237,ERR > 1,0.14,1.0,4.0
+670023,METHODIST MANSFIELD MEDICAL CENTER,MANSFIELD,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,HF,Heart failure,312.0,0.9648,ERR < 1,0.14,1.0,4.0
+670023,METHODIST MANSFIELD MEDICAL CENTER,MANSFIELD,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,HIP_KNEE,Hip/knee replacement,,0.9924,ERR < 1,0.14,1.0,4.0
+670023,METHODIST MANSFIELD MEDICAL CENTER,MANSFIELD,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,PN,Pneumonia,250.0,0.9899,ERR < 1,0.14,1.0,4.0
+670132,METHODIST SOUTHLAKE MEDICAL CENTER,SOUTHLAKE,TARRANT,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),,,ERR not available,0.0,0.0,5.0
+670132,METHODIST SOUTHLAKE MEDICAL CENTER,SOUTHLAKE,TARRANT,Acute Care Hospitals,Proprietary,CABG,CABG surgery,,,ERR not available,0.0,0.0,5.0
+670132,METHODIST SOUTHLAKE MEDICAL CENTER,SOUTHLAKE,TARRANT,Acute Care Hospitals,Proprietary,COPD,COPD,,,ERR not available,0.0,0.0,5.0
+670132,METHODIST SOUTHLAKE MEDICAL CENTER,SOUTHLAKE,TARRANT,Acute Care Hospitals,Proprietary,HF,Heart failure,,,ERR not available,0.0,0.0,5.0
+670132,METHODIST SOUTHLAKE MEDICAL CENTER,SOUTHLAKE,TARRANT,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.0,0.0,5.0
+670132,METHODIST SOUTHLAKE MEDICAL CENTER,SOUTHLAKE,TARRANT,Acute Care Hospitals,Proprietary,PN,Pneumonia,,,ERR not available,0.0,0.0,5.0
+670121,SAINT CAMILLUS MEDICAL CENTER,HURST,TARRANT,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),,,ERR not available,0.0,0.0,
+670121,SAINT CAMILLUS MEDICAL CENTER,HURST,TARRANT,Acute Care Hospitals,Proprietary,CABG,CABG surgery,,,ERR not available,0.0,0.0,
+670121,SAINT CAMILLUS MEDICAL CENTER,HURST,TARRANT,Acute Care Hospitals,Proprietary,COPD,COPD,,,ERR not available,0.0,0.0,
+670121,SAINT CAMILLUS MEDICAL CENTER,HURST,TARRANT,Acute Care Hospitals,Proprietary,HF,Heart failure,,,ERR not available,0.0,0.0,
+670121,SAINT CAMILLUS MEDICAL CENTER,HURST,TARRANT,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.0,0.0,
+670121,SAINT CAMILLUS MEDICAL CENTER,HURST,TARRANT,Acute Care Hospitals,Proprietary,PN,Pneumonia,,,ERR not available,0.0,0.0,
+450064,TEXAS HEALTH ARLINGTON MEMORIAL HOSPITAL,ARLINGTON,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,AMI,Heart attack (AMI),,,ERR not available,0.22,1.0,3.0
+450064,TEXAS HEALTH ARLINGTON MEMORIAL HOSPITAL,ARLINGTON,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,CABG,CABG surgery,,,ERR not available,0.22,1.0,3.0
+450064,TEXAS HEALTH ARLINGTON MEMORIAL HOSPITAL,ARLINGTON,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,COPD,COPD,97.0,1.0494,ERR > 1,0.22,1.0,3.0
+450064,TEXAS HEALTH ARLINGTON MEMORIAL HOSPITAL,ARLINGTON,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,HF,Heart failure,200.0,0.9798,ERR < 1,0.22,1.0,3.0
+450064,TEXAS HEALTH ARLINGTON MEMORIAL HOSPITAL,ARLINGTON,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.22,1.0,3.0
+450064,TEXAS HEALTH ARLINGTON MEMORIAL HOSPITAL,ARLINGTON,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,PN,Pneumonia,374.0,1.0215,ERR > 1,0.22,1.0,3.0
+450135,TEXAS HEALTH HARRIS METHODIST FORT WORTH,FORT WORTH,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,AMI,Heart attack (AMI),297.0,0.9994,ERR < 1,0.03,1.0,3.0
+450135,TEXAS HEALTH HARRIS METHODIST FORT WORTH,FORT WORTH,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,CABG,CABG surgery,,0.8778,ERR < 1,0.03,1.0,3.0
+450135,TEXAS HEALTH HARRIS METHODIST FORT WORTH,FORT WORTH,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,COPD,COPD,182.0,1.0216,ERR > 1,0.03,1.0,3.0
+450135,TEXAS HEALTH HARRIS METHODIST FORT WORTH,FORT WORTH,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,HF,Heart failure,745.0,0.8953,ERR < 1,0.03,1.0,3.0
+450135,TEXAS HEALTH HARRIS METHODIST FORT WORTH,FORT WORTH,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.03,1.0,3.0
+450135,TEXAS HEALTH HARRIS METHODIST FORT WORTH,FORT WORTH,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,PN,Pneumonia,780.0,0.9939,ERR < 1,0.03,1.0,3.0
+670085,TEXAS HEALTH HARRIS METHODIST HOSPITAL ALLIANCE,FORT WORTH,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,AMI,Heart attack (AMI),,1.0132,ERR > 1,0.03,1.0,3.0
+670085,TEXAS HEALTH HARRIS METHODIST HOSPITAL ALLIANCE,FORT WORTH,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,CABG,CABG surgery,,,ERR not available,0.03,1.0,3.0
+670085,TEXAS HEALTH HARRIS METHODIST HOSPITAL ALLIANCE,FORT WORTH,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,COPD,COPD,,0.9748,ERR < 1,0.03,1.0,3.0
+670085,TEXAS HEALTH HARRIS METHODIST HOSPITAL ALLIANCE,FORT WORTH,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,HF,Heart failure,200.0,0.9865,ERR < 1,0.03,1.0,3.0
+670085,TEXAS HEALTH HARRIS METHODIST HOSPITAL ALLIANCE,FORT WORTH,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.03,1.0,3.0
+670085,TEXAS HEALTH HARRIS METHODIST HOSPITAL ALLIANCE,FORT WORTH,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,PN,Pneumonia,218.0,0.9252,ERR < 1,0.03,1.0,3.0
+450419,TEXAS HEALTH HARRIS METHODIST HOSPITAL AZLE,AZLE,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,AMI,Heart attack (AMI),,,ERR not available,0.0,0.0,4.0
+450419,TEXAS HEALTH HARRIS METHODIST HOSPITAL AZLE,AZLE,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,CABG,CABG surgery,,,ERR not available,0.0,0.0,4.0
+450419,TEXAS HEALTH HARRIS METHODIST HOSPITAL AZLE,AZLE,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,COPD,COPD,,0.9774,ERR < 1,0.0,0.0,4.0
+450419,TEXAS HEALTH HARRIS METHODIST HOSPITAL AZLE,AZLE,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,HF,Heart failure,,0.9505,ERR < 1,0.0,0.0,4.0
+450419,TEXAS HEALTH HARRIS METHODIST HOSPITAL AZLE,AZLE,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,HIP_KNEE,Hip/knee replacement,0.0,,ERR not available,0.0,0.0,4.0
+450419,TEXAS HEALTH HARRIS METHODIST HOSPITAL AZLE,AZLE,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,PN,Pneumonia,,0.8929,ERR < 1,0.0,0.0,4.0
+450888,TEXAS HEALTH HARRIS METHODIST HOSPITAL SOUTHLAKE,SOUTHLAKE,TARRANT,Acute Care Hospitals,Proprietary,AMI,Heart attack (AMI),,,ERR not available,3.0,1.0,4.0
+450888,TEXAS HEALTH HARRIS METHODIST HOSPITAL SOUTHLAKE,SOUTHLAKE,TARRANT,Acute Care Hospitals,Proprietary,CABG,CABG surgery,,,ERR not available,3.0,1.0,4.0
+450888,TEXAS HEALTH HARRIS METHODIST HOSPITAL SOUTHLAKE,SOUTHLAKE,TARRANT,Acute Care Hospitals,Proprietary,COPD,COPD,,,ERR not available,3.0,1.0,4.0
+450888,TEXAS HEALTH HARRIS METHODIST HOSPITAL SOUTHLAKE,SOUTHLAKE,TARRANT,Acute Care Hospitals,Proprietary,HF,Heart failure,,,ERR not available,3.0,1.0,4.0
+450888,TEXAS HEALTH HARRIS METHODIST HOSPITAL SOUTHLAKE,SOUTHLAKE,TARRANT,Acute Care Hospitals,Proprietary,HIP_KNEE,Hip/knee replacement,,1.175,ERR > 1,3.0,1.0,4.0
+450888,TEXAS HEALTH HARRIS METHODIST HOSPITAL SOUTHLAKE,SOUTHLAKE,TARRANT,Acute Care Hospitals,Proprietary,PN,Pneumonia,,,ERR not available,3.0,1.0,4.0
+450779,TEXAS HEALTH HARRIS METHODIST HOSPITAL SOUTHWEST F,FORT WORTH,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,AMI,Heart attack (AMI),142.0,1.0422,ERR > 1,0.1,1.0,4.0
+450779,TEXAS HEALTH HARRIS METHODIST HOSPITAL SOUTHWEST F,FORT WORTH,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,CABG,CABG surgery,,,ERR not available,0.1,1.0,4.0
+450779,TEXAS HEALTH HARRIS METHODIST HOSPITAL SOUTHWEST F,FORT WORTH,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,COPD,COPD,142.0,0.9791,ERR < 1,0.1,1.0,4.0
+450779,TEXAS HEALTH HARRIS METHODIST HOSPITAL SOUTHWEST F,FORT WORTH,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,HF,Heart failure,373.0,0.9982,ERR < 1,0.1,1.0,4.0
+450779,TEXAS HEALTH HARRIS METHODIST HOSPITAL SOUTHWEST F,FORT WORTH,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,HIP_KNEE,Hip/knee replacement,,0.9783,ERR < 1,0.1,1.0,4.0
+450779,TEXAS HEALTH HARRIS METHODIST HOSPITAL SOUTHWEST F,FORT WORTH,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,PN,Pneumonia,450.0,0.944,ERR < 1,0.1,1.0,4.0
+450639,TEXAS HEALTH HARRIS METHODIST HURST-EULESS-BEDFORD,BEDFORD,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,AMI,Heart attack (AMI),104.0,1.0535,ERR > 1,1.27,1.0,3.0
+450639,TEXAS HEALTH HARRIS METHODIST HURST-EULESS-BEDFORD,BEDFORD,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,CABG,CABG surgery,,0.9764,ERR < 1,1.27,1.0,3.0
+450639,TEXAS HEALTH HARRIS METHODIST HURST-EULESS-BEDFORD,BEDFORD,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,COPD,COPD,131.0,1.0427,ERR > 1,1.27,1.0,3.0
+450639,TEXAS HEALTH HARRIS METHODIST HURST-EULESS-BEDFORD,BEDFORD,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,HF,Heart failure,421.0,1.0596,ERR > 1,1.27,1.0,3.0
+450639,TEXAS HEALTH HARRIS METHODIST HURST-EULESS-BEDFORD,BEDFORD,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,HIP_KNEE,Hip/knee replacement,,,ERR not available,1.27,1.0,3.0
+450639,TEXAS HEALTH HARRIS METHODIST HURST-EULESS-BEDFORD,BEDFORD,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,PN,Pneumonia,448.0,1.1385,ERR > 1,1.27,1.0,3.0
+670071,TEXAS HEALTH HEART & VASCULAR HOSPITAL ARLINGTON,ARLINGTON,TARRANT,Acute Care Hospitals,Physician,AMI,Heart attack (AMI),,0.9852,ERR < 1,0.0,0.0,4.0
+670071,TEXAS HEALTH HEART & VASCULAR HOSPITAL ARLINGTON,ARLINGTON,TARRANT,Acute Care Hospitals,Physician,CABG,CABG surgery,,0.9684,ERR < 1,0.0,0.0,4.0
+670071,TEXAS HEALTH HEART & VASCULAR HOSPITAL ARLINGTON,ARLINGTON,TARRANT,Acute Care Hospitals,Physician,COPD,COPD,,,ERR not available,0.0,0.0,4.0
+670071,TEXAS HEALTH HEART & VASCULAR HOSPITAL ARLINGTON,ARLINGTON,TARRANT,Acute Care Hospitals,Physician,HF,Heart failure,91.0,0.9835,ERR < 1,0.0,0.0,4.0
+670071,TEXAS HEALTH HEART & VASCULAR HOSPITAL ARLINGTON,ARLINGTON,TARRANT,Acute Care Hospitals,Physician,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.0,0.0,4.0
+670071,TEXAS HEALTH HEART & VASCULAR HOSPITAL ARLINGTON,ARLINGTON,TARRANT,Acute Care Hospitals,Physician,PN,Pneumonia,,,ERR not available,0.0,0.0,4.0
+670309,TEXAS HEALTH HOSPITAL MANSFIELD,MANSFIELD,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,AMI,Heart attack (AMI),,,ERR not available,0.07,1.0,4.0
+670309,TEXAS HEALTH HOSPITAL MANSFIELD,MANSFIELD,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,CABG,CABG surgery,,,ERR not available,0.07,1.0,4.0
+670309,TEXAS HEALTH HOSPITAL MANSFIELD,MANSFIELD,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,COPD,COPD,,,ERR not available,0.07,1.0,4.0
+670309,TEXAS HEALTH HOSPITAL MANSFIELD,MANSFIELD,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,HF,Heart failure,,0.9557,ERR < 1,0.07,1.0,4.0
+670309,TEXAS HEALTH HOSPITAL MANSFIELD,MANSFIELD,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.07,1.0,4.0
+670309,TEXAS HEALTH HOSPITAL MANSFIELD,MANSFIELD,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,PN,Pneumonia,,1.008,ERR > 1,0.07,1.0,4.0
+450677,TEXAS HEALTH HUGULEY HOSPITAL FORT WORTH SOUTH,FORT WORTH,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,AMI,Heart attack (AMI),85.0,1.0848,ERR > 1,0.35,1.0,3.0
+450677,TEXAS HEALTH HUGULEY HOSPITAL FORT WORTH SOUTH,FORT WORTH,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,CABG,CABG surgery,,,ERR not available,0.35,1.0,3.0
+450677,TEXAS HEALTH HUGULEY HOSPITAL FORT WORTH SOUTH,FORT WORTH,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,COPD,COPD,139.0,1.0959,ERR > 1,0.35,1.0,3.0
+450677,TEXAS HEALTH HUGULEY HOSPITAL FORT WORTH SOUTH,FORT WORTH,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,HF,Heart failure,430.0,0.9892,ERR < 1,0.35,1.0,3.0
+450677,TEXAS HEALTH HUGULEY HOSPITAL FORT WORTH SOUTH,FORT WORTH,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.35,1.0,3.0
+450677,TEXAS HEALTH HUGULEY HOSPITAL FORT WORTH SOUTH,FORT WORTH,TARRANT,Acute Care Hospitals,Voluntary non-profit - Private,PN,Pneumonia,372.0,0.9926,ERR < 1,0.35,1.0,3.0
+450872,USMD HOSPITAL AT ARLINGTON L P,ARLINGTON,TARRANT,Acute Care Hospitals,Physician,AMI,Heart attack (AMI),,,ERR not available,0.0,0.0,2.0
+450872,USMD HOSPITAL AT ARLINGTON L P,ARLINGTON,TARRANT,Acute Care Hospitals,Physician,CABG,CABG surgery,,,ERR not available,0.0,0.0,2.0
+450872,USMD HOSPITAL AT ARLINGTON L P,ARLINGTON,TARRANT,Acute Care Hospitals,Physician,COPD,COPD,,,ERR not available,0.0,0.0,2.0
+450872,USMD HOSPITAL AT ARLINGTON L P,ARLINGTON,TARRANT,Acute Care Hospitals,Physician,HF,Heart failure,,,ERR not available,0.0,0.0,2.0
+450872,USMD HOSPITAL AT ARLINGTON L P,ARLINGTON,TARRANT,Acute Care Hospitals,Physician,HIP_KNEE,Hip/knee replacement,,,ERR not available,0.0,0.0,2.0
+450872,USMD HOSPITAL AT ARLINGTON L P,ARLINGTON,TARRANT,Acute Care Hospitals,Physician,PN,Pneumonia,0.0,,ERR not available,0.0,0.0,2.0

@@ -1,0 +1,13 @@
+geography,measure_id,measure_label,hospitals_with_err,mean_err,hospitals_err_gt_1,pct_hospitals_err_gt_1
+"DFW core (Collin, Dallas, Denton, Tarrant)",COPD,COPD,41,1.014,25,61.0
+"DFW core (Collin, Dallas, Denton, Tarrant)",AMI,Heart attack (AMI),40,1.0173,23,57.5
+"DFW core (Collin, Dallas, Denton, Tarrant)",HIP_KNEE,Hip/knee replacement,28,1.0223,16,57.1
+"DFW core (Collin, Dallas, Denton, Tarrant)",PN,Pneumonia,46,1.0126,24,52.2
+"DFW core (Collin, Dallas, Denton, Tarrant)",HF,Heart failure,48,0.9951,22,45.8
+"DFW core (Collin, Dallas, Denton, Tarrant)",CABG,CABG surgery,20,0.9733,6,30.0
+Rest of Texas,CABG,CABG surgery,61,1.0224,37,60.7
+Rest of Texas,HF,Heart failure,149,1.0017,82,55.0
+Rest of Texas,AMI,Heart attack (AMI),109,1.0119,59,54.1
+Rest of Texas,HIP_KNEE,Hip/knee replacement,67,0.9993,31,46.3
+Rest of Texas,PN,Pneumonia,168,1.0003,75,44.6
+Rest of Texas,COPD,COPD,121,0.9939,45,37.2
